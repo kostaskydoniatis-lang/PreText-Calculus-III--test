@@ -125,10 +125,10 @@
       <caption>The curve y equals f of x, and its tangent line at x equals a.</caption>
 
       <!-- This interactive is PENDING, it should correspond to 2025_09_10_93272473a72f5ce70abdg-01. -->
-      <interactive xml:id="interactive-ch03-02-tangent-line" width="85%" aspect="4:3" desmos="vqavop8m24">
+      <interactive xml:id="interactive-ch03-02-tangent-line" width="85%" aspect="4:3" desmos="qim09tssfl">
         <instructions>
           <p>You can minimize the side bar by clicking on the arrow icon. You can save a copy and create your own version of the graph by clicking on the "Save" button in the upper right corner of the graph. You can open in a new page from here:
-          <url href="https://www.desmos.com/calculator/vqavop8m24" target="_blank" rel="noopener noreferrer">link to the graph</url></p>
+          <url href="https://www.desmos.com/calculator/qim09tssfl" target="_blank" rel="noopener noreferrer">link to the graph</url></p>
         </instructions>
         <static>
           <image source="/images/2025_09_10_93272473a72f5ce70abdg-01.png">
@@ -209,10 +209,10 @@
         <caption>A cross-section of z equals f of x and y, parallel to the xz-plane at y equals b, showing the partial derivative with respect to x at x equals a.</caption>
 
         <!-- This interactive is PENDING, it should correspond to 2025_09_10_93272473a72f5ce70abdg-03. -->
-        <interactive xml:id="interactive-ch03-02-ex-8-2-surface" width="85%" aspect="4:3" desmos="vqavop8m24">
+        <interactive xml:id="interactive-ch03-02-ex-8-2-surface" width="85%" aspect="4:3" iframe="https://www.desmos.com/3d/wmt3obv5ox">
           <instructions>
             <p>You can minimize the side bar by clicking on the arrow icon. You can save a copy and create your own version of the graph by clicking on the "Save" button in the upper right corner of the graph. You can open in a new page from here:
-            <url href="https://www.desmos.com/calculator/vqavop8m24" target="_blank" rel="noopener noreferrer">link to the graph</url></p>
+            <url href="https://www.desmos.com/3d/wmt3obv5ox" target="_blank" rel="noopener noreferrer">link to the graph</url></p>
           </instructions>
           <static>
             <image source="/images/2025_09_10_93272473a72f5ce70abdg-03.png">
@@ -235,10 +235,10 @@
         <caption>The trace y equals b, and the tangent line of the trace at x equals a.</caption>
 
         <!-- This interactive is PENDING, it should correspond to 2025_09_10_93272473a72f5ce70abdg-03(1). -->
-        <interactive xml:id="interactive-ch03-02-ex-8-2-tangent" width="85%" aspect="4:3" desmos="vqavop8m24">
+        <interactive xml:id="interactive-ch03-02-ex-8-2-tangent" width="85%" aspect="4:3" iframe="https://www.desmos.com/3d/qki9ivpxd9">
           <instructions>
             <p>You can minimize the side bar by clicking on the arrow icon. You can save a copy and create your own version of the graph by clicking on the "Save" button in the upper right corner of the graph. You can open in a new page from here:
-            <url href="https://www.desmos.com/calculator/vqavop8m24" target="_blank" rel="noopener noreferrer">link to the graph</url></p>
+            <url href="https://www.desmos.com/3d/qki9ivpxd9" target="_blank" rel="noopener noreferrer">link to the graph</url></p>
           </instructions>
           <static>
             <image source="/images/2025_09_10_93272473a72f5ce70abdg-03-1.png">
@@ -352,7 +352,7 @@
         <caption>A cross-section of z equals f of x and y, parallel to the yz-plane at x equals a.</caption>
 
         <!-- This interactive is PENDING, it should correspond to 2025_09_10_93272473a72f5ce70abdg-05. -->
-        <interactive xml:id="interactive-ch03-02-partial-y-traces-a" width="85%" aspect="4:3" desmos="vqavop8m24">
+        <interactive xml:id="interactive-ch03-02-partial-y-traces-a" width="85%" aspect="4:3" iframe="https://www.desmos.com/3d/auymdsog8o">
           <!--<instructions>
             <p>You can minimize the side bar by clicking on the arrow icon. You can save a copy and create your own version of the graph by clicking on the "Save" button in the upper right corner of the graph. You can open in a new page from here:
             <url href="https://www.desmos.com/calculator/vqavop8m24" target="_blank" rel="noopener noreferrer">link to the graph</url></p>
@@ -372,7 +372,7 @@
         <caption>The trace x equals a, and the tangent line of the trace at y equals b.</caption>
 
         <!-- This interactive is PENDING, it should correspond to 2025_09_10_93272473a72f5ce70abdg-05-1. -->
-        <interactive xml:id="interactive-ch03-02-partial-y-traces-b" width="85%" aspect="4:3" desmos="vqavop8m24">
+        <interactive xml:id="interactive-ch03-02-partial-y-traces-b" width="85%" aspect="4:3" iframe="https://www.desmos.com/3d/q7665lm2n7">
           <!--<instructions>
             <p>You can minimize the side bar by clicking on the arrow icon. You can save a copy and create your own version of the graph by clicking on the "Save" button in the upper right corner of the graph. You can open in a new page from here:
             <url href="https://www.desmos.com/calculator/vqavop8m24" target="_blank" rel="noopener noreferrer">link to the graph</url></p>
@@ -391,8 +391,8 @@
   </figure>
   <p>
     The graphs above show only the plots; you can drag and zoom them. To see the expressions behind them, or to save a copy and create your own version of the graphs, open them in a new page from here:
-    <url href="https://www.desmos.com/calculator/vqavop8m24" target="_blank" rel="noopener noreferrer">link to the left graph</url>,
-    <url href="https://www.desmos.com/calculator/vqavop8m24" target="_blank" rel="noopener noreferrer">link to the right graph</url>
+    <url href="https://www.desmos.com/3d/auymdsog8o" target="_blank" rel="noopener noreferrer">link to the left graph</url>,
+    <url href="https://www.desmos.com/3d/q7665lm2n7" target="_blank" rel="noopener noreferrer">link to the right graph</url>
   </p>
 
   <remark>
@@ -685,10 +685,10 @@
     <caption>A surface z equals f of x and y, from example 8.7</caption>
 
     <!-- This interactive is PENDING, it should correspond to 2025_09_10_93272473a72f5ce70abdg-10. -->
-    <interactive xml:id="interactive-ch03-02-ex-8-7" width="85%" aspect="4:3" desmos="vqavop8m24">
+    <interactive xml:id="interactive-ch03-02-ex-8-7" width="85%" aspect="4:3" iframe="https://www.desmos.com/3d/g2wwd8hvrj">
       <instructions>
         <p>You can minimize the side bar by clicking on the arrow icon. You can save a copy and create your own version of the graph by clicking on the "Save" button in the upper right corner of the graph. You can open in a new page from here:
-        <url href="https://www.desmos.com/calculator/vqavop8m24" target="_blank" rel="noopener noreferrer">link to the graph</url></p>
+        <url href="https://www.desmos.com/3d/g2wwd8hvrj" target="_blank" rel="noopener noreferrer">link to the graph</url></p>
       </instructions>
       <static>
         <image source="/images/2025_09_10_93272473a72f5ce70abdg-10.png">

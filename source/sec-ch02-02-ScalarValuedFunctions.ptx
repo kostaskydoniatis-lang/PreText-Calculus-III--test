@@ -218,7 +218,26 @@
     </interactive>
   </figure>
 
+  <figure xml:id="Scalar-Function-Graph-Animation-Web" component="web">
+    <caption>An animation that illustrates the domain of a function with variables morphed into the surface of the graph.</caption>
+    <image source="images/GIF/L7-AnimatedExample.gif" width="50%">
+        <shortdescription>
+            An animation that illustrates the domain of a function with variables morphed into the surface of the graph.
+        </shortdescription>
+    </image>
+  </figure>
 
+  <figure xml:id="Scalar-Function-Graph-Animation-Print" component="print">
+    <caption>For an animated version of this figure, see the web version of this figure at the
+    <url href="https://kostaskydoniatis-lang.github.io/PreText-Calculus-III--test" target="_blank" rel="noopener noreferrer">online notes</url></caption>
+    <image source="images/GIF/L7-AnimatedExample.jpg" width="50%">
+        <shortdescription>
+            An animation that illustrates the domain of a function with variables morphed into the surface of the graph.
+        </shortdescription>
+    </image>
+  </figure>
+
+  <url href="https://www.desmos.com/3d/kduuig1k6o" target="_blank" rel="noopener noreferrer">link to the graph of the animation</url>
 
   <example xml:id="example-ch02-02-ex-6-1">
     <statement>
@@ -685,6 +704,27 @@
     Consider the picture of Devil's Tower and a topographical map for it
     given below:
   </p>
+
+  <figure xml:id="Surface-Traces-Animation-Web" component="web">
+    <caption>An animation that shows multiple traces of a surface, put together to create an approximation of the surface.</caption>
+    <image source="images/GIF/L8-AnimatedExample.gif" width="50%">
+        <shortdescription>
+            An animation that shows multiple traces of a surface, put together to create an approximation of the surface.
+        </shortdescription>
+    </image>
+  </figure>
+
+  <figure xml:id="Surface-Traces-Animation-Print" component="print">
+    <caption>For an animated version of this figure, see the web version of this figure at the
+    <url href="https://kostaskydoniatis-lang.github.io/PreText-Calculus-III--test" target="_blank" rel="noopener noreferrer">online notes</url></caption>
+    <image source="images/GIF/L8-AnimatedExample.jpg" width="50%">
+        <shortdescription>
+            An animation that shows multiple traces of a surface, put together to create an approximation of the surface.
+        </shortdescription>
+    </image>
+  </figure>
+
+  <url href="https://www.desmos.com/3d/cpgupubqye" target="_blank" rel="noopener noreferrer">link to the graph of the animation</url>
 
   <figure xml:id="fig-ch02-02-devils-tower">
     <caption>From OpenStax, Calculus Volume 3, Section 4.1</caption>

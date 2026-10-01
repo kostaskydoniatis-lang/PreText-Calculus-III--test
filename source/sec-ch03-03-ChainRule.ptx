@@ -369,10 +369,10 @@
         <caption>The sphere along with curve on the sphere above the line parametrised by x = t, y = t plus 1</caption>
 
         <!-- This interactive is PENDING, it should correspond to 2025_09_10_3643f349c031f748fd41g-6. -->
-        <interactive xml:id="interactive-ch03-03-ex-9-4" width="85%" aspect="4:3" desmos="vqavop8m24">
+        <interactive xml:id="interactive-ch03-03-ex-9-4" width="85%" aspect="4:3" iframe="https://www.desmos.com/3d/qdhheyystz">
           <instructions>
             <p>You can minimize the side bar by clicking on the arrow icon. You can save a copy and create your own version of the graph by clicking on the "Save" button in the upper right corner of the graph. You can open in a new page from here:
-            <url href="https://www.desmos.com/calculator/vqavop8m24" target="_blank" rel="noopener noreferrer">link to the graph</url></p>
+            <url href="https://www.desmos.com/3d/qdhheyystz" target="_blank" rel="noopener noreferrer">link to the graph</url></p>
           </instructions>
           <static>
             <image source="/images/2025_09_10_3643f349c031f748fd41g-6.png">
@@ -422,10 +422,10 @@
         <caption>The sphere along with curve on the sphere above the circle parametrised by x = cosine of t plus 0.5, y = sine of t plus 1.5</caption>
 
         <!-- This interactive is PENDING, it should correspond to 2025_09_10_3643f349c031f748fd41g-7. -->
-        <interactive xml:id="interactive-ch03-03-ex-9-5" width="85%" aspect="4:3" desmos="vqavop8m24">
+        <interactive xml:id="interactive-ch03-03-ex-9-5" width="85%" aspect="4:3" iframe="https://www.desmos.com/3d/qollhoidwp">
           <instructions>
             <p>You can minimize the side bar by clicking on the arrow icon. You can save a copy and create your own version of the graph by clicking on the "Save" button in the upper right corner of the graph. You can open in a new page from here:
-            <url href="https://www.desmos.com/calculator/vqavop8m24" target="_blank" rel="noopener noreferrer">link to the graph</url></p>
+            <url href="https://www.desmos.com/3d/qollhoidwp" target="_blank" rel="noopener noreferrer">link to the graph</url></p>
           </instructions>
           <static>
             <image source="/images/2025_09_10_3643f349c031f748fd41g-7.png">

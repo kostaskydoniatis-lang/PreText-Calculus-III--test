@@ -107,9 +107,9 @@
         Intersect <m>f</m> using a plane perpendicular to the
         <m>x y</m>-plane in the direction of <m>\vec{u}</m>, as shown below:
       </p>
-    </statement>
-  </example>
+    
 
+  
   <figure xml:id="fig-ch03-04-ex-10-1-intersection">
     <caption>The surface <m>f(x, y)=\sin\left(y+x\right)\cos\left(y-x\right)</m> intersected with a plane perpendicular to the <m>x y</m>-plane in the direction of <m>\vec{u}</m>.</caption>
 
@@ -118,7 +118,7 @@
         <caption>The surface z equals f of x and y, intersected with a plane perpendicular to the xy-plane, containing a vector of the xy-plane.</caption>
 
         <!-- This interactive is PENDING, it should correspond to 2025_09_20_467e98fff8bf8066b436g-01. -->
-        <interactive xml:id="interactive-ch03-04-ex-10-1-intersection-a" width="85%" aspect="4:3" desmos="vqavop8m24">
+        <interactive xml:id="interactive-ch03-04-ex-10-1-intersection-a" width="85%" aspect="4:3" iframe="https://www.desmos.com/3d/ki3e7dedmy">
           <!--<instructions>
             <p>You can minimize the side bar by clicking on the arrow icon. You can save a copy and create your own version of the graph by clicking on the "Save" button in the upper right corner of the graph. You can open in a new page from here:
             <url href="https://www.desmos.com/calculator/vqavop8m24" target="_blank" rel="noopener noreferrer">link to the graph</url></p>
@@ -138,7 +138,7 @@
         <caption>A cross-section of the surface z equals f of x and y, in the direction of the unit vector u.</caption>
 
         <!-- This interactive is PENDING, it should correspond to 2025_09_20_467e98fff8bf8066b436g-01(1). -->
-        <interactive xml:id="interactive-ch03-04-ex-10-1-intersection-b" width="85%" aspect="4:3" desmos="vqavop8m24">
+        <interactive xml:id="interactive-ch03-04-ex-10-1-intersection-b" width="85%" aspect="4:3" iframe="https://www.desmos.com/3d/4lhaeqz4e3">
           <!--<instructions>
             <p>You can minimize the side bar by clicking on the arrow icon. You can save a copy and create your own version of the graph by clicking on the "Save" button in the upper right corner of the graph. You can open in a new page from here:
             <url href="https://www.desmos.com/calculator/vqavop8m24" target="_blank" rel="noopener noreferrer">link to the graph</url></p>
@@ -154,16 +154,16 @@
         </interactive>
       </figure>
     </sidebyside>
-  </figure>
+  </figure>  
   <p>
     The graphs above show only the plots; you can drag and zoom them. To see the expressions behind them, or to save a copy and create your own version of the graphs, open them in a new page from here:
-    <url href="https://www.desmos.com/calculator/vqavop8m24" target="_blank" rel="noopener noreferrer">link to the left graph</url>,
-    <url href="https://www.desmos.com/calculator/vqavop8m24" target="_blank" rel="noopener noreferrer">link to the right graph</url>
+    <url href="https://www.desmos.com/3d/ki3e7dedmy" target="_blank" rel="noopener noreferrer">link to the left graph</url>,
+    <url href="https://www.desmos.com/3d/4lhaeqz4e3" target="_blank" rel="noopener noreferrer">link to the right graph</url>
   </p>
 
   <p>
     Then, in the curve you get when doing this intersection, you find the
-    slope of the tangent line to <m>f</m> at the point <m>(0,0,1)</m>, as
+    slope of the tangent line to <m>f</m> at the point <m>\left(\frac{\pi}{2},\frac{\pi}{4},\frac{1}{2}\right)</m>, as
     shown below:
   </p>
 
@@ -175,7 +175,7 @@
         <caption>The surface z equals f of x and y, with the directional derivative in the direction of unit vector u shown as the slope of a cross-section.</caption>
 
         <!-- This interactive is PENDING, it should correspond to 2025_09_20_467e98fff8bf8066b436g-02(1). -->
-        <interactive xml:id="interactive-ch03-04-ex-10-1-tangent-a" width="85%" aspect="4:3" desmos="vqavop8m24">
+        <interactive xml:id="interactive-ch03-04-ex-10-1-tangent-a" width="85%" aspect="4:3" iframe="https://www.desmos.com/3d/vhdmjklk9j">
           <!--<instructions>
             <p>You can minimize the side bar by clicking on the arrow icon. You can save a copy and create your own version of the graph by clicking on the "Save" button in the upper right corner of the graph. You can open in a new page from here:
             <url href="https://www.desmos.com/calculator/vqavop8m24" target="_blank" rel="noopener noreferrer">link to the graph</url></p>
@@ -195,7 +195,7 @@
         <caption>A cross-section of the surface z equals f of x and y, in the direction of the unit vector u.</caption>
 
         <!-- This interactive is PENDING, it should correspond to 2025_09_20_467e98fff8bf8066b436g-01(1). -->
-        <interactive xml:id="interactive-ch03-04-ex-10-1-tangent-b" width="85%" aspect="4:3" desmos="vqavop8m24">
+        <interactive xml:id="interactive-ch03-04-ex-10-1-tangent-b" width="85%" aspect="4:3" iframe="https://www.desmos.com/3d/4lhaeqz4e3">
           <!--<instructions>
             <p>You can minimize the side bar by clicking on the arrow icon. You can save a copy and create your own version of the graph by clicking on the "Save" button in the upper right corner of the graph. You can open in a new page from here:
             <url href="https://www.desmos.com/calculator/vqavop8m24" target="_blank" rel="noopener noreferrer">link to the graph</url></p>
@@ -214,10 +214,11 @@
   </figure>
   <p>
     The graphs above show only the plots; you can drag and zoom them. To see the expressions behind them, or to save a copy and create your own version of the graphs, open them in a new page from here:
-    <url href="https://www.desmos.com/calculator/vqavop8m24" target="_blank" rel="noopener noreferrer">link to the left graph</url>,
-    <url href="https://www.desmos.com/calculator/vqavop8m24" target="_blank" rel="noopener noreferrer">link to the right graph</url>
+    <url href="https://www.desmos.com/3d/vhdmjklk9j" target="_blank" rel="noopener noreferrer">link to the left graph</url>,
+    <url href="https://www.desmos.com/3d/4lhaeqz4e3" target="_blank" rel="noopener noreferrer">link to the right graph</url>
   </p>
-
+    </statement>
+  </example>
   <note>
     <p>
       Since we can now find rates of change in any direction, we have to
@@ -485,10 +486,10 @@
         <caption>The first octant part of the sphere centred at the origin with radius 3 and the point (2,1,2)</caption>
 
         <!-- This interactive is PENDING, it should correspond to 2025_09_20_467e98fff8bf8066b436g-07. -->
-        <interactive xml:id="interactive-ch03-04-ex-10-5" width="85%" aspect="4:3" desmos="vqavop8m24">
+        <interactive xml:id="interactive-ch03-04-ex-10-5" width="85%" aspect="4:3" iframe="https://www.desmos.com/3d/jhh1zhg9sm">
           <instructions>
             <p>You can minimize the side bar by clicking on the arrow icon. You can save a copy and create your own version of the graph by clicking on the "Save" button in the upper right corner of the graph. You can open in a new page from here:
-            <url href="https://www.desmos.com/calculator/vqavop8m24" target="_blank" rel="noopener noreferrer">link to the graph</url></p>
+            <url href="https://www.desmos.com/3d/jhh1zhg9sm" target="_blank" rel="noopener noreferrer">link to the graph</url></p>
           </instructions>
           <static>
             <image source="/images/2025_09_20_467e98fff8bf8066b436g-07.png">

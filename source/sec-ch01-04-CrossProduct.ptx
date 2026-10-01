@@ -332,7 +332,7 @@
       <figure xml:id="fig-ch01-04-ex-4-2">
         <caption>Vector <m>\vec{u}=\langle 0,2,0\rangle</m>, and vector <m>\vec{v}=\langle 0,0,4\rangle</m>, in <m>xyz</m>-space.</caption>
         <interactive xml:id="interactive-ch01-04-ex-4-2" variant="minimal" width="90%" aspect="3:2"
-        calcplot3d="type=vector;vector=%3C0,%202,%200%3E;visible=true;color=rgb(255,193,7);size=2;initialpt=(0,0,0);dashed=false&amp;type=vector;vector=%3C0,%200,%204%3E;visible=true;color=rgb(30,136,229);size=2;initialpt=(0,0,0);dashed=undefined&amp;type=text;text=v~%3C0%2C0%2C4%3E;visible=true;point=(0,0.2,4);color=rgb(30,136,229);font=Times%20New%20Roman;fontsize=14pt;bold=true;italic=false;fontmath=true;align=Lower-right&amp;type=text;text=u~%3C0%2C2%2C0%3E;visible=true;point=(0,2.5,0);color=rgb(255,193,7);font=Times%20New%20Roman;fontsize=14pt;bold=true;italic=false;fontmath=true;align=Upper-right&amp;type=window;showfunnot=false;hsrmode=0;nomidpts=true;anaglyph=-1;center=8.236391035463319,4.755282581475766,3.0901699437494745,1;focus=0,0,0,1;up=0,0,2,1;transparent=false;alpha=140;twoviews=false;unlinkviews=false;axisextension=0.7;shownormals=false;shownormalsatpts=false;xaxislabel=x;yaxislabel=y;zaxislabel=z;edgeson=true;faceson=true;showbox=true;showaxes=true;showticks=true;perspective=true;centerxpercent=0.5;centerypercent=0.5;rotationsteps=30;autospin=true;xygrid=false;yzgrid=false;xzgrid=false;gridsonbox=true;gridplanes=false;gridcolor=rgb(128,128,128);lastaddedsurfaceactive=true;disabletrace=false;activefun=-1;xmin=-4;xmax=4;ymin=-4;ymax=4;zmin=-4;zmax=4;xscale=2;yscale=2;zscale=2;zcmin=-8;zcmax=8;xscalefactor=1;yscalefactor=1;zscalefactor=1;tracemode=0;keep2d=false;zoom=0.51">
+        calcplot3d="type=vector;vector=%3C0,%202,%200%3E;visible=true;color=rgb(255,193,7);size=2;initialpt=(0,0,0);dashed=false&amp;type=vector;vector=%3C0,%200,%204%3E;visible=true;color=rgb(30,136,229);size=2;initialpt=(0,0,0);dashed=undefined&amp;type=text;text=v~%3C0%2C0%2C4%3E;visible=true;point=(0,0.2,4);color=rgb(30,136,229);font=Times%20New%20Roman;fontsize=14pt;bold=true;italic=false;fontmath=true;align=Lower-right&amp;type=text;text=u~%3C0%2C2%2C0%3E;visible=true;point=(0,2.5,0);color=rgb(255,193,7);font=Times%20New%20Roman;fontsize=14pt;bold=true;italic=false;fontmath=true;align=Upper-right&amp;type=window;showfunnot=false;hsrmode=0;nomidpts=true;anaglyph=-1;center=8.236391035463319,4.755282581475766,3.0901699437494745,1;focus=0,0,0,1;up=0,0,2,1;transparent=false;alpha=140;twoviews=false;unlinkviews=false;axisextension=0.7;shownormals=false;shownormalsatpts=false;xaxislabel=x;yaxislabel=y;zaxislabel=z;edgeson=true;faceson=true;showbox=true;showaxes=true;showticks=true;perspective=true;centerxpercent=0.5;centerypercent=0.5;rotationsteps=30;autospin=true;xygrid=false;yzgrid=false;xzgrid=false;gridsonbox=true;gridplanes=false;gridcolor=rgb(128,128,128);lastaddedsurfaceactive=true;disabletrace=false;activefun=-1;xmin=-4;xmax=4;ymin=-4;ymax=4;zmin=-4;zmax=4;xscale=2;yscale=2;zscale=2;zcmin=-8;zcmax=8;xscalefactor=1;yscalefactor=1;zscalefactor=1;tracemode=0;keep2d=false;zoom=0.4">
           <instructions>
             <p>
               Drag with the mouse to rotate the surface. You can open the plot in a new page from here:
@@ -527,6 +527,27 @@
       </description>
     </image>
   </figure>
+
+  <figure xml:id="Cross-Product-Animation-Web" component="web">
+    <caption>An animation that illustrates the cross product of two vectors with fixed length and variable angle in between.</caption>
+    <image source="images/GIF/L5-AnimatedExample.gif" width="50%">
+        <shortdescription>
+            An animation that illustrates the cross product of two vectors with fixed length and variable angle in between.
+        </shortdescription>
+    </image>
+  </figure>
+
+  <figure xml:id="Cross-Product-Animation-Print" component="print">
+    <caption>For an animated version of this figure, see the web version of this figure at the
+    <url href="https://kostaskydoniatis-lang.github.io/PreText-Calculus-III--test" target="_blank" rel="noopener noreferrer">online notes</url></caption>
+    <image source="images/GIF/L5-AnimatedExample.jpg" width="50%">
+        <shortdescription>
+            An animation that illustrates the cross product of two vectors with fixed length and variable angle in between.
+        </shortdescription>
+    </image>
+  </figure>
+
+  <url href="https://www.desmos.com/3d/nr65ian5ye" target="_blank" rel="noopener noreferrer">link to the graph of the animation</url>
 
   <example xml:id="example-ch01-04-ex-4-6">
     <statement>

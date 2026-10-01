@@ -403,6 +403,30 @@
   <!--\caption*{From openstax, Calculus Volume 3, Section 2.2}-->
   <!--\includegraphics[max width=0.7\textwidth]{2025_08_04_6f11792a371c74850db7g-5}-->
 
+
+  <figure xml:id="Dot-Product-Animation-Web" component="web">
+    <caption>An animation that illustrates the dot product of two vectors with fixed length and variable angle in between.</caption>
+    <image source="images/GIF/L4-AnimatedExample.gif" width="50%">
+        <shortdescription>
+            An animation that illustrates the dot product of two vectors with fixed length and variable angle in between.
+        </shortdescription>
+    </image>
+  </figure>
+
+  <figure xml:id="Dot-Product-Animation-Print" component="print">
+    <caption>For an animated version of this figure, see the web version of this figure at the
+    <url href="https://kostaskydoniatis-lang.github.io/PreText-Calculus-III--test" target="_blank" rel="noopener noreferrer">online notes</url></caption>
+    <image source="images/GIF/L4-AnimatedExample.jpg" width="50%">
+        <shortdescription>
+            An animation that illustrates the dot product of two vectors with fixed length and variable angle in between.
+        </shortdescription>
+    </image>
+  </figure>
+
+  <url href="https://www.desmos.com/calculator/bhkhtavyvj" target="_blank" rel="noopener noreferrer">link to the graph of the animation</url>
+
+
+
   <remark>
     <p>
       <ul>
