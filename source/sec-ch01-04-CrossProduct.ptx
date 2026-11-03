@@ -47,6 +47,7 @@
      "$\mathbf{u} \times \mathbf{v}=\vec{0}, \mathbf{u}$ and $\mathbf{v}$" comma
      inside the maths (Note: Parallel Vectors); "What is $\mathbf{v} \times
      \mathbf{u}$ ?" spacing.
+     [2026-11-03: fixed in source (lecture-notes audit C5, C6): the two adjacent <m>s merged; the Parallel Vectors comma and the area note's comma now outside the math.]
  14. Every \newpage/\vspace/\hspace, the figure[H] wrappers and the hand a/b/c/d
      label rows dropped.
  15. Side-by-side interactives follow the fix you made in sec-ch01-01-VectorsIn2D.ptx:
@@ -55,6 +56,9 @@
      per panel (top left, top right, bottom left, bottom right). Uncomment to restore the per-panel form.
      NOTE: all these panels still share the placeholder graph, so every link below
      goes to the same page until the real graph ids land.
+     [2026-11-03: fixed in source (lecture-notes audit A41: three vectors u, v, w in the properties remark).]
+     [2026-11-03: fixed in source and .tex (lecture-notes audit Section D): D25:
+     remark title "Cross Product Computational Definition".]
 -->
 
 <section xml:id="sec-ch01-04-CrossProduct" xmlns:xi="http://www.w3.org/2001/XInclude">
@@ -292,8 +296,7 @@
         <li>
           <p>
             For nonzero <m>\vec{u}</m> and <m>\vec{v}</m>, the cross product
-            is not commutative. In fact, <m>\vec{u} \times \vec{v}=</m>
-            <m>-(\vec{v} \times \vec{u})</m> (they have the same length, but
+            is not commutative. In fact, <m>\vec{u} \times \vec{v}=-(\vec{v} \times \vec{u})</m> (they have the same length, but
             point in opposite directions).
           </p>
         </li>
@@ -385,7 +388,7 @@
   </example>
 
   <definition>
-    <title>Cross Products Computational Definition</title>
+    <title>Cross Product Computational Definition</title>
 
     <statement>
       <p>
@@ -438,7 +441,7 @@
 
     <p>
       Given two vectors <m>\vec{u}</m> and <m>\vec{v}</m>, if
-      <m>\vec{u} \times \vec{v}=\vec{0}, \vec{u}</m> and <m>\vec{v}</m> are
+      <m>\vec{u} \times \vec{v}=\vec{0}</m>, <m>\vec{u}</m> and <m>\vec{v}</m> are
       parallel (lie on the same line).
     </p>
   </note>
@@ -512,7 +515,7 @@
 
     <p>
       Given two nonzero vectors <m>\vec{u}</m> and
-      <m>\vec{v},|\vec{u} \times \vec{v}|</m> is the area of the
+      <m>\vec{v}</m>, <m>|\vec{u} \times \vec{v}|</m> is the area of the
       parallelogram defined by <m>\vec{u}</m> and <m>\vec{v}</m>.
     </p>
   </remark>
@@ -597,7 +600,7 @@
     </p>
 
     <p>
-      Given two vectors <m>\vec{u}</m> and <m>\vec{v}</m> in
+      Given three vectors <m>\vec{u}</m>, <m>\vec{v}</m> and <m>\vec{w}</m> in
       <m>x y z</m>-space and <m>a, b</m> real numbers, then
     </p>
 

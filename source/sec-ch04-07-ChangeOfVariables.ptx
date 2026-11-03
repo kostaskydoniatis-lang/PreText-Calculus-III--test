@@ -27,6 +27,9 @@
      prose (no <xref>): the example it describes (f=x^2+y^2 over the unit circle) is
      not Example 19.2 of sec-ch04-06 (f=x-y^2 over the disk of radius 2), so the
      reference is left for you to fix. "Lets" (no apostrophe) preserved.
+     [2026-11-03: fixed in source and .tex (lecture-notes audit B3). The reference is
+     dropped and the two sentences are now one: "Suppose we want to write, in polar
+     coordinates, ... net volume bounded by ... restricted to the circle of radius 1."]
   7. "Example 20.2" (intro, display, part (a)) + the two "[Continuation of 20.2]"
      boxes (part (b) with its picture; parts (c) and (d)) merged into ONE <example>:
      statement = intro, display, sentence, parts (a)-(d) as paragraphs; four
@@ -55,12 +58,17 @@
      \textwidth, \textwidth, 0.7\textwidth).
  13. No \mathbf in this file. The quoted "extra" is a <q>.
  14. Source quirks preserved: "restricted to the circle of radius 1 ." (space before
-     the period); "( $u, v$ )" spacing; "We call such pair of maps"; "y= x+1" gives
-     "\frac{u+v}{2}+1=  \Rightarrow" (dangling "=") in 20.2 (b), copied verbatim;
+     the period) [2026-11-03: fixed with note 6]; "( $u, v$ )" spacing; "We call such pair of maps"; "y= x+1" gives
+     "\frac{u+v}{2}+1=  \Rightarrow" (dangling "=") in 20.2 (b), copied verbatim [2026-11-03: dangling "=" removed, and (1-v^4) corrected to (1-v)^4];
      "u = v +y +y" step; "the new bounds of integration and from (c)"; the
      u-substitution note writes "dx" and "du" both with and without spacing.
+     [2026-11-03: fixed in source (lecture-notes audit C22): \not = is now \neq in the 20.1 remark.]
+     [2026-11-03: fixed in source and .tex (lecture-notes audit E4): the "( $u, v$ )" spacing is now <m>(...)</m>.]
  15. Every \newpage/\vspace, the figure[H]/center wrappers, \captionsetup and \\
      dropped.
+     [2026-11-03: fixed in source and .tex (lecture-notes audit Section D): D17 / PT
+     C35: "such a pair", "we have <m>56...</m>", <m>w</m>-substitution.]
+     [2026-11-03: fixed in source and .tex (lecture-notes audit E1, E11): OpenStax citations now read "From OpenStax, Calculus Volume 3, Section N"; integrands that are sums or differences are now parenthesised before the differential.]
 -->
 
 <section xml:id="sec-ch04-07-ChangeOfVariables" xmlns:xi="http://www.w3.org/2001/XInclude">
@@ -68,13 +76,9 @@
   <title>Change of Variables for Double Integrals</title>
 
   <p>
-    Lets revisit Example 2 from the previous topic:
-  </p>
-
-  <p>
-    Our goal was to write, in polar coordinates, an iterated integral that
-    gives the net volume bounded <m>f(x, y)=x^{2}+y^{2}</m> and the
-    <m>x y</m>-plane, restricted to the circle of radius 1 .
+    Suppose we want to write, in polar coordinates, an iterated integral that
+    gives the net volume bounded by <m>f(x, y)=x^{2}+y^{2}</m> and the
+    <m>x y</m>-plane, restricted to the circle of radius 1.
   </p>
 
   <figure xml:id="fig-ch04-07-region-r">
@@ -236,7 +240,7 @@
       Notice that if we removed the <m>\frac{1}{x}</m> in
       <m>d u=\frac{1}{x} d x</m>, the integral in terms of <m>u</m> would be
       <md>
-        \int_{0}^{1} ue^{-u}  d u = 1-2e^{-1} \not = \frac{1}{2} =  \int_{0}^{1} u d u
+        \int_{0}^{1} ue^{-u}  d u = 1-2e^{-1} \neq \frac{1}{2} =  \int_{0}^{1} u d u
       </md>
       which would give us a different answer.
     </p>
@@ -263,15 +267,15 @@
   <p>
     Our goal is to find functions <m>g(u, v)</m> and <m>h(u, v)</m> such
     that we can write <m>x= g(u, v), y=h(u, v)</m>; in such a way that
-    every point ( <m>u, v</m> ) in <m>G</m> is mapped to a unique point
-    ( <m>x, y</m> ) in <m>R</m> and every point in <m>R</m> has a point in
-    <m>G</m> mapped to it. We call such pair of maps <m>g(u, v)</m> and
+    every point <m>(u, v)</m> in <m>G</m> is mapped to a unique point
+    <m>(x, y)</m> in <m>R</m> and every point in <m>R</m> has a point in
+    <m>G</m> mapped to it. We call such a pair of maps <m>g(u, v)</m> and
     <m>h(u, v)</m> a one-to-one and onto map <m>T</m> from <m>G</m> to
     <m>R</m>.
   </p>
 
   <figure xml:id="fig-ch04-07-transformation">
-    <caption><m>g</m> and <m>h</m> map <m>G</m> into <m>R</m> (from openstax)</caption>
+    <caption><m>g</m> and <m>h</m> map <m>G</m> into <m>R</m> (from OpenStax, Calculus Volume 3, Section 5.7)</caption>
 
     <image source="/images/2025_10_28_8868e6caf4ea05f767a6g-3.jpg" width="50%">
       <shortdescription>A region G in the uv-axis system is mapped via the functions x equals g of u and v, and y equals h of u and v, onto the region R in the xy-axis system.</shortdescription>
@@ -396,8 +400,8 @@
         <md alignment="gather">
           <mrow>x= 0 \hspace{3mm} \Rightarrow \hspace{3mm} \frac{u+v}{2}= 0  \hspace{3mm} \Rightarrow \hspace{3mm} u +v = 0 \hspace{3mm}\Rightarrow\hspace{3mm} u = -v</mrow>
           <mrow>x= \frac{1}{2} \hspace{3mm} \Rightarrow \hspace{3mm} \frac{u+v}{2}= \frac{1}{2}  \hspace{3mm} \Rightarrow \hspace{3mm} u +v = 1 \hspace{3mm}\Rightarrow\hspace{3mm} u = 1-v</mrow>
-          <mrow>y= x-1 \hspace{3mm} \Rightarrow \hspace{3mm} \frac{u-v}{2}= \frac{u+v}{2}-1=  \hspace{3mm} \Rightarrow \hspace{3mm} u-v = u+v -2 \hspace{3mm}\Rightarrow\hspace{3mm} -2v =- 2  \hspace{3mm}\Rightarrow\hspace{3mm} v = 1</mrow>
-          <mrow>y= x+1 \hspace{3mm} \Rightarrow \hspace{3mm} \frac{u-v}{2}= \frac{u+v}{2}+1=  \hspace{3mm} \Rightarrow \hspace{3mm} u-v = u+v +2 \hspace{3mm}\Rightarrow\hspace{3mm} -2v = 2  \hspace{3mm}\Rightarrow\hspace{3mm} v =- 1</mrow>
+          <mrow>y= x-1 \hspace{3mm} \Rightarrow \hspace{3mm} \frac{u-v}{2}= \frac{u+v}{2}-1  \hspace{3mm} \Rightarrow \hspace{3mm} u-v = u+v -2 \hspace{3mm}\Rightarrow\hspace{3mm} -2v =- 2  \hspace{3mm}\Rightarrow\hspace{3mm} v = 1</mrow>
+          <mrow>y= x+1 \hspace{3mm} \Rightarrow \hspace{3mm} \frac{u-v}{2}= \frac{u+v}{2}+1  \hspace{3mm} \Rightarrow \hspace{3mm} u-v = u+v +2 \hspace{3mm}\Rightarrow\hspace{3mm} -2v = 2  \hspace{3mm}\Rightarrow\hspace{3mm} v =- 1</mrow>
         </md>
       </p>
 
@@ -436,18 +440,18 @@
 
     <solution>
       <p>
-        From the substitution choice we have the
+        From the substitution choice we have
         <m>56(x+y)^3(x-y)^2 = 56 u^3v^2</m>, from (b) we have the new bounds
         of integration and from (c) we have the Jacobian. Hence
         <md alignment="gather">
           <mrow>\int_{0}^{1/2} \int_{x-1}^{x+1} 56(x+y)^3(x-y)^2 d y d x = \int_{-1}^{1} \int_{-v}^{1-v} 56u^3v^2 \left | J \right | d u d v = \int_{-1}^{1} \int_{-v}^{1-v} 56u^3v^2 \left | - \frac{1}{2} \right | du d v</mrow>
-          <mrow>= \int_{-1}^{1} \int_{-v}^{1-v} 28u^3v^2 du dv = \int_{-1}^1 \left . 7 u^4v^2 \right |^{1-v}_{-v} dv = \int_{-1}^1 7(1-v)^4v^2 - 7 (-v)^4v^2 dv</mrow>
-          <mrow>= \int_{-1}^1 7(1-v^4)v^2 dv - \int_{-1}^1  7 v^6dv =  \int_{-1}^1 7(1-v^4)v^2 dv  -\left . v^7 \right |^1_{-1} =  \int_{-1}^1 7(1-v^4)v^2 dv -2</mrow>
+          <mrow>= \int_{-1}^{1} \int_{-v}^{1-v} 28u^3v^2 du dv = \int_{-1}^1 \left . 7 u^4v^2 \right |^{1-v}_{-v} dv = \int_{-1}^1 \left(7(1-v)^4v^2 - 7 (-v)^4v^2\right) dv</mrow>
+          <mrow>= \int_{-1}^1 7(1-v)^4v^2 dv - \int_{-1}^1  7 v^6dv =  \int_{-1}^1 7(1-v)^4v^2 dv  -\left . v^7 \right |^1_{-1} =  \int_{-1}^1 7(1-v)^4v^2 dv -2</mrow>
         </md>
       </p>
 
       <p>
-        For the first integral we will use the w-substitution
+        For the first integral we will use the <m>w</m>-substitution
       </p>
 
       <p>
@@ -456,7 +460,7 @@
 
       <p>
         <md alignment="gather">
-          <mrow>\int_2^0 7 w^4(1-w)^2 (-dw) -2 = 7\int_0^2 w^4-2w^5+w^6 dw -2 = 7 \left . \left(\frac{w^5}{5}-\frac{w^6}{3}+\frac{w^7}{7}\right) \right |_0^2  -2</mrow>
+          <mrow>\int_2^0 7 w^4(1-w)^2 (-dw) -2 = 7\int_0^2 (w^4-2w^5+w^6) dw -2 = 7 \left . \left(\frac{w^5}{5}-\frac{w^6}{3}+\frac{w^7}{7}\right) \right |_0^2  -2</mrow>
           <mrow>= 7  \left(\frac{2^5}{5}-\frac{2^6}{3}+\frac{2^7}{7}\right) -2 = \frac{322}{15}</mrow>
         </md>
       </p>

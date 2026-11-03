@@ -50,6 +50,8 @@
      mode) with \amp kept.
  10. Cross-references: "In Example 15.2 we see" -> <xref>; "as in example 15.3",
      "as in Example 15.3", "found in Example 15.3" -> <xref>s (word dropped).
+     [2026-11-03: "In Example 15.2 we see" now points to 15.3 here and in the .tex;
+     15.2 (xy on the quarter circle) is never negative, 15.3 is the one below the plane.]
      Relative references left as prose: "Below you can see" (15.1), "From our work
      in the first remark", "as we saw in the picture above".
  11. \mathbf{r}, \mathbf{r}^{\prime}, \mathbf{r}' to \vec{...}. Everything else
@@ -63,6 +65,10 @@
      itself".
  15. Every \newpage/\vspace/\hspace, the figure[H]/center/subfigure wrappers,
      \captionsetup and \\ dropped.
+     [2026-11-03: fixed in source (lecture-notes audit A46: \vec{r}'; A47: \Delta s_k).]
+     [2026-11-03: fixed in source and .tex (lecture-notes audit Section D): D13 / PT
+     C15: "piece of <m>\vec{r}(t)</m>"; "As in previous sections".]
+     [2026-11-03: fixed in source and .tex (lecture-notes audit E1): OpenStax citations now read "From OpenStax, Calculus Volume 3, Section N".]
 -->
 
 <section xml:id="sec-ch04-02-ScalarLineIntegrals" xmlns:xi="http://www.w3.org/2001/XInclude">
@@ -136,7 +142,7 @@
     <p>
       Moreover, by the Fundamental Theorem of Calculus, we have that
       <men xml:id="men-ch04-02-arc-length-derivative">
-        s^{\prime}(t)=\frac{d s}{d t}=\frac{d}{d t}\left(\int_{a}^{t}\left|\vec{r}^{\prime}(\tau)\right| d \tau\right)=\left|r^{\prime}(t)\right|
+        s^{\prime}(t)=\frac{d s}{d t}=\frac{d}{d t}\left(\int_{a}^{t}\left|\vec{r}^{\prime}(\tau)\right| d \tau\right)=\left|\vec{r}^{\prime}(t)\right|
       </men>.
     </p>
 
@@ -241,7 +247,7 @@
   </p>
 
   <figure xml:id="fig-ch04-02-partitioned-curve">
-    <caption>Openstax Calculus 3, Section 6.2</caption>
+    <caption>From OpenStax, Calculus Volume 3, Section 6.2</caption>
 
     <image source="/images/2025_10_09_748feeae06a4ec211266g-3.jpg" width="50%">
       <shortdescription>A curve segment partitioned into smaller pieces.</shortdescription>
@@ -253,14 +259,14 @@
 
   <p>
     The curve <m>\vec{r}(t)</m> (in blue) partitioned into <m>n</m> pieces
-    of length <m>\Delta s_{i}</m> (from OpenStax Vol 3)
+    of length <m>\Delta s_{k}</m> (from OpenStax, Calculus Volume 3, Section 6.2)
   </p>
 
   <p>
     Each rectangle has base length <m>\Delta s_{k}</m> and height
     <m>f\left(x\left(t_{k}\right), y\left(t_{k}\right)\right)</m>, where
     <m>\left(x\left(t_{k}\right), y\left(t_{k}\right)\right)</m> is a point
-    on the <m>k</m>-th piece of the <m>\vec{r}(t)</m>.
+    on the <m>k</m>-th piece of <m>\vec{r}(t)</m>.
   </p>
 
   <p>
@@ -301,7 +307,7 @@
 
   <note>
     <p>
-      As in previous examples, <m>\vec{r}(t)</m> being smooth means that it
+      As in previous sections, <m>\vec{r}(t)</m> being smooth means that it
       is differentiable (has no sharp edges and doesn't cross/intersect
       itself).
     </p>
@@ -451,7 +457,7 @@
 
   <note>
     <p>
-      In <xref ref="example-ch04-02-ex-15-2"/> we see that part of the area
+      In <xref ref="example-ch04-02-ex-15-3"/> we see that part of the area
       is below the <m>x y</m>-plane. This area is still being added, but as
       a negative number.
     </p>

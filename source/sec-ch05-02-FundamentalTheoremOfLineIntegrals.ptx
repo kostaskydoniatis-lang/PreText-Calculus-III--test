@@ -39,6 +39,7 @@
      names the potential "\phi" in the statement and "\varphi" in the solution; both
      kept. The .tex's "\textbf{ From now on, we will assume ...}" sentence is an
      <alert>.
+     [2026-11-03: fixed in source (lecture-notes audit C21): Example 24.6's statement now uses \varphi as well.]
   9. Mathematics kept verbatim, including the brace-grouped system of 24.1
      (\begin{matrix}, ptx_check false positive), \cancelto (24.7), \ldots/\cdots, the
      \text{...} rows; empty "\\" rows dropped; trailing periods/commas moved after
@@ -54,6 +55,10 @@
      0.29\textwidth, max width=0.25\textwidth).
  13. Every \newpage/\vspace/\hspace, the figure[H]/center/subfigure wrappers,
      \captionsetup and \\ dropped.
+     [2026-11-03: fixed in source and .tex (lecture-notes audit Section D): D21 / PT
+     C68: "scalar-valued", "looks like / does not look like", no space before the
+     period after \vec F.]
+     [2026-11-03: fixed in source and .tex (lecture-notes audit E1, E8, E11): OpenStax citations now read "From OpenStax, Calculus Volume 3, Section N"; "piece-wise" is now "piecewise"; integrands that are sums or differences are now parenthesised before the differential.]
 -->
 
 <section xml:id="sec-ch05-02-FundamentalTheoremOfLineIntegrals" xmlns:xi="http://www.w3.org/2001/XInclude">
@@ -100,7 +105,7 @@
       <p>
         A vector field
         <m>\vec{F}=\langle f(x, y, z), g(x, y, z), h(x, y, z)\rangle</m> is
-        said to be conservative if there exists a scalar valued function
+        said to be conservative if there exists a scalar-valued function
         <m>\varphi(x, y, z)</m>, with continuous partial derivatives, such
         that
         <md>
@@ -180,11 +185,11 @@
 
   <p>
     This is an example of how a connected and simply connected region
-    looks/does not look like:
+    looks like / does not look like:
   </p>
 
   <figure xml:id="fig-ch05-02-connected-regions">
-    <caption>From openstax vol 3</caption>
+    <caption>From OpenStax, Calculus Volume 3, Section 6.3</caption>
 
     <image source="/images/2025_11_14_290fb7938ef82f914ca4g-02-1.png" width="50%">
       <shortdescription>On the first row there are three simply connected regions: the region enclosed by a trapezoid, the region enclosed by a simple closed smooth curve and the region enclosed by a hexagon. On the second row there are three connected but not simply connected regions: the region enclosed by a trapezoid but excluding the region of a disk inside, the region enclosed by a simple closed smooth curve but excluding the region of a disk inside, and the region enclosed by a hexagon but excluding the region of a disk as well as another circular region from its interior. On the third row there is a region that is not connected, consisting of the regions enclosed by two non-intersecting simple closed smooth curves.</shortdescription>
@@ -259,8 +264,8 @@
         <m>\varphi_x = 3x^2+2xy+y^2</m> and <m>\varphi_y = x^2+2xy+1</m>.
         Now:
         <md alignment="gather">
-          <mrow>\int \varphi_x \ dx = \int 3x^2+2xy+y^2 \ dx = x^3 +x^2y + y^2x +f(y)</mrow>
-          <mrow>\int \varphi_y \ dy = \int x^2 +2xy+1 dy = x^2y+xy^2+y +g(x)</mrow>
+          <mrow>\int \varphi_x \ dx = \int (3x^2+2xy+y^2) \ dx = x^3 +x^2y + y^2x +f(y)</mrow>
+          <mrow>\int \varphi_y \ dy = \int (x^2 +2xy+1) dy = x^2y+xy^2+y +g(x)</mrow>
         </md>
         Notice that the terms of the above polynomials that depend on both
         <m>x</m> and <m>y</m> are equal, as one would expect since their
@@ -289,8 +294,8 @@
         <m>\varphi_x = 2 x y-9 x^{2}</m> and <m>\varphi_y = 2y+x^{2}+1</m>.
         Now:
         <md alignment="gather">
-          <mrow>\int \varphi_x \ dx = \int 2 x y-9 x^2 \ dx = x^2y -3x^3 +f(y)</mrow>
-          <mrow>\int \varphi_y \ dy = \int 2y+x^{2}+1 dy = y^2+x^2y+y  +g(x)</mrow>
+          <mrow>\int \varphi_x \ dx = \int (2 x y-9 x^2) \ dx = x^2y -3x^3 +f(y)</mrow>
+          <mrow>\int \varphi_y \ dy = \int (2y+x^{2}+1) dy = y^2+x^2y+y  +g(x)</mrow>
         </md>
         Notice that the terms of the above polynomials that depend on both
         <m>x</m> and <m>y</m> are equal, as one would expect since their
@@ -399,7 +404,7 @@
         <md alignment="gather">
           <mrow>\vec r(t)=\langle 0,0 \rangle + t \langle 1,1 \rangle = \langle t,t \rangle, \ 0\leq t \leq 1, \ \vec r'(t) = \langle 1,1 \rangle</mrow>
           <mrow>\vec F (\vec r (t)) = \langle t^3 ,  t^3+1 \rangle, \  \vec F (\vec r (t))\cdot \vec r ' (t) = t^3+t^3+1 = 2t^3+1</mrow>
-          <mrow>\int_0^1 \vec F (\vec r (t))\cdot \vec r ' (t) \ dt = \int_0^1 2t^3+1 \ dt =\left . \frac{t^4}{2}+t \right |_0^1 = \frac{1}{2}+1  = \frac{3}{2}</mrow>
+          <mrow>\int_0^1 \vec F (\vec r (t))\cdot \vec r ' (t) \ dt = \int_0^1 (2t^3+1) \ dt =\left . \frac{t^4}{2}+t \right |_0^1 = \frac{1}{2}+1  = \frac{3}{2}</mrow>
         </md>
       </p>
     </solution>
@@ -428,7 +433,7 @@
         <md>
           \int_{C} \vec{F} \cdot \vec{T} d s=\varphi(B)-\varphi(A)
         </md>,
-        where <m>C</m> is any (piece-wise) smooth path from the point
+        where <m>C</m> is any (piecewise) smooth path from the point
         <m>A</m> to the point <m>B</m>.
       </p>
     </statement>
@@ -437,10 +442,10 @@
   <example xml:id="example-ch05-02-ex-24-6">
     <statement>
       <p>
-        Verify that the function <m>\phi (x,y)=\frac{x^2y^2}{2}+y</m>
-        satisfies <m>\nabla \phi=\vec{F}</m>, where
+        Verify that the function <m>\varphi (x,y)=\frac{x^2y^2}{2}+y</m>
+        satisfies <m>\nabla \varphi=\vec{F}</m>, where
         <m>\vec{F}=\left\langle xy^{2}, y x^2+1\right\rangle</m>. Use the
-        fundamental theorem of line integrals to evaluate the vector line
+        Fundamental Theorem of Line Integrals to evaluate the vector line
         integral over the path shown below.
       </p>
 
@@ -514,7 +519,7 @@
         <m>C_1</m> from point <m>P_1</m> to point <m>P_2</m>, <m>C_2</m>
         from <m>P_2</m> to <m>P_3</m>, <m>\ldots</m>, and <m>C_n</m> from
         <m>P_{n}</m> all the way back to <m>P_1</m> and assume that
-        <m>\nabla \varphi = \vec F</m> . Then
+        <m>\nabla \varphi = \vec F</m>. Then
         <md alignment="gather">
           <mrow>\int_C \vec F \cdot \vec T \ ds = \int_{C_1} \vec F \cdot \vec T \ ds + \int_{C_2} \vec F \cdot \vec T \ ds +\cdots + \int_{C_n} \vec F \cdot \vec T \ ds =</mrow>
           <mrow>\left ( \varphi (P_2) - \varphi (P_1)\right ) +\left ( \varphi (P_3) - \varphi (P_2)\right ) + \cdots + \left ( \varphi (P_1) - \varphi (P_n)\right ) =</mrow>
@@ -550,8 +555,8 @@
         field are polynomials defined on the entire <m>xy</m>-plane. Hence
         one can apply the test
         <m>f_y = \frac{\partial}{\partial y}y = \frac{\partial}{\partial x}x = g_x</m>
-        which yields the same conclusion. By the fundamental theorem of
-        line integrals and the loop property
+        which yields the same conclusion. By the Fundamental Theorem of
+        Line Integrals and the loop property
         <md>
           \oint_C \vec F\cdot \vec T ds = 0
         </md>

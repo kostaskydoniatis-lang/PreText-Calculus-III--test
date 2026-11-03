@@ -31,6 +31,11 @@
      NOTE the first pair's alt texts read "A local maximum ... bottom of a locally
      bowl-shaped surface" (left) and "A local minimum ... top of a locally hill-shaped
      surface" (right), the opposite of the caption; kept verbatim, not fixed.
+     [2026-11-03: fixed in source and .tex. The images are single-variable curves
+     (left = hilltop maximum, right = valley minimum). The outer caption now reads
+     "local maximum on the left, ... local minimum on the right", matching the .tex,
+     and both panels' caption, shortdescription and description use the new .tex alt
+     text.]
   6. Example 12.1 has no solution box; its statement says "The pictures below show"
      and the pair sits AFTER \end{example} in the .tex, so it is a section-level figure
      right after the example. Example 12.4's picture is inside its statement, with
@@ -55,8 +60,11 @@
      "( $a, b$ )" spacing throughout; "$f(x, y), f$ has a saddle point" with f inside
      the math; "Given a function $f(x, y)$ :"; "local maximums/minimums"; Example 12.4's
      question ends with "saddle point." and its solution never says "saddle".
+     [2026-11-03: fixed in source (lecture-notes audit C6, C10): "If <m>(a, b)</m> is a critical point ... condition 1,"; the saddle-point comma now outside the math.]
+     [2026-11-03: fixed in source and .tex (lecture-notes audit E4): the "( $a, b$ )" spacing is now <m>(...)</m>.]
  14. Every \newpage/\vspace/\hspace, the figure[H]/center/subfigure wrappers,
      \captionsetup and \\ dropped.
+     [2026-11-03: fixed in source (lecture-notes audit A40: Condition 2 rewritten).]
 -->
 
 <section xml:id="sec-ch03-06-CriticalPoints" xmlns:xi="http://www.w3.org/2001/XInclude">
@@ -88,11 +96,11 @@
   </note>
 
   <figure xml:id="fig-ch03-06-local-min-max">
-    <caption>A function with a local minimum on the left, with a local maximum on the right.</caption>
+    <caption>A function with a local maximum on the left, with a local minimum on the right.</caption>
 
     <sidebyside widths="45% 45%" margins="auto" valign="middle">
       <figure xml:id="fig-ch03-06-local-min-max-a">
-        <caption>A local maximum of a function f(x,y) shown as the bottom of a locally bowl-shaped surface.</caption>
+        <caption>A local maximum of a function f(x) at x = a: the top of a hill, with f(a) greater than or equal to f(x) for x between a minus h and a plus h.</caption>
 
         <!-- This interactive is PENDING, it should correspond to 2025_09_20_48d64282dad3782ea2aeg-1(1)-1. -->
         <interactive xml:id="interactive-ch03-06-local-min-max-a" width="85%" aspect="4:3" desmos="vqavop8m24">
@@ -102,9 +110,9 @@
           </instructions>-->
           <static>
             <image source="/images/2025_09_20_48d64282dad3782ea2aeg-1-1-1.png">
-              <shortdescription>A local maximum of a function f(x,y) shown as the bottom of a locally bowl-shaped surface.</shortdescription>
+              <shortdescription>A local maximum of a function f(x) at x = a: the top of a hill, with f(a) greater than or equal to f(x) for x between a minus h and a plus h.</shortdescription>
               <description>
-                <p>A local maximum of a function <m>f(x,y)</m> shown as the bottom of a locally bowl-shaped surface.</p>
+                <p>A local maximum of a function <m>f(x)</m> at <m>x = a</m>: the top of a hill, with <m>f(a) \geq f(x)</m> for <m>x</m> between <m>a-h</m> and <m>a+h</m>.</p>
               </description>
             </image>
           </static>
@@ -112,7 +120,7 @@
       </figure>
 
       <figure xml:id="fig-ch03-06-local-min-max-b">
-        <caption>A local minimum of a function f(x,y) shown as the top of a locally hill-shaped surface.</caption>
+        <caption>A local minimum of a function f(x) at x = a: the bottom of a valley, with f(a) less than or equal to f(x) for x between a minus h and a plus h.</caption>
 
         <!-- This interactive is PENDING, it should correspond to 2025_09_20_48d64282dad3782ea2aeg-1. -->
         <interactive xml:id="interactive-ch03-06-local-min-max-b" width="85%" aspect="4:3" desmos="vqavop8m24">
@@ -122,9 +130,9 @@
           </instructions>-->
           <static>
             <image source="/images/2025_09_20_48d64282dad3782ea2aeg-1.png">
-              <shortdescription>A local minimum of a function f(x,y) shown as the top of a locally hill-shaped surface.</shortdescription>
+              <shortdescription>A local minimum of a function f(x) at x = a: the bottom of a valley, with f(a) less than or equal to f(x) for x between a minus h and a plus h.</shortdescription>
               <description>
-                <p>A local minimum of a function <m>f(x,y)</m> shown as the top of a locally hill-shaped surface.</p>
+                <p>A local minimum of a function <m>f(x)</m> at <m>x = a</m>: the bottom of a valley, with <m>f(a) \leq f(x)</m> for <m>x</m> between <m>a-h</m> and <m>a+h</m>.</p>
               </description>
             </image>
           </static>
@@ -303,16 +311,16 @@
       <ul>
         <li>
           <p>
-            If <m> (a, b ) </m>is a critical point of <m>f</m> due to
-            condition 1 , this implies the tangent plane to <m>f</m> at
+            If <m>(a, b)</m> is a critical point of <m>f</m> due to
+            condition 1, this implies the tangent plane to <m>f</m> at
             <m>(a, b, f(a, b))</m> is horizontal.
           </p>
         </li>
 
         <li>
           <p>
-            Condition 2) is for the points that the function is not
-            differentiable at.
+            Condition 2 covers the points at which a partial derivative
+            does not exist.
           </p>
         </li>
 
@@ -336,15 +344,15 @@
     <statement>
       <p>
         Given a set <m>S</m> in the <m>x y</m>-plane, we say that the point
-        ( <m>a, b</m> ) is an interior point of <m>S</m> if there exists an
-        open circle of radius <m>r \gt 0</m> centered at ( <m>a, b</m> ) that
+        <m>(a, b)</m> is an interior point of <m>S</m> if there exists an
+        open circle of radius <m>r \gt 0</m> centered at <m>(a, b)</m> that
         is entirely inside <m>S</m>.
       </p>
 
       <p>
         Given a set <m>S</m> in the <m>x y</m>-plane, we say that the point
         <m>(a, b)</m> is a boundary point of <m>S</m> if every open circle
-        of radius <m>r \gt 0</m> centered at ( <m>a, b</m> ) lies partly
+        of radius <m>r \gt 0</m> centered at <m>(a, b)</m> lies partly
         inside and partly outside of <m>S</m>.
       </p>
     </statement>
@@ -451,7 +459,7 @@
     <title>Three Classifications for Critical Points</title>
 
     <p>
-      Given a function <m>f(x, y)</m> and a critical point ( <m>a, b</m> )
+      Given a function <m>f(x, y)</m> and a critical point <m>(a, b)</m>
       of <m>f</m>, only one of three things can occur:
     </p>
 
@@ -477,9 +485,9 @@
 
     <statement>
       <p>
-        Given a function <m>f(x, y), f</m> has a saddle point at
-        ( <m>a, b</m> ) if for all open circles of radius <m>r \gt 0</m>
-        centered at ( <m>a, b</m> ), we can always find points
+        Given a function <m>f(x, y)</m>, <m>f</m> has a saddle point at
+        <m>(a, b)</m> if for all open circles of radius <m>r \gt 0</m>
+        centered at <m>(a, b)</m>, we can always find points
         <m>\left(x_{0}, y_{0}\right)</m> and <m>\left(x_{1}, y_{1}\right)</m>
         in the circle such that <m>f(a, b) \lt f\left(x_{0}, y_{0}\right)</m>
         and <m>f(a, b) \gt f\left(x_{1}, y_{1}\right)</m>.
@@ -495,7 +503,7 @@
       </p>
 
       <figure xml:id="fig-ch03-06-ex-12-4">
-        <caption>The surface z equals f of x and y, over a closed bounded region, showing the location of saddle point. The surface increases if one moves along the direction of the x-axis and decreases if one moves along the direction of the y-axis.</caption>
+        <caption>The surface z equals f of x and y, over a closed bounded region, showing the location of the saddle point. The surface increases if one moves along the direction of the x-axis and decreases if one moves along the direction of the y-axis.</caption>
 
         <!-- This interactive is PENDING, it should correspond to 2025_09_20_48d64282dad3782ea2aeg-8. -->
         <interactive xml:id="interactive-ch03-06-ex-12-4" width="85%" aspect="4:3" desmos="vqavop8m24">
@@ -505,9 +513,9 @@
           </instructions>
           <static>
             <image source="/images/2025_09_20_48d64282dad3782ea2aeg-8.png">
-              <shortdescription>The surface z equals f of x and y, over a closed bounded region, showing the location of saddle point. The surface increases if one moves along the direction of the x-axis and decreases if one moves along the direction of the y-axis.</shortdescription>
+              <shortdescription>The surface z equals f of x and y, over a closed bounded region, showing the location of the saddle point. The surface increases if one moves along the direction of the x-axis and decreases if one moves along the direction of the y-axis.</shortdescription>
               <description>
-                <p>The surface <m>z=f(x, y)</m>, over a closed bounded region, showing the location of saddle point. The surface increases if one moves along the direction of the <m>x</m>-axis and decreases if one moves along the direction of the <m>y</m>-axis.</p>
+                <p>The surface <m>z=f(x, y)</m>, over a closed bounded region, showing the location of the saddle point. The surface increases if one moves along the direction of the <m>x</m>-axis and decreases if one moves along the direction of the <m>y</m>-axis.</p>
               </description>
             </image>
           </static>
@@ -530,7 +538,7 @@
         circle centered at <m>(0,0)</m> contains points where <m>f</m> is
         larger than <m>f(0,0)</m> and points where <m>f</m> is smaller than
         <m>f(0,0)</m>, the critical point <m>(0,0)</m> is neither a maximum
-        nor a minimum.
+        nor a minimum; <m>(0,0)</m> is a saddle point.
       </p>
     </solution>
   </example>

@@ -29,7 +29,10 @@
      cross section" (picture ...-03-1). Note the two alt texts and the two captions
      are crossed in the .tex (the alt of -02 says "for a given value of x", its
      caption says "x=c_1"; the alt of -03-1 says "x equals c 1", its caption says "a
-     different value of x"); kept as written. The legends under the Example 17.2, 17.3
+     different value of x"); kept as written. [2026-11-03: fixed in source and .tex
+     (lecture-notes audit B8): the alt texts are swapped back, so -02 is "with x equals
+     c 1" and -03-1 is "for a different value of x" in the caption, shortdescription
+     and description.] The legends under the Example 17.2, 17.3
      and 17.5 pictures are kept as a <p> after each figure inside the statement.
   5. The commented-out figure after the second note (%\includegraphics{...-01} with
      the caption "Portion of R covered with rectangles (completely in R) in orange") is
@@ -43,6 +46,7 @@
   7. The note before "In this case, we use cross sections parallel to the x-axis" says
      "functions of $\mathbf{y}$" - a bold variable, not a vector; kept as \mathbf{y}
      (as in sec-ch03-02). No other \mathbf in the file.
+     [2026-11-03: fixed in source (lecture-notes audit C8): now plain <m>y</m>.]
   8. Figure placement: the pictures of Examples 17.1, 17.2, 17.3, 17.5, 17.7 are inside
      their statements where the .tex has them; the ...-08 picture stays inside its
      <note>; the others are section-level figures where the .tex has them.
@@ -59,12 +63,17 @@
  13. Source quirks preserved: "center , alt={...}" spacing in the .tex (dropped);
      "In this section we will do the same thing we did in the previous:"; the
      Partitioning remark ends with a comma; the second integral of Example 17.5's
-     answer reads "dx dy" though the order is dy dx (copied verbatim); "(1, 2)" with no
+     answer reads "dx dy" though the order is dy dx (copied verbatim; fixed 2026-11-03, integrands parenthesised); "(1, 2)" with no
      final period (17.6); "i.e.\ " is "i.e. "; "the horizontal lines intersects second";
      "wedgelike"; both remarks share the title "Evaluating Double Integrals as
      Iterated Integrals".
  14. Every \newpage/\vspace, the figure[H]/center wrappers, \captionsetup and \\
      dropped.
+     [2026-11-03: fixed in source and .tex (lecture-notes audit Section D): D15 / PT
+     C17-C21: "solid", "the x-axis", "the surface" (both examples), "intersect",
+     remark ends with a period, <m>(1,2)</m>., "<xref/>. Use", "is that the upper",
+     "iterated integral(s) that give" (3x). The comma splice "u=-1/2, we only get"
+     (PT C22) is NOT fixed, by the user's decision.]
 -->
 
 <section xml:id="sec-ch04-04-DoubleIntegralsGeneralRegionsPart1" xmlns:xi="http://www.w3.org/2001/XInclude">
@@ -150,7 +159,7 @@
     Since the height of each rectangular prism is still given by
     <m>f\left(x_{k}, y_{k}\right)</m> (where <m>\left(x_{k}, y_{k}\right)</m>
     is a point in the <m>k</m>-th rectangle) and the area of each rectangle
-    is still <m>A_{k}=\Delta x_{k} \Delta y_{k}</m>, we get the same
+    is still <m>\Delta A_{k}=\Delta x_{k} \Delta y_{k}</m>, we get the same
     formula for the net volume:
     <md>
       V=\lim _{n \rightarrow \infty} \sum_{k=1}^{n} f\left(x_{k}, y_{k}\right) \Delta A_{k}=\iint_{R} f(x, y) d A
@@ -163,14 +172,14 @@
     <p>
       As before, we will partition the net volume into cross sections, with
       net area <m>A(x)</m>, parallel to the <m>y</m>-axis (keep <m>x</m> as
-      a constant); the difference is the upper and lower bounds of the
+      a constant); the difference is that the upper and lower bounds of the
       region <m>R</m> are now functions <m>g(x)</m> and <m>h(x)</m> (instead
-      of constants)
+      of constants).
     </p>
   </note>
 
   <figure xml:id="fig-ch04-04-cross-section-1">
-    <caption>Left: a cross section for a given value of x; Right: the net area of the cross section</caption>
+    <caption>Left: a cross section with x equals c 1; Right: the net area of the cross section</caption>
 
     <!-- This interactive is PENDING, it should correspond to 2025_10_21_8b2f41f086d94a698980g-02. -->
     <interactive xml:id="interactive-ch04-04-cross-section-1" width="85%" aspect="4:3" desmos="vqavop8m24">
@@ -180,9 +189,9 @@
       </instructions>
       <static>
         <image source="/images/2025_10_21_8b2f41f086d94a698980g-02.png">
-          <shortdescription>Left: a cross section for a given value of x; Right: the net area of the cross section</shortdescription>
+          <shortdescription>Left: a cross section with x equals c 1; Right: the net area of the cross section</shortdescription>
           <description>
-            <p>Left: a cross section for a given value of <m>x</m>; Right: the net area of the cross section</p>
+            <p>Left: a cross section with <m>x=c_1</m>; Right: the net area of the cross section</p>
           </description>
         </image>
       </static>
@@ -190,7 +199,7 @@
   </figure>
 
   <figure xml:id="fig-ch04-04-cross-section-2">
-    <caption>Left: a cross section with x equals c 1; Right: the net area of the cross section</caption>
+    <caption>Left: a cross section for a different value of x; Right: the net area of the cross section</caption>
 
     <!-- This interactive is PENDING, it should correspond to 2025_10_21_8b2f41f086d94a698980g-03(1). -->
     <interactive xml:id="interactive-ch04-04-cross-section-2" width="85%" aspect="4:3" desmos="vqavop8m24">
@@ -200,9 +209,9 @@
       </instructions>
       <static>
         <image source="/images/2025_10_21_8b2f41f086d94a698980g-03-1.png">
-          <shortdescription>Left: a cross section with x equals c 1; Right: the net area of the cross section</shortdescription>
+          <shortdescription>Left: a cross section for a different value of x; Right: the net area of the cross section</shortdescription>
           <description>
-            <p>Left: a cross section with <m>x=c_1</m>; Right: the net area of the cross section</p>
+            <p>Left: a cross section for a different value of <m>x</m>; Right: the net area of the cross section</p>
           </description>
         </image>
       </static>
@@ -378,9 +387,9 @@
   <example xml:id="example-ch04-04-ex-17-3">
     <statement>
       <p>
-        Find the (net) volume of the prism whose base is the triangle in
-        the <m>x y</m>-plane bounded by <m>x</m>-axis and the lines
-        <m>y=x</m> and <m>x=1</m> and whose top lies on the plane
+        Find the (net) volume of the solid whose base is the triangle in
+        the <m>x y</m>-plane bounded by the <m>x</m>-axis and the lines
+        <m>y=x</m> and <m>x=1</m> and whose top lies on the surface
         <m>z=6-3 x^2-2y</m>.
       </p>
 
@@ -436,7 +445,7 @@
     <p>
       Sometimes the region of integration <m>R</m> is more easily described
       as being bounded to the left and right instead of below and above. In
-      this case, the boundaries are functions of <m>\mathbf{y}</m>, as shown
+      this case, the boundaries are functions of <m>y</m>, as shown
       below:
     </p>
 
@@ -513,7 +522,7 @@
 
         <li>
           <p>
-            Whichever boundary the horizontal lines intersects second (as
+            Whichever boundary the horizontal lines intersect second (as
             they leave the region) is the upper (rightmost) bound
             <m>x=h(y)</m> of the region.
           </p>
@@ -525,9 +534,9 @@
   <example xml:id="example-ch04-04-ex-17-4">
     <statement>
       <p>
-        Find the (net) volume of the prism whose base is the triangle in
-        the <m>x y</m>-plane bounded by <m>x</m>-axis and the lines
-        <m>y=x</m> and <m>x=1</m> and whose top lies on the plane
+        Find the (net) volume of the solid whose base is the triangle in
+        the <m>x y</m>-plane bounded by the <m>x</m>-axis and the lines
+        <m>y=x</m> and <m>x=1</m> and whose top lies on the surface
         <m>z=6-3 x^2-2y</m> (in the order <m>d x d y</m> ).
       </p>
     </statement>
@@ -565,15 +574,15 @@
       <m>d y d x</m> (cross sections parallel to the <m>y</m>-axis). If the
       lower and upper bounds of <m>R</m> change throughout the region, you
       must partition <m>R</m> every time such a change occurs and integrate
-      over each piece separately,
+      over each piece separately.
     </p>
   </remark>
 
   <example xml:id="example-ch04-04-ex-17-5">
     <statement>
       <p>
-        Using the order <m>d y d x</m>, set up (but do not evaluate) an
-        iterated integral(s) that give the (net) volume of the wedgelike
+        Using the order <m>d y d x</m>, set up (but do not evaluate) iterated
+        integral(s) that give the (net) volume of the wedgelike
         solid that lies beneath the surface <m>z=1-x-y</m> and above the
         region <m>R</m> bounded by the curve <m>y= \frac{3}{2}\sqrt{x}</m>,
         the line <m>y= x-1</m>, and the <m>x</m>-axis.
@@ -624,7 +633,7 @@
         the lower boundary is the line <m>y=x-1</m> and the upper boundary
         remains <m>y=\frac{3}{2}\sqrt{x}</m>. Hence
         <md>
-          V = \int_0^1 \int_{0}^{\frac{3}{2}\sqrt{x}} 1- x - y\, dy\, dx + \int_1^{4} \int_{x-1}^{\frac{3}{2}\sqrt{x}} 1-x-y\, dx\, dy
+          V = \int_0^1 \int_{0}^{\frac{3}{2}\sqrt{x}} (1- x - y)\, dy\, dx + \int_1^{4} \int_{x-1}^{\frac{3}{2}\sqrt{x}} (1-x-y)\, dy\, dx
         </md>.
       </p>
     </solution>
@@ -641,11 +650,11 @@
   <example xml:id="example-ch04-04-ex-17-6">
     <statement>
       <p>
-        Using the order <m>d x d y</m>, set up (but do not evaluate) an
-        iterated integral(s) that gives the net volume bounded by
+        Using the order <m>d x d y</m>, set up (but do not evaluate) iterated
+        integral(s) that give the net volume bounded by
         <m>f(x, y)=2</m> and the <m>x y</m>-plane restricted to the region
         <m>R</m> bounded by <m>x=0, y=2^{x}</m>, and <m>y=4-2 x</m>. You can
-        assume the two curves intersect only at the point (1, 2)
+        assume the two curves intersect only at the point <m>(1,2)</m>.
       </p>
     </statement>
 
@@ -679,8 +688,8 @@
   <example xml:id="example-ch04-04-ex-17-7">
     <statement>
       <p>
-        Set up (but do not evaluate) an iterated integral(s) that gives the
-        net volume from <xref ref="example-ch04-04-ex-17-5"/> Use the order
+        Set up (but do not evaluate) iterated integral(s) that give the
+        net volume from <xref ref="example-ch04-04-ex-17-5"/>. Use the order
         <m>d x d y</m>. (Beneath the surface <m>z=1-x-y</m> and above the
         region <m>R</m> bounded by the curve <m>y= \frac{3}{2}\sqrt{x}</m>,
         the line <m>y= x-1</m>, and the <m>x</m>-axis.)

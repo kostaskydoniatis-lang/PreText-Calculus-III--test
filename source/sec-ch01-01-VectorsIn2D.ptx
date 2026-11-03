@@ -135,7 +135,7 @@
 
       <p>
         Given a vector <m>\vec{v}</m> in standard position, if its ending
-        point is ( <m>v_{1}, v_{2}</m> ), we write down the vector
+        point is <m>(v_{1}, v_{2})</m>, we write down the vector
         <m>\vec{v}</m> as
       </p>
 
@@ -253,7 +253,7 @@
             <p>
               If the vector is given by
               <m>\vec{v}=\left\langle v_{1}, v_{2}\right\rangle</m>, then its
-              magnitude, denoted by |v|, is given by
+              magnitude, denoted by <m>|\vec{v}|</m>, is given by
             </p>
           </li>
         </ol>
@@ -353,8 +353,7 @@
             <p>
               If the vector is given by
               <m>\vec{v}=\left\langle v_{1}, v_{2}\right\rangle</m>, its
-              direction is the angle <m>\theta</m> starting on the positive x
-              -axis and measured counter-clockwise ending on the vector
+              direction is the angle <m>\theta</m> starting on the positive <m>x</m>-axis and measured counter-clockwise ending on the vector
               <m>\vec{v}=\left\langle v_{1}, v_{2}\right\rangle</m>.
             </p>
           </li>
@@ -949,13 +948,13 @@
   </note>
 
   <example xml:id="example-ch01-01-ex-1-11">
-    <title>Openstax, Calculus Volume 3, Section 2.1, Question 49</title>
+    <title>OpenStax, Calculus Volume 3, Section 2.1, Question 49</title>
 
     <statement>
       <p>
         Two forces, a horizontal force of 45 lb and another of 52 lb, act on the
         same object. The angle between these forces is <m>25^{\circ}</m>. Find
-        the magnitude and direction angle from the positive x-axis of the
+        the magnitude and direction angle from the positive <m>x</m>-axis of the
         resultant force that acts on the object. (Round to two decimal places.)
       </p>
 
@@ -1007,7 +1006,7 @@
   </remark>
 
   <example xml:id="example-ch01-01-ex-1-12">
-    <title>Openstax, Calculus Volume 3, Section 2.1, Question 57</title>
+    <title>OpenStax, Calculus Volume 3, Section 2.1, Question 57</title>
 
     <statement>
       <p>
@@ -1043,7 +1042,7 @@
         <m>\vec{w}</m> into these two perpendicular components:
         <md alignment="gather">
           <mrow>|\vec{v}_{1}| = 1500\sin(30^{\circ}) = 1500 \cdot \frac{1}{2}= 750 \text{ lb}</mrow>
-          <mrow>|\vec{v}_{2}| = 1500\cos(30^{\circ}) = 1500 \cdot \frac{\sqrt{3}}{2}= 750 \sqrt{3} \text{ lb}</mrow>
+          <mrow>|\vec{v}_{2}| = 1500\cos(30^{\circ}) = 1500 \cdot \frac{\sqrt{3}}{2}= 750 \sqrt{3} \approx 1299 \text{ lb}</mrow>
         </md>
       </p>
 

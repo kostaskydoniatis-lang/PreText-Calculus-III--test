@@ -226,7 +226,7 @@
         <m>(x, 9, z)</m>.
       </p>
       <figure xml:id="fig-ch01-02-ex-2-1">
-        <caption>The plane parallel to the x z-plane through the point (1,9,4).</caption>
+        <caption>The plane parallel to the xz-plane through the point (1,9,4).</caption>
         <interactive xml:id="interactive-ch01-02-ex-2-1" width="85%" aspect="4:3" desmos="vqavop8m24">
           <instructions>
             <p>You can minimize the side bar by clicking on the arrow icon. You can save a copy and create your own version of the graph by clicking on the "Save" button in the upper right corner of the graph. You can open in a new page from here:
@@ -234,7 +234,7 @@
           </instructions>
           <static>
             <image source="/images/Example-2.1.png">
-              <shortdescription>The plane parallel to the x z-plane through the point (1,9,4).</shortdescription>
+              <shortdescription>The plane parallel to the xz-plane through the point (1,9,4).</shortdescription>
               <description>
                 <p>The plane parallel to the <m>xz</m>-plane through the point <m>(1,9,4)</m>.</p>
               </description>

@@ -24,21 +24,30 @@
      "curl" is plain text in the prose (the .tex writes "curl $\mathbf{F}$" in prose
      and "\operatorname{curl}" / "\operatorname{Curl}" in displays - both kept as
      written).
+     [2026-11-03: fixed in source and .tex (lecture-notes audit E12): the operator is
+     <m>\operatorname{Curl}\vec{F}</m> everywhere (remark title, the three sign bullets,
+     Example 25.1 (a), the definition and the conservative-field note); "curl" stays
+     plain text only as an English noun.]
   7. VECTORS: \mathbf{F}, \mathbf F, \mathbf{T}, \mathbf{r}, d\mathbf{r} to \vec{...}.
   8. Mathematics kept verbatim, including \cancelto (25.4), "\cos^0 (t)" (25.4, typo
      for cos^2 as in file 23), \overset{\text{Polar}}{=} and
      \overset{\text{Reduction Formula}}{=}; empty rows dropped; trailing
      periods/commas moved after </md>. The "$ \oint ... $" of the Green's Theorem and
      Area note is an inline <m> as in the .tex.
+     [2026-11-03: fixed in source (lecture-notes audit C19): \cos^0 (t) is now 1.]
   9. Source quirks preserved: "$\mathbf{F}(a, b)>0,(a, b)$ has" (comma inside the
      math); "Notice that both region that of integration as well as the function";
      "Find a formula for the area of the ellipse $...$" with no final period; "(hence
      $\mathbf{F}$ is irrotational in $R$ )" spacing; "the book" (no link); the
      quoted "at a point" is a <q>.
+     [2026-11-03: fixed in source (lecture-notes audit C6): the comma now outside the math in both curl bullets.]
  10. Typeset <description>s are the conversion's own text; review.
  11. Template width constants replace the .tex widths (0.4\textwidth, 0.5\linewidth).
  12. Every \newpage/\vspace, the figure[H]/center wrappers, \captionsetup and \\
      dropped.
+     [2026-11-03: fixed in source and .tex (lecture-notes audit Section D): D22 / PT
+     C49: "both the region of integration and the function".]
+     [2026-11-03: fixed in source and .tex (lecture-notes audit E11): integrands that are sums or differences are now parenthesised before the differential.]
 -->
 
 <section xml:id="sec-ch05-03-GreensTheoremCurl" xmlns:xi="http://www.w3.org/2001/XInclude">
@@ -91,7 +100,7 @@
         differentiable vector field representing the motion of particles.
         We measure the rotational motion at a point <m>(a, b)</m> by using
         <md>
-          \operatorname{curl} \vec{F}(a, b)=\frac{\partial g}{\partial x}(a, b)-\frac{\partial f}{\partial y}(a, b)
+          \operatorname{Curl} \vec{F}(a, b)=\frac{\partial g}{\partial x}(a, b)-\frac{\partial f}{\partial y}(a, b)
         </md>.
       </p>
     </statement>
@@ -105,10 +114,10 @@
   </note>
 
   <remark>
-    <title>The sign of curl <m>\vec{F}(a, b)</m></title>
+    <title>The sign of <m>\operatorname{Curl}\vec{F}(a, b)</m></title>
 
     <p>
-      The sign of curl <m>\vec{F}(a, b)</m> tells us the orientation of the
+      The sign of <m>\operatorname{Curl}\vec{F}(a, b)</m> tells us the orientation of the
       rotation:
     </p>
 
@@ -116,21 +125,21 @@
       <ul>
         <li>
           <p>
-            If curl <m>\vec{F}(a, b) \gt 0,(a, b)</m> has counter-clockwise
+            If <m>\operatorname{Curl}\vec{F}(a, b) \gt 0</m>, <m>(a, b)</m> has counter-clockwise
             rotational motion around it.
           </p>
         </li>
 
         <li>
           <p>
-            If curl <m>\vec{F}(a, b) \lt 0,(a, b)</m> has clockwise
+            If <m>\operatorname{Curl}\vec{F}(a, b) \lt 0</m>, <m>(a, b)</m> has clockwise
             rotational motion around it.
           </p>
         </li>
 
         <li>
           <p>
-            If curl <m>\vec{F}(a, b)=0</m>, there is no discernible
+            If <m>\operatorname{Curl}\vec{F}(a, b)=0</m>, there is no discernible
             rotational motion around <m>(a, b)</m> and we say <m>(a, b)</m>
             is irrotational.
           </p>
@@ -146,7 +155,7 @@
         <m>\vec{F}(x, y)=\left\langle x^2y, 9 x \right\rangle</m> :
       </p>
 
-      <p>(a) Compute curl <m>\vec{F}</m>.</p>
+      <p>(a) Compute <m>\operatorname{Curl}\vec{F}</m>.</p>
 
       <p>
         (b) Find a point with counter-clockwise motion around it and one
@@ -233,7 +242,7 @@
 
         <li>
           <p>
-            Important: This theorem says that in order to compute the curl
+            Important: This theorem says that in order to compute the circulation
             along a SCPS boundary, you add up the curl at each point inside
             the enclosed region <m>R</m>.
           </p>
@@ -251,7 +260,7 @@
   <example xml:id="example-ch05-03-ex-25-2">
     <statement>
       <p>
-        Using Green's theorem, compute the work represented by
+        Using Green's Theorem, compute the work represented by
         <md>
           \oint_{C} -\frac{y^3}{3} dx + \frac{x^3}{3} d y
         </md>,
@@ -273,13 +282,13 @@
         <md>
           \int_{C} \vec{F} \cdot \vec{T} d s= \iint_R \operatorname{Curl} \vec F \ dA
         </md>.
-        Notice that both region that of integration as well as the
-        function behave better in polar coordinates. In this coordinate
+        Notice that both the region of integration and the function behave
+        better in polar coordinates. In this coordinate
         system the region is expressed as <m>0\leq r \leq 1</m> and
         <m>0\leq \theta \leq 2 \pi</m>, while
         <m>\operatorname{Curl} \vec F (r,\theta ) = r^2</m>. Hence
         <md alignment="gather">
-          <mrow>\iint_R \operatorname{Curl} \vec F \ dA = \iint_R x^2+y^2 \ dA \overset{\text{Polar}}{=} \int_0^{2\pi}\int_0^1 r^2 r\ dr d\theta = \int_0^{2\pi} \int_0^1 r^3 \ dr d\theta = \int_0^{2\pi} \left. \frac{r^4}{4} \right |_0^1 d\theta =</mrow>
+          <mrow>\iint_R \operatorname{Curl} \vec F \ dA = \iint_R (x^2+y^2) \ dA \overset{\text{Polar}}{=} \int_0^{2\pi}\int_0^1 r^2 r\ dr d\theta = \int_0^{2\pi} \int_0^1 r^3 \ dr d\theta = \int_0^{2\pi} \left. \frac{r^4}{4} \right |_0^1 d\theta =</mrow>
           <mrow>\int_0^{2\pi } \frac{1}{4} \ d\theta = \left. \frac{\theta}{4} \right |_0^{2\pi} = \frac{\pi}{2}</mrow>
         </md>
       </p>
@@ -287,7 +296,7 @@
   </example>
 
   <remark>
-    <p>Green's theorem can greatly simplify computations.</p>
+    <p>Green's Theorem can greatly simplify computations.</p>
   </remark>
 
   <example xml:id="example-ch05-03-ex-25-3">
@@ -329,7 +338,7 @@
         <m>\operatorname{Curl}\vec F</m> of this vector field equals
         <m>g_x-f_y= 1- x</m>. Now
         <md>
-          \iint_R \operatorname{Curl}\vec F \ d A = \int_{-2}^2\int_2^3 1 -x \ dx dy = \int_{-2}^2 \left .  x - \frac{x^2}{2} \right |_2^3 dy =  \int_{-2}^2 -\frac{3}{2} \ dy = \left . -\frac{3}{2} y \right |_{-2}^2 =  - 6
+          \iint_R \operatorname{Curl}\vec F \ d A = \int_{-2}^2\int_2^3 (1 -x) \ dx dy = \int_{-2}^2 \left .  x - \frac{x^2}{2} \right |_2^3 dy =  \int_{-2}^2 -\frac{3}{2} \ dy = \left . -\frac{3}{2} y \right |_{-2}^2 =  - 6
         </md>
       </p>
     </solution>
@@ -339,7 +348,7 @@
     <title>Green's Theorem and Area</title>
 
     <p>
-      Suppose that we want to compute the curl of the vector field
+      Suppose that we want to compute the circulation of the vector field
       <m>\vec{F}=\langle 0, x\rangle</m> along some SCPS boundary. We have
       that
       <m>\oint_{C} \vec{F} \cdot \vec{T} d s  =\oint_{C} x d y =\iint_{R}\left(\frac{\partial g}{\partial x}-\frac{\partial f}{\partial y}\right) d A =\iint_{R} d A</m>
@@ -375,7 +384,7 @@
           <mrow>\vec F (\vec r (t)) = \langle 0 , a\cos (t) \rangle, \ \vec r'(t) = \langle -a \sin (t),  b\cos (t) \rangle</mrow>
           <mrow>\vec F (\vec r(t)) \cdot  \vec r' (t) = ab\cos^2 (t)</mrow>
           <mrow>\oint_C \vec{F} \cdot \vec{T}\ d s = \int_0^{2\pi}  \vec F (\vec r(t)) \cdot  \vec r' (t) \ dt =  \int_0^{2\pi}  ab\cos^2 (t) \ dt \overset{\text{Reduction Formula}}{=}</mrow>
-          <mrow>ab \left ( \cancelto{0}{\left.  \frac{1}{2}\cos (t) \sin (t) \right |_0^{2\pi}} +\frac{1}{2}\int_0^{2\pi} \cos^0 (t) \ dt \right ) = ab\left ( \frac{1}{2} \int_0^{2\pi} dt \right ) = \left . ab\frac{1}{2} t\right |_0^{2\pi} = ab\pi</mrow>
+          <mrow>ab \left ( \cancelto{0}{\left.  \frac{1}{2}\cos (t) \sin (t) \right |_0^{2\pi}} +\frac{1}{2}\int_0^{2\pi} 1 \ dt \right ) = ab\left ( \frac{1}{2} \int_0^{2\pi} dt \right ) = \left . ab\frac{1}{2} t\right |_0^{2\pi} = ab\pi</mrow>
         </md>
       </p>
     </solution>
@@ -385,10 +394,10 @@
     <p>
       If a vector field <m>\vec{F}=\langle f, g\rangle</m> is conservative
       on an open, connected, simply connected region <m>R</m>, then
-      <m>\operatorname{curl} \vec{F}=g_{x}-f_{y}=0</m> for every point in
+      <m>\operatorname{Curl} \vec{F}=g_{x}-f_{y}=0</m> for every point in
       <m>R</m> (hence <m>\vec{F}</m> is irrotational in <m>R</m> ).
-      Conversely, if <m>\vec{F}</m> is irrotational in <m>R</m>, its curl
-      along the boundary of <m>R</m> is zero (by Green's theorem). Hence,
+      Conversely, if <m>\vec{F}</m> is irrotational in <m>R</m>, its circulation
+      along the boundary of <m>R</m> is zero (by Green's Theorem). Hence,
       we have the following equivalence.
     </p>
   </note>

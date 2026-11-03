@@ -59,8 +59,15 @@
      "...\arccos (1/e)\right)$along" with no space (Example 14.5 continuation); the
      bracket "[ Length of a Curve (Arc length)]" has its leading space trimmed;
      "arclength" and "arc length" both occur; NOT in capitals (remark) kept.
+     [2026-11-03: fixed in source (lecture-notes audit C16, C17): plain "arc length"; the space before "along" added. Also the remark's "r(t)=<...>, \int_a^b r(t) dt" is now two <m>s, split at the comma (C6 addition, PT B7).]
+     [2026-11-03: fixed in source and .tex (lecture-notes audit E4): the "( $f(a), g(a), h(a)$ )" spacing is now <m>(...)</m>.]
  14. Every \newpage/\vspace/\hspace, the figure[H]/center/subfigure wrappers,
      \captionsetup, \\ and \setcounter dropped.
+     [2026-11-03: fixed in source (lecture-notes audit A46: \vec{r} in the glider example).]
+     [2026-11-03: fixed in source (lecture-notes audit A50): "integrable (continuous)" -> "integrable".]
+     [2026-11-03: fixed in source and .tex (lecture-notes audit Section D): D12 / PT
+     C13: "we mean the distance between B and C".]
+     [2026-11-03: fixed in source and .tex (lecture-notes audit E9, E11): "arclength" is now "arc length" (also the remark title); integrands that are sums or differences are now parenthesised before the differential.]
 -->
 
 <section xml:id="sec-ch04-01-ArcLength" xmlns:xi="http://www.w3.org/2001/XInclude">
@@ -91,7 +98,7 @@
 
       <p>
         Hence, <m>\vec{r}(t)</m> is integrable on <m>[a, b]</m> if and only
-        if each of its components is integrable (continuous) on
+        if each of its components is integrable on
         <m>[a, b]</m>.
       </p>
     </statement>
@@ -110,11 +117,11 @@
         By the definition of integrability of curves, we integrate
         component-wise. For the first component:
         <md>
-          \int_0^1 3t^2 - 2t\, dt = \left. t^3 - t^2 \right|_0^1 = (1 - 1) - (0 - 0) = 0
+          \int_0^1 (3t^2 - 2t)\, dt = \left. t^3 - t^2 \right|_0^1 = (1 - 1) - (0 - 0) = 0
         </md>
         For the second component:
         <md>
-          \int_0^1 e^t + \cos(2\pi t)\, dt = \left. e^t + \frac{\sin(2\pi t)}{2\pi} \right|_0^1 = \left( e + \frac{\sin(2\pi)}{2\pi} \right) - \left( e^0 + \frac{\sin(0)}{2\pi} \right) = e - 1
+          \int_0^1 \left(e^t + \cos(2\pi t)\right) dt = \left. e^t + \frac{\sin(2\pi t)}{2\pi} \right|_0^1 = \left( e + \frac{\sin(2\pi)}{2\pi} \right) - \left( e^0 + \frac{\sin(0)}{2\pi} \right) = e - 1
         </md>
         Hence
         <md>
@@ -127,7 +134,7 @@
   <remark>
     <p>
       Given
-      <m>\vec{r}(t)=\langle f(t), g(t), h(t)\rangle, \int_{a}^{b} \vec{r}(t) d t</m>
+      <m>\vec{r}(t)=\langle f(t), g(t), h(t)\rangle</m>, <m>\int_{a}^{b} \vec{r}(t) d t</m>
       is NOT computing the net area bounded by the curve and the
       <m>x y</m>-plane (there is a way to do this which we will talk about
       later).
@@ -185,8 +192,8 @@
   <remark>
     <p>
       When we say the displacement from the endpoint of <m>\vec{r}(a)</m>
-      to the endpoint of <m>\vec{r}(b)</m>, in the above image, the
-      distance between points B and C (NOT the distance along
+      to the endpoint of <m>\vec{r}(b)</m>, in the above image, we
+      mean the distance between points B and C (NOT the distance along
       <m>\vec{r}(t)</m> ).
     </p>
   </remark>
@@ -348,7 +355,7 @@
 
   <p>
     To find the length of a curve <m>\vec{r}(t)</m> (its
-    <m>\operatorname{arc}</m> length) on the interval <m>[a, b]</m>, we use
+    arc length) on the interval <m>[a, b]</m>, we use
     a similar idea:
   </p>
 
@@ -448,8 +455,8 @@
         <m>\vec{r}(t)=\langle f(t), g(t), h(t)\rangle, a \leq t \leq b</m>,
         where <m>f^{\prime}, g^{\prime}</m>, and <m>h^{\prime}</m> are
         continuous on <m>[a, b]</m> and the curve is traversed only once on
-        <m>[a, b]</m>. Then the arclength of the curve between
-        ( <m>f(a), g(a), h(a)</m> ) and ( <m>f(b), g(b), h(b)</m> ) is
+        <m>[a, b]</m>. Then the arc length of the curve between
+        <m>(f(a), g(a), h(a))</m> and <m>(f(b), g(b), h(b))</m> is
         <md>
           L=\int_{a}^{b} \sqrt{f^{\prime}(t)^{2}+g^{\prime}(t)^{2}+h^{\prime}(t)^{2}} d t=\int_{a}^{b}\left|\vec{r}^{\prime}(t)\right| d t
         </md>
@@ -461,7 +468,7 @@
     <statement>
       <p>
         A glider is soaring upward along the helix
-        <m>r(t)=\langle 0.98\cos (t), 0.98\sin (t) ,  \sqrt{1-0.98^2}t\rangle</m>.
+        <m>\vec{r}(t)=\langle 0.98\cos (t), 0.98\sin (t) ,  \sqrt{1-0.98^2}t\rangle</m>.
         How long is the glider's path from <m>t=0</m> to <m>t=2 \pi</m> ?
       </p>
 
@@ -507,10 +514,10 @@
   </example>
 
   <remark>
-    <title>Displacement vs Arclength</title>
+    <title>Displacement vs Arc Length</title>
 
     <p>
-      It is important not to confuse displacement with arclength. Here we
+      It is important not to confuse displacement with arc length. Here we
       summarize both:
     </p>
 
@@ -550,7 +557,7 @@
       <p>
         Compare this to the length of the curve from the endpoint
         <m>\vec{r}\left(\frac{\pi}{2}\right)</m> to the endpoint of
-        <m>\vec{r}\left(\frac{\pi}{2}+\arccos (1/e)\right)</m>along
+        <m>\vec{r}\left(\frac{\pi}{2}+\arccos (1/e)\right)</m> along
         <m>\vec{r}(t)</m> colored in light blue.
       </p>
 

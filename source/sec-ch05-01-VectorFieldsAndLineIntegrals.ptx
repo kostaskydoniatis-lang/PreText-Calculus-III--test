@@ -60,15 +60,20 @@
      (a single arrow) rather than the literal \vec\vec F. KEPT AS \mathbf/\mathrm:
      "\mathrm{F}(x, y, z)" in the R^3 definition (upright, as written) and "\mathbf W"
      (the scalar work, Example 23.6) - say if you want \vec there too.
+     [2026-11-03: fixed in source (lecture-notes audit C12): \mathrm{F} is now \vec{F}; \mathbf W is now W.]
  10. Mathematics kept verbatim otherwise, including: \begin{cases} blocks inside
      gather rows (\amp separators, \\ row separators - ptx_check false positives);
      \underset/\overset/\substack u-substitution arrows; \cancelto (needs MathJax's
      cancel extension - PreTeXt loads it by default; check the build); "\cos^0 (t)"
      (23.9, a typo for cos^2); "+-t^3" (23.6); "\langle 1-2t,0 \cos t \rangle" and
-     "0\leq t  1" (23.4 (b), stray cos t and missing <=); "\int_{C_2}=\mathbf F" (23.5,
+     "0\leq t  1" (23.4 (b), stray cos t and missing <=) [fixed 2026-11-03, name \vec l kept]; "\int_{C_2}=\mathbf F" (23.5,
      stray =); the "\text{Hence most ...}C" row with C outside the \text (23.7); "$C)$"
-     (Direction remark, a paren inside math). Empty "\\ \\" rows dropped; the row that
+     (Direction remark, a paren inside math).
+     [2026-11-03: fixed in source: "+-t^3", "\int_{C_2}=", the \text{...}C row, the missing
+     \cdot in 23.3/23.4, the -C_1 label in 23.3 (b), <t-1,0> in 23.8, 2cos t in 23.9, and
+     \vec n -> \vec N in the summary. "\cos^0" and "$C)$" still verbatim.] Empty "\\ \\" rows dropped; the row that
      ends "\Rightarrow\\2\cancelto..." (23.10) split at the \\.
+     [2026-11-03: fixed in source (lecture-notes audit C12, C19, C20): \cos^0 (t) is now 1; \vec n (r) in the overset labels is now \vec n (t); $C)$ is now <m>C</m>) twice.]
  11. The "Important:" sentence of the derivation remark is entirely \textbf in the
      .tex: an <alert> holding the sentence with its <m>s. \textbf{Flow} is an <alert>.
  12. Cross-references: "from Examples 23.3 and 23.4" -> two <xref>s (word dropped).
@@ -85,8 +90,17 @@
      closed that we call this Flow"; "the flux of $\mathbf{F}$ on across $C$";
      "Flux interpretation :"; "SCS"/"SCPS"; the 23.7 statement's "\\" mid-sentence is
      dropped (one paragraph).
+     [2026-11-03: fixed in source (lecture-notes audit C12): "The quarter-circle <m>-C_{1}</m>".]
+     [2026-11-03: fixed in source and .tex (lecture-notes audit E4): the "( $x, y$ )" spacing is now <m>(...)</m>.]
  16. Every \newpage/\vspace/\hspace, the figure[H]/center/subfigure wrappers,
      \captionsetup and \\ dropped.
+     [2026-11-03: fixed in source and .tex (lecture-notes audit Section D): D20 / PT
+     C53, C55: alt texts (caption, shortdescription, description) "starting at the
+     origin and ending at 1 on the x- and y-axes", "is not closed, we call this",
+     "flux ... across C", remark title "Line Integrals". The comma splice "didn't
+     affect the system, more generally" is NOT fixed, by the user's decision.]
+     [2026-11-03: fixed in source (lecture-notes audit H1): "moving in a magnetic field" -> "moving in an electric field".]
+     [2026-11-03: fixed in source and .tex (lecture-notes audit E1, E8, E11): OpenStax citations now read "From OpenStax, Calculus Volume 3, Section N"; "piece-wise" is now "piecewise"; integrands that are sums or differences are now parenthesised before the differential.]
 -->
 
 <section xml:id="sec-ch05-01-VectorFieldsAndLineIntegrals" xmlns:xi="http://www.w3.org/2001/XInclude">
@@ -138,7 +152,7 @@
 
       <p>
         The vector field <m>\vec{F}</m> assigns to each point
-        ( <m>x, y</m> ) in the <m>x y</m>-plane, a vector <m>\vec{F}(x, y)</m>.
+        <m>(x, y)</m> in the <m>x y</m>-plane, a vector <m>\vec{F}(x, y)</m>.
       </p>
     </statement>
   </definition>
@@ -343,13 +357,13 @@
     <statement>
       <p>
         A function of the form
-        <m>\mathrm{F}(x, y, z)=\langle f(x, y, z), g(x, y, z), h(x, y, z)\rangle</m>
+        <m>\vec{F}(x, y, z)=\langle f(x, y, z), g(x, y, z), h(x, y, z)\rangle</m>
         is a vector field in <m>x y z</m>-space.
       </p>
 
       <p>
         The vector field <m>\vec{F}</m> assigns to each point
-        ( <m>x, y, z</m> ) in <m>x y z</m>-space, a vector
+        <m>(x, y, z)</m> in <m>x y z</m>-space, a vector
         <m>\vec{F}(x, y, z)</m>.
       </p>
     </statement>
@@ -357,7 +371,7 @@
 
   <note>
     <p>
-      Suppose that an electron is moving in a magnetic field. If it is
+      Suppose that an electron is moving in an electric field. If it is
       moving in the direction of the field, then it accelerates (energy is
       being transferred to the electron). How can we measure that energy
       transfer?
@@ -383,7 +397,7 @@
 
     <p>
       We start by partitioning <m>C</m> into <m>n</m> pieces of arc length
-      <m>\Delta s_{k}</m>. Second, we pick a point ( <m>x_{k}, y_{k}</m> )
+      <m>\Delta s_{k}</m>. Second, we pick a point <m>(x_{k}, y_{k})</m>
       in the <m>k</m>-th segment of <m>C</m>.
     </p>
 
@@ -401,7 +415,7 @@
     </p>
 
     <figure xml:id="fig-ch05-01-projection">
-      <caption>From OpenStax</caption>
+      <caption>From OpenStax, Calculus Volume 3, Section 6.2</caption>
 
       <image source="/images/2025_11_10_e1bad327dc4b7562db72g-02.png" width="50%">
         <shortdescription>The projection of a vector of the vector field onto the tangent vector of a curve.</shortdescription>
@@ -444,7 +458,7 @@
   </note>
 
   <remark>
-    <title>Evaluating Vector Field Line Integral</title>
+    <title>Evaluating Vector Field Line Integrals</title>
 
     <p>
       Let <m>C</m> be a smooth curve parametrized by <m>\vec{r}(t)</m>,
@@ -471,7 +485,7 @@
       </p>
 
       <p>
-        (b) The quarter-circle - <m>C_{1}</m> from <m>Q(0,1)</m> to
+        (b) The quarter-circle <m>-C_{1}</m> from <m>Q(0,1)</m> to
         <m>P(1,0)</m>.
       </p>
 
@@ -481,7 +495,7 @@
       </p>
 
       <figure xml:id="fig-ch05-01-ex-23-3">
-        <caption>On the background the part of the unit circle belonging on the first quadrant, the line segments starting from the origin to and ending to the 1 of the x and y axis respectively. On the foreground a vector field whose vectors create a clockwise swirl and their magnitude increases away from the origin.</caption>
+        <caption>On the background the part of the unit circle belonging on the first quadrant, the line segments starting at the origin and ending at 1 on the x- and y-axes. On the foreground a vector field whose vectors create a clockwise swirl and their magnitude increases away from the origin.</caption>
 
         <!-- This interactive is PENDING, it should correspond to 2025_11_10_e1bad327dc4b7562db72g-04. -->
         <interactive xml:id="interactive-ch05-01-ex-23-3" width="85%" aspect="4:3" desmos="vqavop8m24">
@@ -491,9 +505,9 @@
           </instructions>
           <static>
             <image source="/images/2025_11_10_e1bad327dc4b7562db72g-04.png">
-              <shortdescription>On the background the part of the unit circle belonging on the first quadrant, the line segments starting from the origin to and ending to the 1 of the x and y axis respectively. On the foreground a vector field whose vectors create a clockwise swirl and their magnitude increases away from the origin.</shortdescription>
+              <shortdescription>On the background the part of the unit circle belonging on the first quadrant, the line segments starting at the origin and ending at 1 on the x- and y-axes. On the foreground a vector field whose vectors create a clockwise swirl and their magnitude increases away from the origin.</shortdescription>
               <description>
-                <p>On the background the part of the unit circle belonging on the first quadrant, the line segments starting from the origin to and ending to the 1 of the <m>x</m> and <m>y</m> axis respectively. On the foreground a vector field whose vectors create a clockwise swirl and their magnitude increases away from the origin.</p>
+                <p>On the background the part of the unit circle belonging on the first quadrant, the line segments starting at the origin and ending at 1 on the <m>x</m>- and <m>y</m>-axes. On the foreground a vector field whose vectors create a clockwise swirl and their magnitude increases away from the origin.</p>
               </description>
             </image>
           </static>
@@ -506,7 +520,7 @@
         <md alignment="gather">
           <mrow>C_1 : \vec r (t) = \langle \cos t , \sin t \rangle , \  0\leq t \leq \frac{\pi}{2}, \quad \vec r ' (t) = \langle -\sin t , \cos t \rangle</mrow>
           <mrow>\vec F ( \vec r (t)) = \langle \sin t, - \cos t \rangle , \quad \vec F ( \vec r (t)) \cdot \vec r'(t) = -\sin^2 t + (-\cos^2 t) = -1</mrow>
-          <mrow>\int_{C_1} \vec F \cdot \vec T \ ds = \int_{C_1} \vec F\ d\vec r =\int_a^b \vec F ( \vec r (t)) \vec r' (t)\ dt = \int_0^{\frac{\pi}{2}} -1 \ dt  =-\frac{\pi}{2}</mrow>
+          <mrow>\int_{C_1} \vec F \cdot \vec T \ ds = \int_{C_1} \vec F \cdot d\vec r =\int_a^b \vec F ( \vec r (t)) \cdot \vec r' (t)\ dt = \int_0^{\frac{\pi}{2}} -1 \ dt  =-\frac{\pi}{2}</mrow>
         </md>
       </p>
     </solution>
@@ -517,7 +531,7 @@
         <md alignment="gather">
           <mrow>-C_1 : \vec r (t) = \langle \sin t , \cos t \rangle , \  0\leq t \leq \frac{\pi}{2}, \quad \vec r ' (t) = \langle -\cos t , -\sin t \rangle</mrow>
           <mrow>\vec F ( \vec r (t)) = \langle \cos t, - \sin t \rangle , \quad \vec F ( \vec r (t)) \cdot \vec r'(t) = \cos^2 t + \sin^2 t = 1</mrow>
-          <mrow>\int_{C_1} \vec F \cdot \vec T \ ds = \int_{C_1} \vec F\ d\vec r =\int_a^b \vec F ( \vec r (t)) \vec r' (t)\ dt = \int_0^{\frac{\pi}{2}} 1 \ dt  =\frac{\pi}{2}</mrow>
+          <mrow>\int_{-C_1} \vec F \cdot \vec T \ ds = \int_{-C_1} \vec F \cdot d\vec r =\int_a^b \vec F ( \vec r (t)) \cdot \vec r' (t)\ dt = \int_0^{\frac{\pi}{2}} 1 \ dt  =\frac{\pi}{2}</mrow>
         </md>
       </p>
 
@@ -530,7 +544,7 @@
           <mrow>\vec r' (t) =   \begin{cases} \langle 0,-1 \rangle\amp\quad 0\lt  t \lt 1\\ \langle 1, 0 \rangle\amp\quad 1\lt t \lt 2\\ \end{cases}</mrow>
           <mrow>\vec F ( \vec r (t))  =   \begin{cases} \langle 1-t , 0\rangle\amp\quad 0\leq  t \leq 1\\ \langle 0, -t+1 \rangle\amp\quad 1\leq t \leq 2\\ \end{cases}</mrow>
           <mrow>\vec F ( \vec r (t)) \cdot \vec r'(t) =  \begin{cases} (1-t)\cdot 0 + 0\cdot (-1) = 0\amp\quad 0\lt  t \lt 1\\ 0\cdot 1 + (-t+1)\cdot 0 = 0\amp\quad 1\lt t \lt 2\\ \end{cases}</mrow>
-          <mrow>\int_{C_2} \vec F \cdot \vec T \ ds = \int_{C_2} \vec F\ d\vec r =\int_a^b \vec F ( \vec r (t)) \vec r' (t)\ dt +  \int_b^c \vec F ( \vec r (t)) \vec r' (t)\ dt= \int_0^{1} 0 \ dt + \int_{1}^2 0 \ dt  = 0</mrow>
+          <mrow>\int_{C_2} \vec F \cdot \vec T \ ds = \int_{C_2} \vec F \cdot d\vec r =\int_a^b \vec F ( \vec r (t)) \cdot \vec r' (t)\ dt +  \int_b^c \vec F ( \vec r (t)) \cdot \vec r' (t)\ dt= \int_0^{1} 0 \ dt + \int_{1}^2 0 \ dt  = 0</mrow>
         </md>
       </p>
     </solution>
@@ -574,7 +588,7 @@
         <md alignment="gather">
           <mrow>C_1 : \vec r (t) = \langle \cos t , \sin t \rangle , \  0\leq t \leq \pi , \quad \vec r ' (t) = \langle -\sin t , \cos t \rangle</mrow>
           <mrow>\vec F ( \vec r (t)) = \langle -\sin t,  \cos t \rangle , \quad \vec F ( \vec r (t)) \cdot \vec r'(t) = \sin^2 t + \cos^2 t = 1</mrow>
-          <mrow>\int_{C_1} \vec F \cdot \vec T \ ds = \int_{C_1} \vec F\ d\vec r =\int_a^b \vec F ( \vec r (t)) \vec r' (t)\ dt = \int_0^{\pi} 1 \ dt  =\pi</mrow>
+          <mrow>\int_{C_1} \vec F \cdot \vec T \ ds = \int_{C_1} \vec F \cdot d\vec r =\int_a^b \vec F ( \vec r (t)) \cdot \vec r' (t)\ dt = \int_0^{\pi} 1 \ dt  =\pi</mrow>
         </md>
       </p>
     </solution>
@@ -582,9 +596,9 @@
     <solution>
       <p>
         <md alignment="gather">
-          <mrow>C_2 : \vec l (t) = \langle 1-2t,0 \cos t \rangle , \  0\leq t  1, \quad \vec r ' (t) = \langle  -2 ,0 \rangle</mrow>
-          <mrow>\vec F ( \vec r (t)) = \langle 0,1-2 t \rangle , \quad \vec F ( \vec r (t)) \cdot \vec r'(t) = -2\cdot 0 + 0\cdot (1-2t) = 0</mrow>
-          <mrow>\int_{C_2} \vec F \cdot \vec T \ ds = \int_{C_2} \vec F\ d\vec r =\int_a^b \vec F ( \vec r (t)) \vec r' (t)\ dt = \int_0^{1}  0\ dt  =0</mrow>
+          <mrow>C_2 : \vec l (t) = \langle 1-2t,0 \rangle , \  0\leq t \leq 1, \quad \vec l ' (t) = \langle  -2 ,0 \rangle</mrow>
+          <mrow>\vec F ( \vec l (t)) = \langle 0,1-2 t \rangle , \quad \vec F ( \vec l (t)) \cdot \vec l'(t) = -2\cdot 0 + 0\cdot (1-2t) = 0</mrow>
+          <mrow>\int_{C_2} \vec F \cdot \vec T \ ds = \int_{C_2} \vec F \cdot d\vec l =\int_a^b \vec F ( \vec l (t)) \cdot \vec l' (t)\ dt = \int_0^{1}  0\ dt  =0</mrow>
         </md>
       </p>
     </solution>
@@ -638,7 +652,7 @@
 
     <p>
       Given a vector field <m>\vec{F}</m>, a curve <m>C</m> parametrized as
-      <m>\vec{r}(t)</m>, and a point ( <m>x_{k}, y_{k}</m> ) on the curve,
+      <m>\vec{r}(t)</m>, and a point <m>(x_{k}, y_{k})</m> on the curve,
       since <m>\vec{F}_{k} \cdot \vec{T}_{k}</m> can be positive or negative
       (depending on the angle between the vectors), the line integral can
       be positive or negative.
@@ -674,7 +688,7 @@
           <p>
             It is also possible for <m>\int_{C} \vec{F} \cdot d \vec{r}=0</m>
             (for example, if <m>\vec{F} \cdot \vec{T}=0</m> for all points on
-            <m>C)</m>.
+            <m>C</m>).
           </p>
         </li>
       </ul>
@@ -723,7 +737,7 @@
         of a dot product between the vector field and the tangent vector of
         the parametrization of the curve, given that those are
         perpendicular, one can infer that
-        <m>\int_{C_2} \vec{F} \cdot d \vec{r}=\int_{C_2}=\vec F \cdot \vec T \  ds  = 0 </m>.
+        <m>\int_{C_2} \vec{F} \cdot d \vec{r}=\int_{C_2}\vec F \cdot \vec T \  ds  = 0 </m>.
       </p>
     </solution>
   </example>
@@ -785,8 +799,8 @@
       <p>
         <md alignment="gather">
           <mrow>\vec r(t)=\left\langle t^2, t^{3}, t\right\rangle \Rightarrow x(t) = t^2, \ y(t) = t^3, \ z(t) = t,\ 0\leq t \leq 1 \Rightarrow \vec F (\vec r(t)) = \langle t^2 , t , -t^3 \rangle</mrow>
-          <mrow>\vec r' (t) = \langle 2t , 3t^2 , 1 \rangle, \Rightarrow  \vec F (\vec r(t))\cdot \vec r' (t) = t^2\cdot 2t + t\cdot 3t^2 +-t^3 \cdot 1 = 4t^3</mrow>
-          <mrow>\mathbf W = \int_C \vec F \cdot \vec T \ ds = \int_0^1  \vec F (\vec r(t))\cdot \vec r' (t) \ dt =\int_0^1 4t^3\ dt = \left . t^4 \right |_0^1 =1</mrow>
+          <mrow>\vec r' (t) = \langle 2t , 3t^2 , 1 \rangle \Rightarrow  \vec F (\vec r(t))\cdot \vec r' (t) = t^2\cdot 2t + t\cdot 3t^2 -t^3 \cdot 1 = 4t^3</mrow>
+          <mrow>W = \int_C \vec F \cdot \vec T \ ds = \int_0^1  \vec F (\vec r(t))\cdot \vec r' (t) \ dt =\int_0^1 4t^3\ dt = \left . t^4 \right |_0^1 =1</mrow>
         </md>
       </p>
     </solution>
@@ -864,7 +878,7 @@
       SCS curve <m>C</m> in its domain. We define the circulation of
       <m>\vec{F}</m> along <m>C</m> as a measure of how much the vector
       field (vectors) points in the direction of <m>C</m> (the unit tangent
-      vectors of <m>C)</m>. That is, we define the circulation of
+      vectors of <m>C</m>). That is, we define the circulation of
       <m>\vec{F}</m> along <m>C</m> precisely as
       <md>
         \int_{C} \vec{F} \cdot \vec{T} d s
@@ -897,7 +911,7 @@
 
     <statement>
       <p>
-        Let <m>\vec{F}</m> be a 2-dimensional continuous force field and let
+        Let <m>\vec{F}</m> be a 2-dimensional continuous vector field and let
         <m>C</m> be a SCS curve in its domain. The circulation of
         <m>\vec{F}</m> along <m>C</m> is computed as
         <md>
@@ -911,7 +925,7 @@
     <title>Circulation Interpretation</title>
 
     <p>
-      If the path <m>C</m> is not closed that we call this
+      If the path <m>C</m> is not closed, we call this
       <alert>Flow</alert>. When we are talking about circulation along a
       boundary, the sign of the integral tells us the following:
     </p>
@@ -982,10 +996,10 @@
         <md alignment="gather">
           <mrow>\vec r(t)=\langle\sin (t), \cos (t)\rangle \Rightarrow  \vec F (\vec r(t)) = \langle \sin (t) - \cos (t), - \cos (t) \rangle, \quad \vec r' (t) = \langle \cos (t) , -\sin  (t)\rangle</mrow>
           <mrow>\vec F (\vec r(t))\cdot \vec r' (t) = \sin (t)\cos (t) -\cos^2 (t) + \cos(t)\sin (t) = -\cos^2 (t) + 2\sin (t) \cos (t)</mrow>
-          <mrow>\int_C \vec F \cdot \vec T \ ds = \int_0^{2\pi}  \vec F (\vec r(t))\cdot \vec r' (t) \ dt =\int_0^{2\pi} - \cos^2 (t) +2\sin (t)\cos (t)\ dt  =</mrow>
-          <mrow>-\int_0^{2\pi}  \cos^2 (t) \ dt  +2\int_0^{2\pi}  +\sin (t)\cos (t)\ dt \underset{\substack{t= 0 \Rightarrow u = 0\\ t =2\pi \Rightarrow u =0}}{\overset{\substack{u=\sin t \\ du = \cos t dt}}{=}}  -\int_0^{2\pi}  \cos^2 (t)\ dt +2\int_0^0 u\ du =</mrow>
+          <mrow>\int_C \vec F \cdot \vec T \ ds = \int_0^{2\pi}  \vec F (\vec r(t))\cdot \vec r' (t) \ dt =\int_0^{2\pi} \left(- \cos^2 (t) +2\sin (t)\cos (t)\right) dt  =</mrow>
+          <mrow>-\int_0^{2\pi}  \cos^2 (t) \ dt  +2\int_0^{2\pi}  \sin (t)\cos (t)\ dt \underset{\substack{t= 0 \Rightarrow u = 0\\ t =2\pi \Rightarrow u =0}}{\overset{\substack{u=\sin t \\ du = \cos t dt}}{=}}  -\int_0^{2\pi}  \cos^2 (t)\ dt +2\int_0^0 u\ du =</mrow>
           <mrow>-\int_0^{2\pi}  \cos^2 (t) dt +0 \lt 0.</mrow>
-          <mrow>\text{Hence most of the vector field is in the opposite direction of}C</mrow>
+          <mrow>\text{Hence most of the vector field is in the opposite direction of }C</mrow>
         </md>
       </p>
     </solution>
@@ -995,12 +1009,12 @@
     <p>
       Although we will mostly work with SCS curves when talking about
       circulation, we can generalize this idea to curves that are
-      piece-wise smooth (a union of smooth curves connected at their
+      piecewise smooth (a union of smooth curves connected at their
       endpoints).
     </p>
 
     <p>
-      We call a simple, closed, piece-wise smooth curve <m>C</m> a SCPS
+      We call a simple, closed, piecewise smooth curve <m>C</m> a SCPS
       curve.
     </p>
   </note>
@@ -1016,7 +1030,7 @@
       </p>
 
       <figure xml:id="fig-ch05-01-ex-23-8">
-        <caption>On the background the part of the unit circle belonging on the first quadrant, the line segments starting from the origin to and ending to the 1 of the x and y axis respectively. On the foreground a vector field whose vectors are fixed on each vertical line. In each of those lines they point from left to right while at the same time their up-down direction is proportional to the x coordinate of the point they originate.</caption>
+        <caption>On the background the part of the unit circle belonging on the first quadrant, the line segments starting at the origin and ending at 1 on the x- and y-axes. On the foreground a vector field whose vectors are fixed on each vertical line. In each of those lines they point from left to right while at the same time their up-down direction is proportional to the x coordinate of the point they originate.</caption>
 
         <!-- This interactive is PENDING, it should correspond to 2025_11_10_e1bad327dc4b7562db72g-16. -->
         <interactive xml:id="interactive-ch05-01-ex-23-8" width="85%" aspect="4:3" desmos="vqavop8m24">
@@ -1026,9 +1040,9 @@
           </instructions>
           <static>
             <image source="/images/2025_11_10_e1bad327dc4b7562db72g-16.png">
-              <shortdescription>On the background the part of the unit circle belonging on the first quadrant, the line segments starting from the origin to and ending to the 1 of the x and y axis respectively. On the foreground a vector field whose vectors are fixed on each vertical line. In each of those lines they point from left to right while at the same time their up-down direction is proportional to the x coordinate of the point they originate.</shortdescription>
+              <shortdescription>On the background the part of the unit circle belonging on the first quadrant, the line segments starting at the origin and ending at 1 on the x- and y-axes. On the foreground a vector field whose vectors are fixed on each vertical line. In each of those lines they point from left to right while at the same time their up-down direction is proportional to the x coordinate of the point they originate.</shortdescription>
               <description>
-                <p>On the background the part of the unit circle belonging on the first quadrant, the line segments starting from the origin to and ending to the 1 of the <m>x</m> and <m>y</m> axis respectively. On the foreground a vector field whose vectors are fixed on each vertical line. In each of those lines they point from left to right while at the same time their up-down direction is proportional to the <m>x</m> coordinate of the point they originate.</p>
+                <p>On the background the part of the unit circle belonging on the first quadrant, the line segments starting at the origin and ending at 1 on the <m>x</m>- and <m>y</m>-axes. On the foreground a vector field whose vectors are fixed on each vertical line. In each of those lines they point from left to right while at the same time their up-down direction is proportional to the <m>x</m> coordinate of the point they originate.</p>
               </description>
             </image>
           </static>
@@ -1040,11 +1054,11 @@
       <p>
         <md alignment="gather">
           <mrow>C: \vec r (t) = \begin{cases} \text{Line segment of the y axis}\amp\quad 0\leq t \leq 1\\ \text{Line segment of the x axis}\amp\quad 1\leq t \leq 2\\ \text{Unit circle, first quadrant }  \amp\quad 2\leq t \leq 2+\frac{\pi}{2}\\ \end{cases} =</mrow>
-          <mrow>\begin{cases} \langle 0,1 \rangle + t \langle 0 , -1 \rangle = \langle 0,1-t \rangle\amp\quad 0\leq t \leq 1\\ \langle 0,0 \rangle + (t-1) \langle 1 , 0 \rangle = \langle 1-t, 0 \rangle\amp\quad 1\leq t \leq 2\\ \langle \cos (t-2), \sin (t-2) \rangle  \amp\quad 2\leq t \leq 2+\frac{\pi}{2}\\ \end{cases}</mrow>
+          <mrow>\begin{cases} \langle 0,1 \rangle + t \langle 0 , -1 \rangle = \langle 0,1-t \rangle\amp\quad 0\leq t \leq 1\\ \langle 0,0 \rangle + (t-1) \langle 1 , 0 \rangle = \langle t-1, 0 \rangle\amp\quad 1\leq t \leq 2\\ \langle \cos (t-2), \sin (t-2) \rangle  \amp\quad 2\leq t \leq 2+\frac{\pi}{2}\\ \end{cases}</mrow>
           <mrow>\vec r' (t) =   \begin{cases} \langle 0,-1 \rangle\amp\quad 0\lt  t \lt 1\\ \langle 1, 0 \rangle\amp\quad 1\lt t \lt 2\\ \langle -\sin (t-2), \cos (t-2) \rangle  \amp\quad 2 \lt t \lt 2+\frac{\pi}{2}\\ \end{cases}</mrow>
           <mrow>\vec F ( \vec r (t))  =   \begin{cases} \langle 1 , 0\rangle\amp\quad 0\leq  t \leq 1\\ \langle 1, t-1 \rangle\amp\quad 1\leq t \leq 2\\ \langle 1, \cos (t-2) \rangle  \amp\quad 2\leq t \leq 2+\frac{\pi}{2}\\ \end{cases}</mrow>
           <mrow>\vec F ( \vec r (t)) \cdot \vec r'(t) =  \begin{cases} 1\cdot 0 + 0\cdot (-1) = 0\amp\quad 0\lt  t \lt 1\\ 1\cdot 1 + (t-1)\cdot 0 = 1\amp\quad 1\lt t \lt 2\\ -\sin (t-2) +\cos^2 (t-2)  \amp\quad 2 \lt t \lt 2+\frac{\pi}{2}\\ \end{cases}</mrow>
-          <mrow>\int_{C} \vec F \cdot \vec T \ ds = \int_0^1 0 \ dt + \int_1^2 1 \ dt + \int_2^{2+\frac{\pi}{2}}  -\sin (t-2) +\cos^2 (t-2) \ dt</mrow>
+          <mrow>\int_{C} \vec F \cdot \vec T \ ds = \int_0^1 0 \ dt + \int_1^2 1 \ dt + \int_2^{2+\frac{\pi}{2}}  \left(-\sin (t-2) +\cos^2 (t-2)\right) \ dt</mrow>
         </md>
       </p>
     </solution>
@@ -1071,7 +1085,7 @@
       direction of a unit tangent vector <m>\vec{T}</m>, we will use the
       scalar component of <m>\vec{F}</m> in the direction of <m>\vec{N}</m>
       (a unit vector normal to <m>C</m> ). Hence, we will define the flux
-      of <m>\vec{F}</m> on across <m>C</m> as
+      of <m>\vec{F}</m> across <m>C</m> as
       <m>\int_{C} \vec{F} \cdot \vec{N} d s</m>
     </p>
 
@@ -1131,7 +1145,7 @@
             If <m>\int_{C} \vec{F} \cdot \vec{N} d s \gt 0</m>, most of the
             vector field points away from <m>C</m>. Hence, most particles
             (whose motion is represented by <m>\vec{F}</m> ) are moving from
-            inside <m>R</m> towards the outside.
+            inside the region <m>R</m> enclosed by <m>C</m> towards the outside.
           </p>
         </li>
 
@@ -1169,12 +1183,12 @@
     <solution>
       <p>
         <md alignment="gather">
-          <mrow>\vec r(t)=\langle 2 \cos (t),  \sin (t)\rangle \Rightarrow  \vec F (\vec r(t)) = \langle 2\cos (t) +\sin (t),\cos (t) \rangle</mrow>
-          <mrow>\vec r' (t) = \langle  -2\sin  (t),\cos (t)\rangle \overset{\vec n (r) = \langle y' (t), - x'(t)\rangle}{\Rightarrow} \vec n (t) = \langle \cos (t) , 2 \sin (t) \rangle</mrow>
+          <mrow>\vec r(t)=\langle 2 \cos (t),  \sin (t)\rangle \Rightarrow  \vec F (\vec r(t)) = \langle 2\cos (t) +\sin (t),2\cos (t) \rangle</mrow>
+          <mrow>\vec r' (t) = \langle  -2\sin  (t),\cos (t)\rangle \overset{\vec n (t) = \langle y' (t), - x'(t)\rangle}{\Rightarrow} \vec n (t) = \langle \cos (t) , 2 \sin (t) \rangle</mrow>
           <mrow>\vec F (\vec r(t))\cdot \vec n (t) = (2\cos (t) +\sin (t))\cos (t) +2\cos (t) 2\sin (t) = 2\cos^2 (t) + 5\cos(t)\sin (t)</mrow>
-          <mrow>\int_C \vec F \cdot \vec N \ ds = \int_0^{2\pi}  \vec F (\vec r(t))\cdot \vec n (t) \ dt =\int_0^{2\pi} 2 \cos^2 (t) +5\sin (t)\cos (t)\ dt  =</mrow>
-          <mrow>2\int_0^{2\pi}  \cos^2 (t) \ dt  +5\int_0^{2\pi}  +\sin (t)\cos (t)\ dt \underset{\substack{t= 0 \Rightarrow u = 0\\ t =2\pi \Rightarrow u =0}}{\overset{\substack{u=\sin t \\ du = \cos t dt}}{=}}  2\int_0^{2\pi}  \cos^2 (t)\ dt +5\cancelto{0}{\int_0^0 u\ du} =</mrow>
-          <mrow>2\left ( \cancelto{0}{\left .\frac{1}{2}\cos (t)\sin (t) \right |_0^{2\pi}} +  \frac{1}{2}\int_0^{2\pi}\cos^0 (t)\ dt\right ) = 2\cdot\frac{1}{2} \int_0^{2\pi}\ dt = 2\pi \gt 0 .</mrow>
+          <mrow>\int_C \vec F \cdot \vec N \ ds = \int_0^{2\pi}  \vec F (\vec r(t))\cdot \vec n (t) \ dt =\int_0^{2\pi} \left(2 \cos^2 (t) +5\sin (t)\cos (t)\right) dt  =</mrow>
+          <mrow>2\int_0^{2\pi}  \cos^2 (t) \ dt  +5\int_0^{2\pi}  \sin (t)\cos (t)\ dt \underset{\substack{t= 0 \Rightarrow u = 0\\ t =2\pi \Rightarrow u =0}}{\overset{\substack{u=\sin t \\ du = \cos t dt}}{=}}  2\int_0^{2\pi}  \cos^2 (t)\ dt +5\cancelto{0}{\int_0^0 u\ du} =</mrow>
+          <mrow>2\left ( \cancelto{0}{\left .\frac{1}{2}\cos (t)\sin (t) \right |_0^{2\pi}} +  \frac{1}{2}\int_0^{2\pi} 1\ dt\right ) = 2\cdot\frac{1}{2} \int_0^{2\pi}\ dt = 2\pi \gt 0 .</mrow>
           <mrow>\text{ Hence most of the particles are exiting the ellipse, since it is parametrized counter-clockwise.}</mrow>
         </md>
       </p>
@@ -1186,7 +1200,7 @@
       <p>
         Determine whether most particles, whose motion is represented by
         <m>\vec{F}=\langle  y, x\rangle</m>, are entering or exiting across
-        the ellipse <m>\vec{r}(t)=\langle  \cos (t),  \sin (t)\rangle</m>,
+        the circle <m>\vec{r}(t)=\langle  \cos (t),  \sin (t)\rangle</m>,
         <m>0 \leq t \leq 2 \pi</m>.
       </p>
     </statement>
@@ -1195,7 +1209,7 @@
       <p>
         <md alignment="gather">
           <mrow>\vec r(t)=\langle  \cos (t),  \sin (t)\rangle \Rightarrow  \vec F (\vec r(t)) = \langle \sin (t),\cos (t) \rangle</mrow>
-          <mrow>\vec r' (t) = \langle  -\sin  (t),\cos (t)\rangle \overset{\vec n (r) = \langle y' (t), - x'(t)\rangle}{\Rightarrow} \vec n (t) = \langle \cos (t) ,  \sin (t) \rangle</mrow>
+          <mrow>\vec r' (t) = \langle  -\sin  (t),\cos (t)\rangle \overset{\vec n (t) = \langle y' (t), - x'(t)\rangle}{\Rightarrow} \vec n (t) = \langle \cos (t) ,  \sin (t) \rangle</mrow>
           <mrow>\vec F (\vec r(t))\cdot \vec n (t) = \sin (t)\cos (t) +\cos (t) \sin (t) = 2\cos(t)\sin (t)</mrow>
           <mrow>\int_C \vec F \cdot \vec N \ ds = \int_0^{2\pi}  \vec F (\vec r(t))\cdot \vec n (t) \ dt =\int_0^{2\pi} 2 \sin (t)\cos (t)\ dt   \underset{\substack{t= 0 \Rightarrow u = 0\\ t =2\pi \Rightarrow u =0}}{\overset{\substack{u=\sin t \\ du = \cos t dt}}{=}}</mrow>
           <mrow>2\cancelto{0}{\int_0^0 u\ du} =0</mrow>
@@ -1285,7 +1299,7 @@
         <li>
           <p>
             Circulation Interpretation (if <m>C</m> is simple, closed,
-            piece-wise smooth):
+            piecewise smooth):
           </p>
 
           <p>
@@ -1322,8 +1336,8 @@
     </p>
 
     <p>
-      For the integral <m>\int_{C} \vec{F} \cdot \vec{n} d s</m>, when
-      <m>C</m> is a simple, closed, piece-wise smooth curve enclosing a
+      For the integral <m>\int_{C} \vec{F} \cdot \vec{N} d s</m>, when
+      <m>C</m> is a simple, closed, piecewise smooth curve enclosing a
       region <m>R</m> , oriented counter-clockwise:
     </p>
 

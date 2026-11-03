@@ -48,7 +48,7 @@
   8. The Method of Lagrange Multipliers definition interrupts its enumerate with a
      display (item 1 ... $$...$$ ... \setcounter{enumi}{1} items 2, 3). Here it is ONE
      <ol> with the display inside item 1's paragraph. Item 3 says "found in part (b)"
-     (meaning step 2); preserved.
+     (meaning step 2); preserved. [2026-11-03: fixed in source and .tex (lecture-notes audit B4: now "step 2").]
   9. The Extreme Value Theorem is a <theorem> with <statement>; its itemize has the
      conclusion "then the differentiable function ... will have absolute max/min
      values" typed inside the second item after a \\, kept as a second <p> of that
@@ -57,6 +57,7 @@
  10. Cross-references: "In Examples 13.4 and 13.5" -> two <xref>s (word "Examples"
      dropped); "the two candidates found in Example 13.5" -> <xref>; "the candidate
      found in Example 13.7" inside Example 13.7's own solution -> <xref> to itself.
+     [2026-11-03: fixed in source and .tex (lecture-notes audit B5: now "the candidate found above", no <xref>).]
      Relative references left as prose: "as shown below" (13.1), "Below we have"
      (13.2), "described in the previous note", "step 1", "part (b)".
  11. The bracket arguments of Examples 13.7 and 13.8 cite the book with a hyperlink
@@ -77,8 +78,14 @@
      spaces; "y represents" with y outside math; "(Since the restriction ..." with no
      space after "constraint $x+y+z=1$."; "The largest and smallest values you found in
      part (b)"; "$g(x, y)=0$ :" spacing; the .tex chapter title vs file name (item 1).
+     [2026-11-03: fixed in source (lecture-notes audit C3, C15): the stray ")" and the space before ", as shown" are gone; 500,000 inside math is now 500{,}000 (the <dollar/>500,000 in prose is unchanged).]
  17. Every \newpage/\vspace, the figure[H]/center wrappers, \captionsetup, \\ and
      \setcounter dropped.
+     [2026-11-03: fixed in source (lecture-notes audit A36: y=2x).]
+     [2026-11-03: fixed in source and .tex (lecture-notes audit Section D): D11
+     "local extrema" (2x), "non-smooth", "constrained", "either of", "This in turn
+     implies", ". (Since", <m>y</m>, "endpoints"; D28 "less than or equal to" in the
+     alt texts.]
 -->
 
 <section xml:id="sec-ch03-07-LagrangeMultipliers" xmlns:xi="http://www.w3.org/2001/XInclude">
@@ -87,7 +94,7 @@
 
   <note>
     <p>
-      In the previous section, we found how to find local extremum of a
+      In the previous section, we found how to find local extrema of a
       function <m>f(x, y)</m> in the interior of its domain.
     </p>
 
@@ -145,16 +152,16 @@
           R=\left\{(x, y) \mid \frac{1}{2}\leq y \leq \frac{3}{2}, 0 \leq x \leq \frac{3}{2}\right\}
         </md>.
         Under this restriction, <m>f</m> has an absolute maximum at the
-        point  <m>\left(0,\frac{3}{2},\frac{3}{8}\right)</m> )and an
+        point  <m>\left(0,\frac{3}{2},\frac{3}{8}\right)</m> and an
         absolute minimum at the point
-        <m>\left(\frac{3}{2},\frac{1}{2},-\frac{1}{4}\right)</m> , as shown
+        <m>\left(\frac{3}{2},\frac{1}{2},-\frac{1}{4}\right)</m>, as shown
         below.
       </p>
     </statement>
   </example>
 
   <figure xml:id="fig-ch03-07-ex-13-1">
-    <caption>The plane z equals, y minus x, all over 4, restricted on the domain 1 over 2 less or equal to y less or equal to 3 over 2 and 0 less or equal to x less or equal to 3 over 2.</caption>
+    <caption>The plane z equals, y minus x, all over 4, restricted on the domain 1 over 2 less than or equal to y less than or equal to 3 over 2 and 0 less than or equal to x less than or equal to 3 over 2.</caption>
 
     <!-- This interactive is PENDING, it should correspond to 2025_09_20_59857d370a03ae89161fg-01. -->
     <interactive xml:id="interactive-ch03-07-ex-13-1" width="85%" aspect="4:3" desmos="vqavop8m24">
@@ -164,7 +171,7 @@
       </instructions>
       <static>
         <image source="/images/2025_09_20_59857d370a03ae89161fg-01.png">
-          <shortdescription>The plane z equals, y minus x, all over 4, restricted on the domain 1 over 2 less or equal to y less or equal to 3 over 2 and 0 less or equal to x less or equal to 3 over 2.</shortdescription>
+          <shortdescription>The plane z equals, y minus x, all over 4, restricted on the domain 1 over 2 less than or equal to y less than or equal to 3 over 2 and 0 less than or equal to x less than or equal to 3 over 2.</shortdescription>
           <description>
             <p>The plane <m>z=\frac{y-x}{4}</m>, restricted on the domain <m>\frac{1}{2} \leq y \leq \frac{3}{2}</m> and <m>0 \leq x \leq \frac{3}{2}</m>.</p>
           </description>
@@ -212,7 +219,7 @@
       <p>Write this constraint in the form <m>g(x, y)=0</m>.</p>
 
       <figure xml:id="fig-ch03-07-ex-13-2">
-        <caption>The plane z equals, y minus x, all over 4, and the circle that corresponds to the restricted domain of the circle, on the xy-plane, centred at (2,2) with radius 1.</caption>
+        <caption>The plane z equals, y minus x, all over 4, and the circle (x minus 2) squared plus (y minus 2) squared equals 1 in the xy-plane, centred at (2,2) with radius 1.</caption>
 
         <!-- This interactive is PENDING, it should correspond to 2025_09_20_59857d370a03ae89161fg-02. -->
         <interactive xml:id="interactive-ch03-07-ex-13-2" width="85%" aspect="4:3" desmos="vqavop8m24">
@@ -222,9 +229,9 @@
           </instructions>
           <static>
             <image source="/images/2025_09_20_59857d370a03ae89161fg-02.png">
-              <shortdescription>The plane z equals, y minus x, all over 4, and the circle that corresponds to the restricted domain of the circle, on the xy-plane, centred at (2,2) with radius 1.</shortdescription>
+              <shortdescription>The plane z equals, y minus x, all over 4, and the circle (x minus 2) squared plus (y minus 2) squared equals 1 in the xy-plane, centred at (2,2) with radius 1.</shortdescription>
               <description>
-                <p>The plane <m>z=\frac{y-x}{4}</m>, and the circle that corresponds to the restricted domain of the circle, on the <m>xy</m>-plane, centred at <m>(2,2)</m> with radius 1.</p>
+                <p>The plane <m>z=\frac{y-x}{4}</m>, and the circle <m>(x-2)^2+(y-2)^2=1</m> in the <m>xy</m>-plane, centred at <m>(2,2)</m> with radius 1.</p>
               </description>
             </image>
           </static>
@@ -266,7 +273,7 @@
         Suppose you want to find the absolute <m>\max / \min</m> values of
         a differentiable function <m>f(x, y)</m> subject to the domain
         restriction <m>g(x, y)=0</m>. If <m>g(x, y)</m> is a smooth curve
-        and <m>\nabla g(x, y) \neq 0</m> for all points on <m>g(x, y)=0</m>,
+        and <m>\nabla g(x, y) \neq \vec{0}</m> for all points on <m>g(x, y)=0</m>,
         then we can find these absolute <m>\mathrm{max} / \mathrm{min}</m>
         values as follows:
       </p>
@@ -293,7 +300,7 @@
 
           <li>
             <p>
-              The largest and smallest values you found in part (b) are the
+              The largest and smallest values you found in step 2 are the
               absolute max and min values of <m>f</m>, respectively,
               restricted to <m>g(x, y)=0</m>.
             </p>
@@ -311,7 +318,7 @@
   </note>
 
   <example xml:id="example-ch03-07-ex-13-3">
-    <title>Examples of smooth and non smooth curves</title>
+    <title>Examples of smooth and non-smooth curves</title>
 
     <statement>
       <figure xml:id="fig-ch03-07-ex-13-3">
@@ -357,7 +364,7 @@
       </p>
 
       <figure xml:id="fig-ch03-07-ex-13-4">
-        <caption>The surface z equals x squared minus y squared, and the curve on it over the restricted domain y equals 2 x, for negative 1 over 2 less or equal to x less or equal to 1 over 2.</caption>
+        <caption>The surface z equals x squared minus y squared, and the curve on it over the restricted domain y equals 2 x, for negative 1 over 2 less than or equal to x less than or equal to 1 over 2.</caption>
 
         <!-- This interactive is PENDING, it should correspond to 2025_09_20_59857d370a03ae89161fg-05. -->
         <interactive xml:id="interactive-ch03-07-ex-13-4" width="85%" aspect="4:3" desmos="vqavop8m24">
@@ -367,7 +374,7 @@
           </instructions>
           <static>
             <image source="/images/2025_09_20_59857d370a03ae89161fg-05.png">
-              <shortdescription>The surface z equals x squared minus y squared, and the curve on it over the restricted domain y equals 2 x, for negative 1 over 2 less or equal to x less or equal to 1 over 2.</shortdescription>
+              <shortdescription>The surface z equals x squared minus y squared, and the curve on it over the restricted domain y equals 2 x, for negative 1 over 2 less than or equal to x less than or equal to 1 over 2.</shortdescription>
               <description>
                 <p>The surface <m>z=x^2-y^2</m>, and the curve on it over the restricted domain <m>y=2x</m>, for <m>-\frac{1}{2} \leq x \leq \frac{1}{2}</m>.</p>
               </description>
@@ -377,7 +384,7 @@
       </figure>
 
       <p>
-        <m>f(x, y)=x^{2}-y^{2} \text { subject to the constraint } y=2,-1/2 \leq x \leq 1/2</m>
+        <m>f(x, y)=x^{2}-y^{2} \text { subject to the constraint } y=2x,-1/2 \leq x \leq 1/2</m>
       </p>
     </statement>
 
@@ -426,7 +433,7 @@
   \begin{gather*}
   f(0,0) = 0, \quad f(1,2) = 1 - 4 = -3, \quad f(-1,-2) = 1 - 4 = -3
   \end{gather*}
-  The segment contains its endpoints and is bounded, so the Extreme Value theorem applies: the absolute maximum is $0$ at $(0,0)$ and the absolute minimum is $-3$, attained at both $(1,2)$ and $(-1,-2)$.\end{solution}
+  The segment contains its endpoints and is bounded, so the Extreme Value Theorem applies: the absolute maximum is $0$ at $(0,0)$ and the absolute minimum is $-3$, attained at both $(1,2)$ and $(-1,-2)$.\end{solution}
   \vspace{0.5cm}\end{example}-->
 
   <example xml:id="example-ch03-07-ex-13-5">
@@ -507,7 +514,7 @@
           <mrow>f\left( -\frac{2}{\sqrt{29}}, -\frac{5}{\sqrt{29}} \right) = -\frac{\sqrt{29}}{10}</mrow>
         </md>
         The circle has no endpoints and is bounded, so the Extreme Value
-        theorem applies: the absolute maximum is <m>\frac{\sqrt{29}}{10}</m>
+        Theorem applies: the absolute maximum is <m>\frac{\sqrt{29}}{10}</m>
         at <m>\left( \frac{2}{\sqrt{29}}, \frac{5}{\sqrt{29}} \right)</m> and
         the absolute minimum is <m>-\frac{\sqrt{29}}{10}</m> at
         <m>\left( -\frac{2}{\sqrt{29}}, -\frac{5}{\sqrt{29}} \right)</m>.
@@ -527,7 +534,7 @@
   <p>
     In practice, how can we know if we found the correct (and only)
     absolute <m>\mathrm{max} / \mathrm{min}</m> values? We can use a
-    theorem called the Extreme Value theorem.
+    theorem called the Extreme Value Theorem.
   </p>
 
   <theorem>
@@ -565,11 +572,11 @@
 
   <remark>
     <p>
-      If the conditions for the Extreme Value theorem hold, then the method
+      If the conditions for the Extreme Value Theorem hold, then the method
       of Lagrange multipliers will find the absolute max/min values of
-      <m>f</m> restricted to <m>g(x, y)=0</m>. If any of the two conditions
+      <m>f</m> restricted to <m>g(x, y)=0</m>. If either of the two conditions
       above doesn't hold, then the method of Lagrange multipliers will only
-      find local extremum.
+      find local extrema.
     </p>
   </remark>
 
@@ -578,7 +585,7 @@
 
     <p>
       Suppose that the (differentiable) function <m>f(x, y)</m> is
-      constraint by the (differentiable) curve <m>g(x, y)=0</m> enclosing a
+      constrained by the (differentiable) curve <m>g(x, y)=0</m> enclosing a
       region <m>S</m> in the <m>x y</m>-plane (we call such curves simple
       and closed).
     </p>
@@ -646,7 +653,7 @@
     </p>
 
     <p>
-      <alert>Important:</alert> The Extreme Value theorem applies to
+      <alert>Important:</alert> The Extreme Value Theorem applies to
       regions described in the previous note (regions enclosed by a simple
       and closed curve <m>g(x, y)=0</m> including its interior).
     </p>
@@ -666,7 +673,7 @@
         The region <m>R</m> consists of the ellipse <m>x^{2}+4y^{2}=1</m>
         (the boundary) together with its interior, so it is a region
         enclosed by a simple and closed curve including its interior; the
-        Extreme Value theorem guarantees that the absolute max/min values
+        Extreme Value Theorem guarantees that the absolute max/min values
         exist. We combine critical point analysis in the interior with the
         method of Lagrange multipliers on the boundary.
       </p>
@@ -750,7 +757,7 @@
       </p>
 
       <figure xml:id="fig-ch03-07-ex-13-6">
-        <caption>The restricted surface of the paraboloid f of x and y equals 4 x squared plus y squared plus one, on the ellipse x squared plus 4 y squared is smaller or equal to 1.</caption>
+        <caption>The restricted surface of the paraboloid f of x and y equals 4 x squared plus y squared plus one, on the ellipse x squared plus 4 y squared is less than or equal to 1.</caption>
 
         <!-- This interactive is PENDING, it should correspond to Example 13.6. -->
         <interactive xml:id="interactive-ch03-07-ex-13-6" width="85%" aspect="4:3" desmos="vqavop8m24">
@@ -760,7 +767,7 @@
           </instructions>
           <static>
             <image source="/images/Example-13.6.png">
-              <shortdescription>The restricted surface of the paraboloid f of x and y equals 4 x squared plus y squared plus one, on the ellipse x squared plus 4 y squared is smaller or equal to 1.</shortdescription>
+              <shortdescription>The restricted surface of the paraboloid f of x and y equals 4 x squared plus y squared plus one, on the ellipse x squared plus 4 y squared is less than or equal to 1.</shortdescription>
               <description>
                 <p>The restricted surface of the paraboloid <m>f(x, y)=4x^2+y^2+1</m>, on the ellipse <m>x^2+4y^2 \leq 1</m>.</p>
               </description>
@@ -797,7 +804,7 @@
       <p>
         Find the absolute max and min values (if they exist) of
         <m>f(x, y, z)= x^2+y^2+z^2</m> subject to the constraint
-        <m>x+y+z=1</m>.(Since the restriction <m>x+y+z=1</m> is not a
+        <m>x+y+z=1</m>. (Since the restriction <m>x+y+z=1</m> is not a
         bounded set, assume that the point found with the use of the
         Lagrange Multipliers method must be either an absolute maximum or
         minimum for this example.)
@@ -826,7 +833,7 @@
         </md>
         Since the plane <m>x+y+z=1</m> is not a bounded set, the Extreme
         Value theorem does not apply, and as stated in the problem we assume
-        that the candidate found in <xref ref="example-ch03-07-ex-13-7"/>
+        that the candidate found above
         must be either an absolute maximum or an absolute minimum. To decide
         which, we compare with another point on the constraint, say
         <m>(1,0,0)</m>:
@@ -851,7 +858,7 @@
         A company has determined that its production level is given by the
         Cobb-Douglas function <m>f(x,y)=2.5x^{0.45}y^{0.55}</m> where
         <m>x</m> represents the total number of labour hours in  1  year
-        and y represents the total capital input for the company.
+        and <m>y</m> represents the total capital input for the company.
         Suppose  1   unit of labour costs  <dollar/>40 and  1 unit of
         capital costs  <dollar/>50.   Use the method of Lagrange
         multipliers to find the maximum value of
@@ -864,16 +871,16 @@
       <p>
         The total cost of <m>x</m> units of labour and <m>y</m> units of
         capital is <m>40x+50y</m> dollars, so the budgetary constraint is
-        <m>40x+50y=500,000</m>. One can reasonably assume that <m>x</m> and
+        <m>40x+50y=500{,}000</m>. One can reasonably assume that <m>x</m> and
         <m>y</m> cannot be negative due to representing non-negative
-        physical values. That in terms imply that <m>x\leq 12500</m> and
+        physical values. This in turn implies that <m>x\leq 12500</m> and
         <m>y\leq 10000</m>. Now with these restrictions the line segment of
-        <m>40x+50y=500,000</m> is bounded.
+        <m>40x+50y=500{,}000</m> is bounded.
       </p>
 
       <p>
-        We write <m>40x+50y=500,000</m> as
-        <m>g(x,y) = 40x+50y-500,000 = 0</m>. The partial derivatives of the
+        We write <m>40x+50y=500{,}000</m> as
+        <m>g(x,y) = 40x+50y-500{,}000 = 0</m>. The partial derivatives of the
         objective function, which exist only for the positive values of
         <m>x</m> and <m>y</m>, are
         <md alignment="gather">
@@ -883,7 +890,7 @@
         so the system <m>\nabla f = \lambda \nabla g</m> together with the
         constraint reads
         <md>
-          1.125\, x^{-0.55}y^{0.55} = 40\lambda, \quad 1.375\, x^{0.45}y^{-0.45} = 50\lambda, \quad 40x+50y = 500,000
+          1.125\, x^{-0.55}y^{0.55} = 40\lambda, \quad 1.375\, x^{0.45}y^{-0.45} = 50\lambda, \quad 40x+50y = 500{,}000
         </md>.
         Now solving for <m>\lambda</m> produces the following
         <md alignment="gather">
@@ -898,8 +905,8 @@
         Substituting <m>y = \frac{44}{45}x</m> into the budgetary
         constraint:
         <md alignment="gather">
-          <mrow>40x + 50\cdot\frac{44}{45}x = 500,000 \Rightarrow 40x + \frac{440}{9}x = 500,000 \Rightarrow \frac{360}{9}x + \frac{440}{9}x = 500,000</mrow>
-          <mrow>\Rightarrow \frac{800}{9}x = 500,000 \Rightarrow x = \frac{9 \cdot 500,000}{800} = 5625</mrow>
+          <mrow>40x + 50\cdot\frac{44}{45}x = 500{,}000 \Rightarrow 40x + \frac{440}{9}x = 500{,}000 \Rightarrow \frac{360}{9}x + \frac{440}{9}x = 500{,}000</mrow>
+          <mrow>\Rightarrow \frac{800}{9}x = 500{,}000 \Rightarrow x = \frac{9 \cdot 500{,}000}{800} = 5625</mrow>
         </md>
         and then
         <md>
@@ -907,7 +914,7 @@
         </md>
         The value of the production level at that point is
         <m>f(5625, 5500) = 2.5\,(5625)^{0.45}(5500)^{0.55} \approx 13890</m>.
-        At the end points <m>(0,10000)</m> and <m>(12500,0)</m> the function
+        At the endpoints <m>(0,10000)</m> and <m>(12500,0)</m> the function
         takes the value <m>0</m>.
       </p>
 

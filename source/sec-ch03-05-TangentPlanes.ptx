@@ -56,8 +56,13 @@
      approach can be more computationally efficient" (comma splice); the quoted
      "complicated", "close" and "simpler" are <q>s; the first note's "\\" is a
      paragraph break.
+     [2026-11-03: fixed in source and .tex (lecture-notes audit E4): the "( $a, b, f(a, b)$ )", "( $a, b, c$ )" and "( $a, b$ )" spacing is now <m>(...)</m>.]
  14. Every \newpage/\vspace/\hspace, the figure[H]/center/subfigure wrappers,
      \captionsetup and \\ dropped.
+     [2026-11-03: fixed in source (lecture-notes audit A42: z= added; A43: x+3(z-1)=0 twice).]
+     [2026-11-03: fixed in source and .tex (lecture-notes audit Section D): D9
+     "following formulas", semicolon in the comma splice, period after (0,0,1), no
+     space before the period after (a, b).]
 -->
 
 <section xml:id="sec-ch03-05-TangentPlanes" xmlns:xi="http://www.w3.org/2001/XInclude">
@@ -155,7 +160,7 @@
     <statement>
       <p>
         Given a differentiable surface <m>z=f(x, y)</m>, the tangent plane
-        to the surface at the point ( <m>a, b, f(a, b)</m> ) is given by
+        to the surface at the point <m>(a, b, f(a, b))</m> is given by
         the equation
         <md>
           z=f(a, b)+f_{x}(a, b)(x-a)+f_{y}(a, b)(y-b)
@@ -168,7 +173,7 @@
     <statement>
       <p>
         Find an equation for the tangent plane to the surface
-        <m>1-0.5y^2-0.5x^2</m> at the point
+        <m>z=1-0.5y^2-0.5x^2</m> at the point
         <m>\left(\sqrt2/2, \sqrt2/2, 0.5\right)</m>.
       </p>
     </statement>
@@ -241,7 +246,7 @@
   <remark>
     <p>
       If <m>\vec{r}(t)</m> is a 3D-curve on the surface <m>d=F(x, y, z)</m>
-      passing through the point ( <m>a, b, c</m> ) on the surface at time
+      passing through the point <m>(a, b, c)</m> on the surface at time
       <m>t=t_{0}</m>, then
       <md>
         \nabla F(a, b, c) \cdot \vec{r}^{\prime}\left(t_{0}\right)=0
@@ -250,7 +255,7 @@
 
     <p>
       This is true for <alert>EVERY</alert> differentiable curve on the
-      surface passing through ( <m>a, b, c</m> ).
+      surface passing through <m>(a, b, c)</m>.
     </p>
   </remark>
 
@@ -310,10 +315,10 @@
 
     <p>
       Given a differentiable (level) surface <m>d=F(x, y, z)</m>, the
-      tangent plane to the surface at the point ( <m>a, b, c</m> ) is the
+      tangent plane to the surface at the point <m>(a, b, c)</m> is the
       plane whose normal vector, given by <m>\nabla F(a, b, c)</m>, is
       orthogonal to the tangent vectors of every (differentiable) curve on
-      the surface passing through ( <m>a, b, c</m> ).
+      the surface passing through <m>(a, b, c)</m>.
     </p>
   </remark>
 
@@ -341,7 +346,7 @@
     <statement>
       <p>
         Find an equation for the tangent plane to the surface
-        <m>x+ y^2 + z^3 = 1</m> at the point <m>\left( 0,0,1\right)</m>
+        <m>x+ y^2 + z^3 = 1</m> at the point <m>\left( 0,0,1\right)</m>.
       </p>
 
       <figure xml:id="fig-ch03-05-ex-11-3">
@@ -393,12 +398,12 @@
     <p>
       As we saw in <xref ref="example-ch03-05-ex-11-3"/>, the equation
       <m>x+ y^2 + z^3 = 1</m> is more <q>complicated</q> than the equation
-      for the tangent plane <m>x+3(z-1)</m> at <m>\left( 0,0,1\right)</m>.
+      for the tangent plane <m>x+3(z-1)=0</m> at <m>\left( 0,0,1\right)</m>.
     </p>
 
     <p>
       This is important because we can use the tangent plane
-      <m>x+3(z-1)</m> to approximate <m>x+ y^2 + z^3 = 1</m> for points
+      <m>x+3(z-1)=0</m> to approximate <m>x+ y^2 + z^3 = 1</m> for points
       <q>close</q> to <m>(0,0,1)</m>.
     </p>
   </note>
@@ -408,8 +413,8 @@
 
     <p>
       Given a differentiable surface <m>d=F(x, y, z)</m>, its tangent plane
-      at the point ( <m>a, b, c</m> ) can be used to approximate the
-      surface for points close to ( <m>a, b, c</m> ).
+      at the point <m>(a, b, c)</m> can be used to approximate the
+      surface for points close to <m>(a, b, c)</m>.
     </p>
   </remark>
 
@@ -532,7 +537,7 @@
     <p>
       Given a differentiable function <m>f(x, y)</m>, we saw that we can
       approximate this function for inputs close to <m>(a, b)</m> by using
-      the tangent plane to <m>f</m> at the point ( <m>a, b, f(a, b)</m> ).
+      the tangent plane to <m>f</m> at the point <m>(a, b, f(a, b))</m>.
       That is,
       <md>
         f(x, y) \approx f(a, b)+f_{x}(a, b)(x-a)+f_{y}(a, b)(y-b)
@@ -543,7 +548,7 @@
   <p>
     Since the expression on the right only involves constants and linear
     powers of <m>x</m> and <m>y</m>, this approximation is referred to as
-    the linearization of <m>f(x, y)</m> at the input  <m>(a, b)</m> .
+    the linearization of <m>f(x, y)</m> at the input  <m>(a, b)</m>.
   </p>
 
   <definition>
@@ -552,7 +557,7 @@
     <statement>
       <p>
         Given a differentiable function <m>f(x, y)</m>, its linearization
-        (or linear approximation) at the input ( <m>a, b</m> ) is given by
+        (or linear approximation) at the input <m>(a, b)</m> is given by
         <md>
           L(x, y)=f(a, b)+f_{x}(a, b)(x-a)+f_{y}(a, b)(y-b)
         </md>
@@ -562,7 +567,7 @@
 
   <note>
     <p>
-      Since the linearization of <m>f</m> at an input ( <m>a, b</m> ) is
+      Since the linearization of <m>f</m> at an input <m>(a, b)</m> is
       just the equation of the tangent plane to <m>f</m> at that input, the
       main application is the same: Approximate <m>f</m> with a
       <q>simpler</q> function.
@@ -605,7 +610,7 @@
 
   <remark>
     <p>
-      When talking about partial derivatives, we saw the follow formulas:
+      When talking about partial derivatives, we saw the following formulas:
       <md>
         f(a+\Delta x, b)-f(a, b) \approx f_{x}(a, b) \Delta x
       </md>
@@ -690,7 +695,7 @@
 
         <li>
           <p>
-            The original function is too convoluted to work with, this
+            The original function is too convoluted to work with; this
             approach can be more computationally efficient.
           </p>
         </li>
@@ -708,7 +713,7 @@
 
     <p>
       Given a differentiable function <m>w=f(x, y, z)</m>, its
-      linearization at the input ( <m>a, b, c</m> ) is given by
+      linearization at the input <m>(a, b, c)</m> is given by
       <md>
         L(x, y, z)=f(a, b, c)+f_{x}(a, b, c)(x-a)+f_{y}(a, b, c)(y-b)+f_{z}(a, b, c)(z-c)
       </md>.

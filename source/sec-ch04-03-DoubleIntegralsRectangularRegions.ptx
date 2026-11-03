@@ -47,8 +47,14 @@
      \rightarrow$ 0 )" with the 0 outside the math; "(restricted to $R$ )"; the first
      net-volume formula uses \Delta A (no subscript) while the definition uses
      \Delta A_{k}; Example 16.2's statement has no final period; "either set up".
+     [2026-11-03: fixed in source (lecture-notes audit C11): <m>\Delta A_{k} \rightarrow 0</m>).]
+     [2026-11-03: fixed in source and .tex (lecture-notes audit E4): the "( $x_{k}, y_{k}$ )" spacing is now <m>(...)</m>.]
  12. Every \newpage/\vspace, the figure[H]/center wrappers, \captionsetup and \\
      dropped.
+     [2026-11-03: fixed in source (lecture-notes audit A44: \Delta A_k; A48: A(y)= added).]
+     [2026-11-03: fixed in source and .tex (lecture-notes audit Section D): D14 / PT
+     C16: "setup" (2x), comma after A(y) removed.]
+     [2026-11-03: fixed in source and .tex (lecture-notes audit E1): OpenStax citations now read "From OpenStax, Calculus Volume 3, Section N".]
 -->
 
 <section xml:id="sec-ch04-03-DoubleIntegralsRectangularRegions" xmlns:xi="http://www.w3.org/2001/XInclude">
@@ -137,7 +143,7 @@
   <p>
     From the picture, we can see that the area of the <m>k</m>-th rectangle
     is <m>\Delta A_{k}= \Delta x_{k} \Delta y_{k}</m>. Since the height is
-    given by the function evaluated at ( <m>x_{k}, y_{k}</m> ), the net
+    given by the function evaluated at <m>(x_{k}, y_{k})</m>, the net
     volume of the <m>k</m>-th rectangular prism is
     <m>f\left(x_{k}, y_{k}\right) \Delta A_{k}</m>. It follows that an
     approximation for the net volume of the whole region is
@@ -148,10 +154,10 @@
 
   <p>
     If we take the number <m>n</m> of rectangles to approach infinity (and
-    hence <m>\Delta A_{k} \rightarrow</m> 0 ), we get that the net volume
+    hence <m>\Delta A_{k} \rightarrow 0</m>), we get that the net volume
     is
     <md>
-      V=\lim _{n \rightarrow \infty} \sum_{k=1}^{n} f\left(x_{k}, y_{k}\right) \Delta A
+      V=\lim _{n \rightarrow \infty} \sum_{k=1}^{n} f\left(x_{k}, y_{k}\right) \Delta A_{k}
     </md>
   </p>
 
@@ -200,7 +206,7 @@
           </p>
 
           <figure xml:id="fig-ch04-03-cross-sections-y">
-            <caption>From OpenStax, Calculus Volume 3, section 5.1</caption>
+            <caption>From OpenStax, Calculus Volume 3, Section 5.1</caption>
 
             <image source="/images/2025_10_18_34c12496fbb38c89a591g-3.jpg" width="50%">
               <shortdescription>A slice of the net volume bounded by f on R partitioned into vertical cross-sections parallel to the y-axis.</shortdescription>
@@ -339,7 +345,7 @@
     </p>
 
     <figure xml:id="fig-ch04-03-cross-sections-x">
-      <caption>From OpenStax, Calculus Volume 3, section 5.1</caption>
+      <caption>From OpenStax, Calculus Volume 3, Section 5.1</caption>
 
       <image source="/images/2025_10_18_34c12496fbb38c89a591g-6.jpg" width="50%">
         <shortdescription>A slice of the net volume bounded by f on R partitioned into vertical cross-sections parallel to the x-axis.</shortdescription>
@@ -351,10 +357,10 @@
   </note>
 
   <p>
-    With this set up, the net area of the cross sections <m>A(y)</m>, is
-    given by
+    With this setup, the net area of the cross sections <m>A(y)</m> is given
+    by
     <md>
-      \int_{a}^{b} f(x, y) d x
+      A(y)=\int_{a}^{b} f(x, y) d x
     </md>
     and the net volume is given by
     <md>
@@ -364,7 +370,7 @@
   </p>
 
   <p>
-    When integrating over rectangular regions, either set up will give you
+    When integrating over rectangular regions, either setup will give you
     the same result!
   </p>
 
@@ -395,7 +401,7 @@
     <solution>
       <p>
         This is the same integral as in
-        <xref ref="example-ch04-03-ex-16-1"/>; by Fubini's theorem we may
+        <xref ref="example-ch04-03-ex-16-1"/>; by Fubini's Theorem we may
         integrate in the opposite order <m>dx\,dy</m> and obtain the same
         value:
         <md>
@@ -410,7 +416,7 @@
           \int_0^2 (5-2y)\, dy = \left. 5y - y^2 \right|_0^2 = 10 - 4 = 6
         </md>,
         which matches the value found in
-        <xref ref="example-ch04-03-ex-16-1"/>, exactly as Fubini's theorem
+        <xref ref="example-ch04-03-ex-16-1"/>, exactly as Fubini's Theorem
         guarantees.
       </p>
     </solution>
@@ -460,7 +466,7 @@
         Integrating in the given order would require
         <m>\int_0^1 \sin(e^y)\, dy</m>, which has no elementary
         antiderivative. Since the region is the rectangle
-        <m>-1\leq x\leq 1</m>, <m>0\leq y\leq 1</m>, Fubini's theorem lets
+        <m>-1\leq x\leq 1</m>, <m>0\leq y\leq 1</m>, Fubini's Theorem lets
         us reverse the order of integration:
         <md>
           \int_{-1}^{1} \int_{0}^{1} x^3 \sin(e^y)\, dy\, dx = \int_{0}^{1} \int_{-1}^{1} x^3 \sin(e^y)\, dx\, dy

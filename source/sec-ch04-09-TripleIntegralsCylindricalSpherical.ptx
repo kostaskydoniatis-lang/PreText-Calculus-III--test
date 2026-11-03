@@ -43,6 +43,7 @@
      spherical coordinates").
   7. Example 22.3's statement is only "Let u=rho, v=varphi, and w=theta. Then," (the
      .tex has no question); kept as is, with the Jacobian computation in the solution.
+     [2026-11-03: fixed in source and .tex (lecture-notes audit B14: statement now ends "Compute the Jacobian J(rho, varphi, theta).").]
   8. LISTS: the two "Writing a Triple Integral" remarks end their enumerate with "The
      iterated integral should have the form" followed by a display; the display is
      inside that last item's paragraph. The spherical remark's first line says "in
@@ -61,14 +62,19 @@
      1); "$\rho = 4 \cos\phi$, $\phi\leq ...$" with \phi where the rest says \varphi
      (22.1); "\rho = 4" as the upper bound in 22.4 where the sphere has radius 2;
      "$0\leq \varphi \pi$" (22.6, missing \leq); "\rho^2 \rho^2" (22.1).
+     [2026-11-03: fixed in source: \cos^2\\varphi (rows rejoined), the \mid J line, 2pi,
+     (r\cos\theta - 1)^2, 0\leq\varphi\leq\pi, \rho = 2 in 22.4, 9r^3 in 22.2, and the
+     theta factors in two terms of the 22.3 Jacobian expansion. \phi and \rho^2 \rho^2 still verbatim.]
+     [2026-11-03: fixed in source (lecture-notes audit C21, C22): \phi in 22.1 is now \varphi; \rho\not = 0 is now \neq.]
  10. Source prose quirks preserved: "receptively" (five times, for respectively);
      "preventing out from expanding"; "hence $\theta$ much be"; "quadrants. hence";
      "(between $z=1/2$ and $z=1$)the lower" (no space); "Restricting the values of $r$"
      in spherical examples; "Similarly past examples"; the quoted "ice cream cone" is
      a <q>; "( $r, \theta, z$ )" spacing; "NOT" in capitals; "$= 0 <1$ ."; "and but
      outside the cylinder"; "$-\infty<z<\infty$".
+     [2026-11-03: fixed in source and .tex (lecture-notes audit E4): the "( $r, \theta, z$ )" spacing is now <m>(...)</m>.]
  11. Alt-text quirks kept verbatim: "A point in spherical coordinates" (no period);
-     "A point in cylindrical coordinates, rho, theta, z." (rho where r is meant); the
+     "A point in cylindrical coordinates, rho, theta, z." (rho where r is meant) [2026-11-03: fixed in source and .tex (lecture-notes audit B11: now r).]; the
      22.7 alt ends "equals 1. " with a trailing space, trimmed here.
  12. No \mathbf in this file. \text{ or } kept inside math.
  13. Typeset <description>s are the conversion's own text; review.
@@ -76,6 +82,12 @@
      width=0.9/0.3/0.5/0.4\textwidth).
  15. Every \newpage/\vspace, the figure[H]/center wrappers, \captionsetup and \\
      dropped.
+     [2026-11-03: fixed in source and .tex (lecture-notes audit Section D): D19 / PT
+     C42-C44, C46-C48 and the ch04-09 part of C63: all items; the cylindrical-
+     coordinates sentence now reads "evaluating a triple integral that includes a
+     double integral in polar coordinates" (user's wording); D28 "less than or equal
+     to" in the alt texts.]
+     [2026-11-03: fixed in source and .tex (lecture-notes audit E1, E11): OpenStax citations now read "From OpenStax, Calculus Volume 3, Section N"; integrands that are sums or differences are now parenthesised before the differential.]
 -->
 
 <section xml:id="sec-ch04-09-TripleIntegralsCylindricalSpherical" xmlns:xi="http://www.w3.org/2001/XInclude">
@@ -84,21 +96,21 @@
   <subtitle>in Cylindrical and Spherical Coordinates</subtitle>
 
   <p>
-    We will now discuss the last two change of coordinates we will see in
+    We will now discuss the last two changes of coordinates we will see in
     this class: cylindrical and spherical coordinates.
   </p>
 
   <note>
     <p>
       Any point in <m>x y z</m>-space can be expressed in the form
-      ( <m>r, \theta, z</m> ) for <m>r \geq 0</m>,
+      <m>(r, \theta, z)</m> for <m>r \geq 0</m>,
       <m>0 \leq \theta \leq 2 \pi</m>, and <m>-\infty \lt z \lt \infty</m>
       as shown below:
     </p>
   </note>
 
   <figure xml:id="fig-ch04-09-cylindrical-point">
-    <caption>A point in cylindrical coordinates, rho, theta, z.</caption>
+    <caption>A point in cylindrical coordinates, r, theta, z.</caption>
 
     <!-- This interactive is PENDING, it should correspond to 2025_11_04_0bc814412e6d5de1fb6fg-01. -->
     <interactive xml:id="interactive-ch04-09-cylindrical-point" width="85%" aspect="4:3" desmos="vqavop8m24">
@@ -108,9 +120,9 @@
       </instructions>
       <static>
         <image source="/images/2025_11_04_0bc814412e6d5de1fb6fg-01.png">
-          <shortdescription>A point in cylindrical coordinates, rho, theta, z.</shortdescription>
+          <shortdescription>A point in cylindrical coordinates, r, theta, z.</shortdescription>
           <description>
-            <p>A point in cylindrical coordinates, <m>\rho</m>, <m>\theta</m>, <m>z</m>.</p>
+            <p>A point in cylindrical coordinates, <m>r</m>, <m>\theta</m>, <m>z</m>.</p>
           </description>
         </image>
       </static>
@@ -149,7 +161,7 @@
     <title>Formulas to Change from Cartesian to Cylindrical Coordinates</title>
 
     <p>
-      Given a point ( <m>x, y, z</m> ) in 3-dimensional space, you can
+      Given a point <m>(x, y, z)</m> in 3-dimensional space, you can
       write it in cylindrical coordinates by using the formulas:
     </p>
 
@@ -170,7 +182,7 @@
     </p>
 
     <p>
-      Given a point ( <m>r, \theta, z</m> ) in 3-dimensional space, you can
+      Given a point <m>(r, \theta, z)</m> in 3-dimensional space, you can
       write it in Cartesian coordinates by using the formulas:
     </p>
 
@@ -192,8 +204,8 @@
   </remark>
 
   <p>
-    In practice, using cylindrical coordinates translates to evaluating the
-    double integral of a triple integral using polar coordinates.
+    In practice, using cylindrical coordinates translates to evaluating a
+    triple integral that includes a double integral in polar coordinates.
   </p>
 
   <remark>
@@ -209,15 +221,15 @@
 
         <li>
           <p>
-            Find the bounds with respect to <m>z</m> as we did in cartesian
+            Find the bounds with respect to <m>z</m> as we did in Cartesian
             coordinates.
           </p>
         </li>
 
         <li>
           <p>
-            Project the 3 -dimensional region of integration <m>D</m> into
-            the <m>x y</m> plane to get a 2 -dimensional region <m>R</m>.
+            Project the 3-dimensional region of integration <m>D</m> into
+            the <m>xy</m>-plane to get a 2-dimensional region <m>R</m>.
           </p>
         </li>
 
@@ -245,7 +257,7 @@
 
     <p>
       Any point in <m>x y z</m>-space can be expressed in the form
-      ( <m>\rho, \varphi, \theta</m> ) for <m>\rho \geq 0</m>,
+      <m>(\rho, \varphi, \theta)</m> for <m>\rho \geq 0</m>,
       <m>0 \leq \varphi \leq \pi</m>, and <m>0 \leq \theta \leq 2 \pi</m> as
       shown below:
     </p>
@@ -327,7 +339,7 @@
     <title>Formulas to Change from Cartesian to Spherical Coordinates</title>
 
     <p>
-      Given a point ( <m>x, y, z</m> ) in 3-dimensional space, you can
+      Given a point <m>(x, y, z)</m> in 3-dimensional space, you can
       write it in spherical coordinates by using the formulas:
     </p>
 
@@ -344,7 +356,7 @@
     </p>
 
     <p>
-      Given a point ( <m>\rho, \varphi, \theta</m> ) in 3-dimensional space,
+      Given a point <m>(\rho, \varphi, \theta)</m> in 3-dimensional space,
       you can write it in Cartesian coordinates by using the formulas:
     </p>
 
@@ -380,7 +392,7 @@
   <remark>
     <title>Writing a Triple Integral in Spherical Coordinates</title>
 
-    <p>To set up an iterated integral in cylindrical coordinates:</p>
+    <p>To set up an iterated integral in spherical coordinates:</p>
 
     <p>
       <ol>
@@ -394,7 +406,7 @@
 
         <li>
           <p>
-            The first function you encounter, preventing out from expanding
+            The first function you encounter, preventing us from expanding
             outwards is the lower bound for <m>\rho</m>, the second is the
             upper bound.
           </p>
@@ -409,7 +421,7 @@
 
         <li>
           <p>
-            The first function you encounter, preventing out from fanning
+            The first function you encounter, preventing us from fanning
             outwards is the lower bound for <m>\varphi</m>, the second is
             the upper bound.
           </p>
@@ -417,7 +429,7 @@
 
         <li>
           <p>
-            For <m>\theta</m>, similar with the polar coordinates, the
+            For <m>\theta</m>, similar to the polar coordinates, the
             bounds stem from the largest counter-clockwise rotation a point
             can do within the region of integration.
           </p>
@@ -451,13 +463,13 @@
         Set up (but do not evaluate) a triple integral, in spherical
         coordinates, of <m>f(x,y,z)= x^2+y^2+z^2</m>  over the volume of
         the <q>ice cream cone</q> <m>D</m> bounded from above by the  sphere
-        <m>\rho = 4 \cos\phi</m>, <m>\phi\leq \frac{\pi}{2}</m> and from
+        <m>\rho = 4 \cos\varphi</m>, <m>\varphi\leq \frac{\pi}{2}</m> and from
         below by the cone <m>\varphi=\frac{\pi}{6}</m> (above the
         <m>xy</m>-plane).
       </p>
 
       <figure xml:id="fig-ch04-09-ex-22-1">
-        <caption>The "ice cream cone" solid D, bounded by the sphere rho equals 4 cosine of phi, with phi less or equal to pi over 2, and the cone phi equals pi over 6.</caption>
+        <caption>The "ice cream cone" solid D, bounded by the sphere rho equals 4 cosine of phi, with phi less than or equal to pi over 2, and the cone phi equals pi over 6.</caption>
 
         <!-- This interactive is PENDING, it should correspond to 2025_11_04_0bc814412e6d5de1fb6fg-11. -->
         <interactive xml:id="interactive-ch04-09-ex-22-1" width="85%" aspect="4:3" desmos="vqavop8m24">
@@ -467,7 +479,7 @@
           </instructions>
           <static>
             <image source="/images/2025_11_04_0bc814412e6d5de1fb6fg-11.png">
-              <shortdescription>The "ice cream cone" solid D, bounded by the sphere rho equals 4 cosine of phi, with phi less or equal to pi over 2, and the cone phi equals pi over 6.</shortdescription>
+              <shortdescription>The "ice cream cone" solid D, bounded by the sphere rho equals 4 cosine of phi, with phi less than or equal to pi over 2, and the cone phi equals pi over 6.</shortdescription>
               <description>
                 <p>The <q>ice cream cone</q> solid <m>D</m>, bounded by the sphere <m>\rho=4\cos\varphi</m>, with <m>\varphi \leq \frac{\pi}{2}</m>, and the cone <m>\varphi=\frac{\pi}{6}</m>.</p>
               </description>
@@ -493,7 +505,7 @@
         <m>z</m>-axis the lower bound for <m>\varphi</m> is  0, while the
         upper bound is provided as <m>\varphi = \frac{\pi}{6}</m>. Lastly
         there are no restrictions for <m>\theta</m> hence the bounds for
-        integration are 0 and <m>2\pi</m> receptively.
+        integration are 0 and <m>2\pi</m> respectively.
       </p>
 
       <p>
@@ -552,14 +564,14 @@
         The finite region for <m>r</m> of the above intersection is given
         by <m>0\leq r \leq 1</m>. Lastly there are no restrictions for
         <m>\theta</m> hence the bounds for integration are 0 and
-        <m>2\pi</m> receptively.
+        <m>2\pi</m> respectively.
       </p>
 
       <p>
         <md alignment="gather">
           <mrow>\int_0^{2\pi}\int_0^{1}\int_3^{4-r^2} (2zr^2)r\  dz dr d\theta = \int_0^{2\pi}\int_0^{1}\int_3^{4-r^2} 2zr^3 \ dz dr d\theta = \int_0^{2\pi}\int_0^{1} \left . r^3z^2 \right |_3^{4-r^2} dr d\theta =</mrow>
-          <mrow>\int_0^{2\pi}\int_0^{1} r^3(4-r^2)^2- 9r^2\ dr d\theta =  \int_0^{2\pi}\int_0^{1} 16r^3-8r^5+r^7 - 9r ^3 \ dr d\theta  =</mrow>
-          <mrow>\int_0^{2\pi}\left . 4r^4-\frac{4}{3}r^6+\frac{1}{8} r^8 - \frac{9}{4} r ^4 \right |_0^1 d\theta = \int_0^{2\pi} 4-\frac{4}{3}+\frac{1}{8}  - \frac{9}{4} d\theta  = \int_0^{2pi} \frac{13}{24} d\theta = \left . \frac{13}{24}\theta \right |_0^{2\pi} =\frac{13}{12}\pi</mrow>
+          <mrow>\int_0^{2\pi}\int_0^{1} \left(r^3(4-r^2)^2- 9r^3\right) dr d\theta =  \int_0^{2\pi}\int_0^{1} (16r^3-8r^5+r^7 - 9r ^3) \ dr d\theta  =</mrow>
+          <mrow>\int_0^{2\pi}\left . 4r^4-\frac{4}{3}r^6+\frac{1}{8} r^8 - \frac{9}{4} r ^4 \right |_0^1 d\theta = \int_0^{2\pi} \left(4-\frac{4}{3}+\frac{1}{8}  - \frac{9}{4}\right) d\theta  = \int_0^{2\pi} \frac{13}{24} d\theta = \left . \frac{13}{24}\theta \right |_0^{2\pi} =\frac{13}{12}\pi</mrow>
         </md>.
       </p>
     </solution>
@@ -591,7 +603,7 @@
           <mrow>\amp =z_{u}\left(x_{v} y_{w}-x_{w} y_{v}\right)-z_{v}\left(x_{u} y_{w}-x_{w} y_{u}\right)+z_{w}\left(x_{u} y_{v}-x_{v} y_{u}\right)</mrow>
         </md>
         is the Jacobian of the transformation <m>T</m> which measures how
-        volume around a point ( <m>x, y, z</m> ) change as we move to
+        volume around a point <m>(x, y, z)</m> changes as we move to
         <m>u v w</m>-space.
       </p>
     </statement>
@@ -599,7 +611,7 @@
 
   <example xml:id="example-ch04-09-ex-22-3">
     <statement>
-      <p>Let <m>u=\rho, v=\varphi</m>, and <m>w=\theta</m>. Then,</p>
+      <p>Let <m>u=\rho, v=\varphi</m>, and <m>w=\theta</m>. Compute the Jacobian <m>J(\rho, \varphi, \theta)</m>.</p>
     </statement>
 
     <solution>
@@ -608,10 +620,9 @@
           <mrow>J(\rho, \varphi, \theta)  =\left|\begin{array}{ccc} \sin (\varphi) \cos (\theta) \amp \rho \cos (\varphi) \cos (\theta) \amp -\rho \sin (\varphi) \sin (\theta)  \\ \sin (\varphi) \sin (\theta) \amp \rho\cos (\varphi) \sin (\theta) \amp \rho \sin (\varphi) \cos (\theta)  \\ \cos (\varphi) \amp -\rho \sin (\varphi) \amp 0 \end{array}\right| =</mrow>
           <mrow>\sin\varphi\cos\theta \left | \begin{matrix} \rho\cos\varphi\sin\theta \amp \rho\sin\varphi\cos\theta  \\ -\rho\sin\varphi \amp 0 \end{matrix} \right | - \rho\cos\varphi\cos\theta  \left | \begin{matrix} \sin\varphi\sin\theta \amp \rho\sin\varphi\cos\theta\\ \cos\varphi \amp 0 \end{matrix} \right |</mrow>
           <mrow>+(-\rho\sin\varphi\sin\theta) \left | \begin{matrix} \sin\varphi\sin\theta \amp \rho\cos\varphi\sin\theta  \\ \cos\varphi \amp -\rho\sin\varphi \end{matrix} \right | =</mrow>
-          <mrow>\rho^2\sin^3\varphi\cos^2\theta +\rho^2\cos^2\varphi\sin^2\theta\sin\varphi +(-\rho\sin\varphi\sin\theta)\left ( -\rho\sin^2\varphi\sin\theta -\rho\cos^2\varphi\sin\theta \right)  =</mrow>
-          <mrow>\rho^2\sin^3\varphi\cos^2\theta +\rho^2\cos^2\varphi\sin^2\theta\sin\varphi +\rho^2\sin^3\varphi\sin^2\theta+ \rho^2\cos^2\varphi\sin\varphi\cos^2\theta  =</mrow>
-          <mrow>\rho^2\sin^3\varphi (\cos^2\theta +\sin^2\theta)+\rho^2\sin\varphi\cos^2</mrow>
-          <mrow>varphi (\sin^2 \theta + \cos^2\theta)=</mrow>
+          <mrow>\rho^2\sin^3\varphi\cos^2\theta +\rho^2\cos^2\varphi\cos^2\theta\sin\varphi +(-\rho\sin\varphi\sin\theta)\left ( -\rho\sin^2\varphi\sin\theta -\rho\cos^2\varphi\sin\theta \right)  =</mrow>
+          <mrow>\rho^2\sin^3\varphi\cos^2\theta +\rho^2\cos^2\varphi\cos^2\theta\sin\varphi +\rho^2\sin^3\varphi\sin^2\theta+ \rho^2\cos^2\varphi\sin\varphi\sin^2\theta  =</mrow>
+          <mrow>\rho^2\sin^3\varphi (\cos^2\theta +\sin^2\theta)+\rho^2\sin\varphi\cos^2\varphi (\sin^2 \theta + \cos^2\theta)=</mrow>
           <mrow>\rho^2\sin\varphi (\sin^2\varphi +\cos^2\varphi)= \rho^2\sin\varphi</mrow>
         </md>
       </p>
@@ -622,7 +633,7 @@
         Since <m>0 \leq \varphi \leq \pi, \sin (\varphi) \geq 0</m>. It
         follows that
         <md>
-          \mid J\left(\rho, \varphi, \theta\left)|=\left|\rho^{2} \sin (\varphi)\right|=\rho^{2} \sin (\varphi) \right.\right.
+          \left|J(\rho, \varphi, \theta)\right|=\left|\rho^{2} \sin (\varphi)\right|=\rho^{2} \sin (\varphi)
         </md>.
       </p>
     </solution>
@@ -643,19 +654,19 @@
         Using <m>\rho^{2}=x^{2}+y^{2}+z^{2}</m> the sphere
         <m>x^2+y^2+z^2=4</m> transforms to
         <m>\rho^2 =4 \Rightarrow \rho  =2</m> (Restricting the values of
-        <m>r</m> to be non-negative). Using <m>z=\rho \cos\varphi</m>,
+        <m>\rho</m> to be non-negative). Using <m>z=\rho \cos\varphi</m>,
         <m>x=\rho\sin\varphi\cos\theta</m> and
         <m>y=\rho\sin\varphi\sin\theta</m> the cone transforms to
         <m>\rho \cos\varphi = \sqrt 3 \sqrt{ \rho^2\sin^2\varphi\cos^2\theta + \rho^2\sin^2\varphi\sin^2\theta  } =  \sqrt 3\sqrt{ \rho^2\sin^2\varphi(\cos^2\theta + \sin^2\theta ) } = \sqrt 3\sqrt{ \rho^2\sin^2\varphi } =\sqrt 3\rho\sin\varphi </m>
         since <m>\sin\varphi \geq 0 </m> for <m>0\leq \varphi \leq \pi</m>.
-        This implies that for <m>\rho\not = 0</m>,
+        This implies that for <m>\rho\neq 0</m>,
         <m>\tan \varphi = \frac{\sqrt 3}{3}\Rightarrow \varphi= \frac{\pi}{6}</m>
         (The value <m>\varphi = \frac{7\pi}{6}</m> is disregarded since we
         need <m>0\leq \varphi \leq \pi</m>).
       </p>
 
       <p>
-        The upper bound for <m>\rho</m> is given as <m>\rho = 4</m> while
+        The upper bound for <m>\rho</m> is given as <m>\rho = 2</m> while
         the lower bound is implied to be 0 since cones of the form
         <m>\varphi = c </m> pass through the origin (0,0,0), and when
         radiating away from the origin those cones do not obstruct.
@@ -667,7 +678,7 @@
         for <m>\varphi</m> is  0, while the upper bound is provided as
         <m>\varphi = \frac{\pi}{6}</m>. Lastly there are no restrictions for
         <m>\theta</m> hence the bounds for integration are 0 and
-        <m>2\pi</m> receptively.
+        <m>2\pi</m> respectively.
       </p>
 
       <p>
@@ -711,7 +722,7 @@
       <p>
         Using <m>\rho^{2}=x^{2}+y^{2}+z^{2}</m> the sphere
         <m>x^2+y^2+z^2\leq 1</m> transforms to <m>\rho\leq 1 </m>
-        (Restricting the values of <m>r</m> to be non-negative). Using
+        (Restricting the values of <m>\rho</m> to be non-negative). Using
         <m>z=\rho \cos\varphi</m>, the plane transforms to
         <m>\rho \cos\varphi = \frac{1}{2}</m>. To find the intersection of
         the two surfaces:
@@ -721,15 +732,15 @@
       </p>
 
       <p>
-        Since the sphere and the cone encompass a portion of the positive
-        <m>z</m>-axis (between <m>z=1/2</m> and <m>z=1</m>)the lower bound
+        Since the sphere and the plane encompass a portion of the positive
+        <m>z</m>-axis (between <m>z=1/2</m> and <m>z=1</m>) the lower bound
         for <m>\varphi</m> is  0, while the upper bound is provided as
         <m>\varphi = \frac{\pi}{3}</m>. As far as <m>\rho</m> is concerned
         the upper bound is 1, the lower bound is implied by the equation
         <m>\rho\cos\varphi = \frac{1}{2}</m> to be
         <m>\rho = \frac{1}{2}\sec \varphi</m>. Lastly there are no
         restrictions for <m>\theta</m> hence the bounds for integration are
-        0 and <m>2\pi</m> receptively.
+        0 and <m>2\pi</m> respectively.
       </p>
 
       <p>
@@ -777,16 +788,16 @@
         Using <m>\rho^{2}=x^{2}+y^{2}+z^{2}</m> the sphere
         <m>x^2+y^2+z^2=a^2</m> transforms to
         <m>\rho^2 =a^2 \Rightarrow \rho  =a</m> (Restricting the values of
-        <m>r</m> to be non-negative). There are no restriction on
+        <m>\rho</m> to be non-negative). There are no restrictions on
         <m>\varphi</m> and <m>\theta</m>, hence their respective range is
-        implied to be <m>0\leq \varphi \pi</m> and
+        implied to be <m>0\leq \varphi \leq \pi</m> and
         <m>0\leq \theta\leq 2\pi</m>.
       </p>
 
       <p>
         <md alignment="gather">
           <mrow>\int_0^{2\pi}\int_0^{\pi}\int_{0}^{a} \rho^2 \sin \varphi \  d\rho d\varphi d\theta =  \int_0^{2\pi}\int_0^{\pi}\left. \frac{\rho^3}{3} \sin \varphi \right |_{0}^{a} d\varphi d\theta= \int_0^{2\pi}\int_0^{\pi} \frac{a^3}{3} \sin \varphi\ d\varphi d\theta =</mrow>
-          <mrow>\int_0^{2\pi}\left . -\frac{a^3}{3} \cos \varphi \right |_0^{\pi}  d\theta =  \int_0^{2\pi}  -\frac{a^3}{3} \cos \pi +\frac{a^3}{3} \cos 0\  d\theta =  \int_0^{2\pi}  \frac{2a^3}{3}  d\theta = \left .   \frac{2a^3}{3} \theta \right |_0^{2\pi} = \frac{4\pi a^3}{3}</mrow>
+          <mrow>\int_0^{2\pi}\left . -\frac{a^3}{3} \cos \varphi \right |_0^{\pi}  d\theta =  \int_0^{2\pi}  \left(-\frac{a^3}{3} \cos \pi +\frac{a^3}{3} \cos 0\right)  d\theta =  \int_0^{2\pi}  \frac{2a^3}{3}  d\theta = \left .   \frac{2a^3}{3} \theta \right |_0^{2\pi} = \frac{4\pi a^3}{3}</mrow>
         </md>
       </p>
     </solution>
@@ -797,11 +808,11 @@
       <p>
         Set up (but do not evaluate) a triple integral in spherical
         coordinates that gives the volume inside the ball <m>\rho \leq 2</m>
-        and but outside the cylinder <m>x^2+y^2=1</m> (from OpenStax).
+        but outside the cylinder <m>x^2+y^2=1</m> (from OpenStax, Calculus Volume 3, Section 5.5).
       </p>
 
       <figure xml:id="fig-ch04-09-ex-22-7">
-        <caption>The ball rho less or equal to 2 and the cylinder x squared plus y squared equals 1.</caption>
+        <caption>The ball rho less than or equal to 2 and the cylinder x squared plus y squared equals 1.</caption>
 
         <!-- This interactive is PENDING, it should correspond to 2025_11_04_0bc814412e6d5de1fb6fg-12. -->
         <interactive xml:id="interactive-ch04-09-ex-22-7" width="85%" aspect="4:3" desmos="vqavop8m24">
@@ -811,7 +822,7 @@
           </instructions>
           <static>
             <image source="/images/2025_11_04_0bc814412e6d5de1fb6fg-12.png">
-              <shortdescription>The ball rho less or equal to 2 and the cylinder x squared plus y squared equals 1.</shortdescription>
+              <shortdescription>The ball rho less than or equal to 2 and the cylinder x squared plus y squared equals 1.</shortdescription>
               <description>
                 <p>The ball <m>\rho \leq 2</m> and the cylinder <m>x^2+y^2=1</m>.</p>
               </description>
@@ -836,15 +847,15 @@
         To  investigate whether or not one needs to take into account the
         values of <m>\varphi</m> from <m>0</m> to <m>\frac{\pi}{6}</m>, and
         from <m>\frac{5\pi}{6}</m> to <m>\pi</m>, notice that the
-        <m>z</m>-axis (<m>\varphi = 0</m> or <m>\varphi = \pi</m>) lie
+        <m>z</m>-axis (<m>\varphi = 0</m> or <m>\varphi = \pi</m>) lies
         inside NOT outside the cylinder since any point of the form
-        <m>P(0,0,a)</m> has <m>x_P^2+y_P^2 = 0+0 = 0 \lt 1</m> . Hence, the
+        <m>P(0,0,a)</m> has <m>x_P^2+y_P^2 = 0+0 = 0 \lt 1</m>. Hence, the
         bounds for <m>\varphi</m> are <m>\frac{\pi}{6}</m> and
         <m>\frac{5\pi}{6}</m>. As far as <m>\rho</m> is concerned the upper
         bound is 2, the lower bound is implied by the equation
         <m>\rho\sin\varphi = 1</m> to be <m>\csc \varphi</m>. Lastly there
         are no restrictions for <m>\theta</m> hence the bounds for
-        integration are 0 and <m>2\pi</m> receptively.
+        integration are 0 and <m>2\pi</m> respectively.
         <md>
           \int_0^{2\pi}\int_{\frac{\pi}{6}}^{\frac{5\pi}{6}}\int_{\csc\varphi}^{2} \rho^2   \sin \varphi\ d\rho d\varphi d\theta
         </md>
@@ -889,11 +900,11 @@
         Using <m>r^{2}=x^{2}+y^{2}</m> the paraboloid
         <m>z= 4-(x^2+y^2)</m> transforms to <m>z=4-r^2 </m>. For the
         cylinder <m>(x-1)^{2}+y^{2}=1</m>, notice that it lies above the
-        first and forth quadrants. hence <m>\theta</m> much be on a
+        first and fourth quadrants; hence <m>\theta</m> must be on a
         sub-interval of <m>(-\frac{\pi}{2},\frac{\pi}{2})</m>. Utilizing
         <m>x=r\cos\theta</m> and <m>y=r\sin\theta</m>, one has
         <md alignment="gather">
-          <mrow>(x-1)^2+y^2= 1 \Rightarrow (r\cos\theta - )^2+r^2\sin^2\theta = 1 \Rightarrow r^2\cos^2\theta -2r\cos\theta +1 +r^2\sin^2\theta = 1 \Rightarrow</mrow>
+          <mrow>(x-1)^2+y^2= 1 \Rightarrow (r\cos\theta - 1)^2+r^2\sin^2\theta = 1 \Rightarrow r^2\cos^2\theta -2r\cos\theta +1 +r^2\sin^2\theta = 1 \Rightarrow</mrow>
           <mrow>r^2(\cos^2\theta +\sin^2\theta )-2r\cos\theta = 0 \Rightarrow r^2-2r\cos\theta = 0 \Rightarrow r(r-2\cos\theta) = 0\Rightarrow r= 0 \text{ or } r= 2\cos\theta</mrow>
         </md>
         For the range of <m>\theta</m> mentioned above,
@@ -912,10 +923,10 @@
       </p>
 
       <p>
-        (A more rigorous argument will involve to suppose that there are 2
-        value of <m>\theta</m> in this interval, say <m>\theta_1</m> and
+        (A more rigorous argument would involve supposing that there are 2
+        values of <m>\theta</m> in this interval, say <m>\theta_1</m> and
         <m>\theta_2</m>, for which the <m>x</m> and <m>y</m> are fixed and
-        arrive to a contradiction, but this previous argument is adequate
+        arrive at a contradiction, but this previous argument is adequate
         for the purpose of the course in the case that we cannot draw a
         graph).
         <md>

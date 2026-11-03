@@ -60,10 +60,16 @@
      10.4); "a unit vector(s)"; "end up on on the surface" (10.5 (d)); "the
      (4-dimensional) function" (10.7); "Give your answer as a unit vector." only for
      part (a).
+     [2026-11-03: fixed in source (lecture-notes audit C2): both definitions now read "(or the point <m>(a, b, f(a, b))</m>)".]
+     [2026-11-03: fixed in source and .tex (lecture-notes audit E4): the "( $a, b$ )" spacing is now <m>(...)</m>.]
  14. Commented-out .tex material: the \caption lines under both pairs (file-8 residue)
      and the \caption*{\href...} lines are not kept.
  15. Every \newpage/\vspace/\hspace, the figure[H]/center/subfigure wrappers,
      \captionsetup, \\ and \setcounter dropped.
+     [2026-11-03: fixed in source and .tex (lecture-notes audit Section D): D8 "in
+     that direction" (2x, second now ends with a period), "unit vector(s)", "neither
+     ascent nor descent", one "on", "in 3 dimensions", no space before the comma in
+     the opening example.]
 -->
 
 <section xml:id="sec-ch03-04-DirectionalDerivatives" xmlns:xi="http://www.w3.org/2001/XInclude">
@@ -95,8 +101,8 @@
       <p>
         Suppose we are standing on the surface
         <m>f(x, y)=\sin\left(y+x\right)\cos\left(y-x\right)</m>, at the
-        point  <m>\left(\frac{\pi}{2},\frac{\pi}{4},\frac{1}{2}\right)</m> ,
-        and want to find the rate of change of <m>f</m> in the direction of
+        point  <m>\left(\frac{\pi}{2},\frac{\pi}{4},\frac{1}{2}\right)</m>, and
+        want to find the rate of change of <m>f</m> in the direction of
         the vector
         <m>\vec{u}=\left\langle\frac{\sqrt{2}}{2}, \frac{\sqrt{2}}{2}\right\rangle</m>
         (North-East).
@@ -233,11 +239,11 @@
 
     <statement>
       <p>
-        Given a function <m>z=f(x, y)</m>, an input ( <m>a, b</m> ), and a
+        Given a function <m>z=f(x, y)</m>, an input <m>(a, b)</m>, and a
         direction given by a nonzero unit vector
         <m>\vec{u}=\left\langle u_{1}, u_{2}\right\rangle</m>, the rate of
         change of <m>f(x, y)</m> at the input <m>(a, b)</m> (or the point
-        <m>(a, b, f(a, b)</m> ) in the direction of <m>\vec{u}</m> is given
+        <m>(a, b, f(a, b))</m>) in the direction of <m>\vec{u}</m> is given
         by
         <md>
           D_{\vec{u}} f(a, b)=\lim _{s \rightarrow 0} \frac{f\left(a+s u_{1}, b+s u_{2}\right)-f(a, b)}{s}
@@ -246,7 +252,7 @@
 
       <p>
         We call this quantity the directional derivative of <m>f</m> at the
-        input ( <m>a, b</m> ) in the direction of <m>\vec{u}</m>.
+        input <m>(a, b)</m> in the direction of <m>\vec{u}</m>.
       </p>
     </statement>
   </definition>
@@ -302,7 +308,7 @@
         <m>(a, b)</m>, and a direction given by a nonzero unit vector
         <m>\vec{u}=\left\langle u_{1}, u_{2}\right\rangle</m>, the rate of
         change of <m>f(x, y)</m> at the input <m>(a, b)</m> (or the point
-        <m>(a, b, f(a, b)</m> ) in the direction of <m>\vec{u}</m> is given
+        <m>(a, b, f(a, b))</m>) in the direction of <m>\vec{u}</m> is given
         by
         <md>
           D_{\vec{u}} f(a, b)=\nabla f(a, b) \cdot \vec{u}
@@ -317,7 +323,7 @@
     <statement>
       <p>
         Find the directional derivative of <m>f(x, y)=4 x-2 x y+y^{3}</m> at
-        the input ( <m>-1,-5</m> ) in the direction of the vector
+        the input <m>(-1,-5)</m> in the direction of the vector
         <m>\langle 1,1\rangle</m>.
       </p>
     </statement>
@@ -356,7 +362,7 @@
   <remark>
     <p>
       Given <m>z=f(x, y)</m>, an input <m>(a, b)</m>, and a (nonzero) unit
-      vector <m>\vec{u}</m>; if <m>\nabla f(a, b) \neq 0</m>, we may write
+      vector <m>\vec{u}</m>; if <m>\nabla f(a, b) \neq \vec{0}</m>, we may write
       <md>
         <mrow>\nabla f(a, b) \cdot \vec{u} \amp =|\nabla f(a, b)||\vec{u}| \cos (\theta)</mrow>
         <mrow>\amp =|\nabla f(a, b)| \cos (\theta)</mrow>
@@ -396,8 +402,8 @@
         is as large as possible, that is
         <m>\cos(\theta)=1 \Rightarrow \theta = 0</m>. The maximum value is
         <m>|\nabla f(a, b)|</m>, attained when <m>\vec{u}</m> points in the
-        same direction as <m>\nabla f(a, b)</m>. The unit vector in that the
-        direction is <m>\vec{u} = \frac{\nabla f(a, b)}{|\nabla f(a, b)|}</m>.
+        same direction as <m>\nabla f(a, b)</m>. The unit vector in that direction
+        is <m>\vec{u} = \frac{\nabla f(a, b)}{|\nabla f(a, b)|}</m>.
       </p>
 
       <p>
@@ -406,15 +412,15 @@
         <m>\cos(\theta)=-1 \Rightarrow \theta = \pi</m>. The minimum value is
         <m>-|\nabla f(a, b)|</m>, attained when <m>\vec{u}</m> points in the
         direction opposite of <m>\nabla f(a, b)</m>. The unit vector in that
-        the direction is
-        <m>\vec{u} = -\frac{\nabla f(a, b)}{|\nabla f(a, b)|}</m>
+        direction is
+        <m>\vec{u} = -\frac{\nabla f(a, b)}{|\nabla f(a, b)|}</m>.
       </p>
 
       <p>
         (c) <m>D_{\vec{u}} f(a, b)=0</m> when
         <m>\cos(\theta)=0 \Rightarrow \theta = \frac{\pi}{2}</m>, that is
         when <m>\vec{u}</m> is orthogonal to <m>\nabla f(a, b)</m>. To find
-        a unit vector(s) perpendicular to <m>\nabla f(a, b)</m> one needs to
+        unit vector(s) perpendicular to <m>\nabla f(a, b)</m> one needs to
         solve the system of equations <m>f_x(a,b)u_x+f_y(a,b)u_y = 0</m> and
         <m>u_x^2+u_y^2=1</m>. This will result in two vectors
         <m>\vec{u}_2 = \langle u_x,u_y \rangle</m> and
@@ -453,7 +459,7 @@
           <li>
             <p>
               To make <m>D_{\vec{u}} f(a, b)=0</m> (move in a direction of
-              no ascent nor descent), <m>\vec{u}</m> must be a unit vector
+              neither ascent nor descent), <m>\vec{u}</m> must be a unit vector
               in a direction orthogonal to <m>\nabla f(a, b)</m>.
             </p>
           </li>
@@ -508,17 +514,17 @@
 
       <p>
         (b) In what direction should we move in order to minimize the rate
-        of change of <m>f</m> ?
+        of change of <m>z</m> ?
       </p>
 
       <p>
         (c) In what direction(s) should we move in order to move in a
-        direction of no ascent nor descent?
+        direction of neither ascent nor descent?
       </p>
 
       <p>
         (d) If we take a unit step in the direction found in part (a), what
-        point would we end up on on the surface <m>z</m> ?
+        point would we end up on the surface <m>z</m> ?
       </p>
     </statement>
 
@@ -636,7 +642,7 @@
     <title>Directional Derivatives in Higher Dimensions</title>
 
     <p>
-      Everything we have said about directional derivatives in 3-dimensions
+      Everything we have said about directional derivatives in 3 dimensions
       extends to higher dimensions. Moreover, the gradient vector is defined
       similarly.
     </p>
@@ -647,7 +653,7 @@
       <p>
         Consider the (4-dimensional) function
         <m>f(x, y, z)=x^{3}- y^{3}-z^3</m>. In what direction is the rate of
-        change of this surface at the input <m>(1,1,0)</m> maximized?
+        change of this function at the input <m>(1,1,0)</m> maximized?
       </p>
     </statement>
 

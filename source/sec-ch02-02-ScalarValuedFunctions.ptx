@@ -49,6 +49,10 @@
      fig-ch02-02-devils-tower (...g-09-1.jpg, Section 4.1).
   6. The CalcPlot3D scene for the plane of Example 6.2 plots z=4x+y+1 while the text
      has f(x,y)=4x+y-1; copied verbatim from the .tex, not fixed.
+     [2026-11-03: fixed in source and .tex (lecture-notes audit B6): the calcplot3d
+     attribute and both <url>s now plot z=4x+y-1. Example 6.2 (a)'s statement and
+     solution here still said 4x+y+1 / 4x+1 while the .tex says 4x+y-1 / 4x-1; changed
+     to match the .tex, so the whole example now uses -1.]
   7. Hyperlinked words: "(graph)" before the sin(x+y^2) picture is dropped (its link is
      the figure's interactive and <url>); "Plane", "Paraboloid", "Upper Half of a Sphere
      with Radius 1" (Example 6.2 items) and "plane" (normal-vector remark) are plain
@@ -105,6 +109,7 @@
      and "( \mathbb{R} )" spacing; "$z=$ $\sqrt{2x^{2}+2y^{2}}$" as two adjacent <m>s
      (Example 6.6); the Traces definition has no final period; "$z$ ?" spacing (6.8);
      "Devil's Tower" vs the alt text's "Devils Tower".
+     [2026-11-03: fixed in source (lecture-notes audit C5): z=\sqrt{...} is one <m>.]
  20. Commented-out .tex material: %$$ $$ (dropped), the commented figure of ...g-09 with
      caption "z=4x^2+4y^2 intersected with z=2", the commented figure of ...g-07 with
      caption "Point (6, 4.5, 8)", the commented figure of ...g-14 with caption
@@ -115,6 +120,9 @@
      are copy-paste residue pointing at the Example 6.2 scenes) are not kept.
  21. Every \newpage/\vspace/\hspace, the figure[H]/center/subfigure wrappers,
      \captionsetup and \\ dropped.
+     [2026-11-03: fixed in source and .tex (lecture-notes audit Section D): D27: the
+     Traces definition now ends with a period.]
+     [2026-11-03: fixed in source and .tex (lecture-notes audit E10): "Devil's Tower" is now "Devils Tower", matching the alt text.]
 -->
 
 <section xml:id="sec-ch02-02-ScalarValuedFunctions" xmlns:xi="http://www.w3.org/2001/XInclude">
@@ -130,11 +138,11 @@
     <caption>The helix traced by the vector <m>\vec{r}(t)=\left\langle\cos (t), \sin (t), \frac{t}{10}\right\rangle</m>, for <m>t</m> from 0 to 10, in <m>xyz</m>-space.</caption>
 
     <interactive xml:id="interactive-ch02-02-helix" variant="minimal" width="90%" aspect="3:2"
-    calcplot3d="type=spacecurve;spacecurve=curve;curvename=r_%7B2%7D;x=sin(t);y=cos(t);z=0.1t;visible=true;width=2;view=0;tmin=0;tmax=10;tsteps=500;color=rgb(30,136,229);showtrace=false;tval=1;constcol=true;twod=false;arrows=0;showpt=true;traceptsize=4;trace=true;vel=true;acc=true;veceqs=true;osc=false;k=false;showtorsion=false;repeat=false;bounce=false;dashed=false;tanline=false;dropcurtain=false;showtvector=false;shownvector=false;showbvector=false;showtnbeqs=false;showtnblabels=false;showoscplane=false;showrectplane=false;shownormplane=false;optimizecurve=true;maxjointangle=10&amp;type=vector;vector=%3Csin(1.7),%20cos(1.7),%20.17%3E;visible=false;color=rgb(216,27,96);size=2;initialpt=(0,0,0);dashed=undefined&amp;type=window;showfunnot=false;hsrmode=0;nomidpts=true;anaglyph=-1;center=4.941834621277992,2.85316954888546,1.8541019662496847,1;focus=0,0,0,1;up=0,0,2,1;transparent=true;alpha=140;twoviews=false;unlinkviews=false;axisextension=0.7;shownormals=false;shownormalsatpts=false;xaxislabel=x;yaxislabel=y;zaxislabel=z;edgeson=true;faceson=true;showbox=false;showaxes=true;showticks=true;perspective=true;centerxpercent=0.5;centerypercent=0.5;rotationsteps=30;autospin=true;xygrid=false;yzgrid=false;xzgrid=false;gridsonbox=true;gridplanes=false;gridcolor=rgb(128,128,128);lastaddedsurfaceactive=true;disabletrace=false;activefun=-1;xmin=-1;xmax=1;ymin=-1;ymax=1;zmin=-1;zmax=1;xscale=0.5;yscale=0.5;zscale=0.5;zcmin=-2;zcmax=2;xscalefactor=1;yscalefactor=1;zscalefactor=1;tracemode=0;keep2d=false;zoom=1">
+    calcplot3d="type=spacecurve;spacecurve=curve;curvename=r_%7B2%7D;x=cos(t);y=sin(t);z=0.1t;visible=true;width=2;view=0;tmin=0;tmax=10;tsteps=500;color=rgb(30,136,229);showtrace=false;tval=1;constcol=true;twod=false;arrows=0;showpt=true;traceptsize=4;trace=true;vel=true;acc=true;veceqs=true;osc=false;k=false;showtorsion=false;repeat=false;bounce=false;dashed=false;tanline=false;dropcurtain=false;showtvector=false;shownvector=false;showbvector=false;showtnbeqs=false;showtnblabels=false;showoscplane=false;showrectplane=false;shownormplane=false;optimizecurve=true;maxjointangle=10&amp;type=vector;vector=%3Ccos(1.7),%20sin(1.7),%20.17%3E;visible=false;color=rgb(216,27,96);size=2;initialpt=(0,0,0);dashed=undefined&amp;type=window;showfunnot=false;hsrmode=0;nomidpts=true;anaglyph=-1;center=4.941834621277992,2.85316954888546,1.8541019662496847,1;focus=0,0,0,1;up=0,0,2,1;transparent=true;alpha=140;twoviews=false;unlinkviews=false;axisextension=0.7;shownormals=false;shownormalsatpts=false;xaxislabel=x;yaxislabel=y;zaxislabel=z;edgeson=true;faceson=true;showbox=false;showaxes=true;showticks=true;perspective=true;centerxpercent=0.5;centerypercent=0.5;rotationsteps=30;autospin=true;xygrid=false;yzgrid=false;xzgrid=false;gridsonbox=true;gridplanes=false;gridcolor=rgb(128,128,128);lastaddedsurfaceactive=true;disabletrace=false;activefun=-1;xmin=-1;xmax=1;ymin=-1;ymax=1;zmin=-1;zmax=1;xscale=0.5;yscale=0.5;zscale=0.5;zcmin=-2;zcmax=2;xscalefactor=1;yscalefactor=1;zscalefactor=1;tracemode=0;keep2d=false;zoom=1">
           <instructions>
             <p>
               Drag with the mouse to rotate the surface. You can open the plot in a new page from here:
-              <url href="https://c3d.libretexts.org/CalcPlot3D/index.html?type=spacecurve;spacecurve=curve;curvename=r_%7B2%7D;x=sin(t);y=cos(t);z=0.1t;visible=true;width=2;view=0;tmin=0;tmax=10;tsteps=500;color=rgb(30,136,229);showtrace=false;tval=1;constcol=true;twod=false;arrows=0;showpt=true;traceptsize=4;trace=true;vel=true;acc=true;veceqs=true;osc=false;k=false;showtorsion=false;repeat=false;bounce=false;dashed=false;tanline=false;dropcurtain=false;showtvector=false;shownvector=false;showbvector=false;showtnbeqs=false;showtnblabels=false;showoscplane=false;showrectplane=false;shownormplane=false;optimizecurve=true;maxjointangle=10&amp;type=vector;vector=%3Csin(1.7),%20cos(1.7),%20.17%3E;visible=false;color=rgb(216,27,96);size=2;initialpt=(0,0,0);dashed=undefined&amp;type=window;showfunnot=false;hsrmode=0;nomidpts=true;anaglyph=-1;center=4.941834621277992,2.85316954888546,1.8541019662496847,1;focus=0,0,0,1;up=0,0,2,1;transparent=true;alpha=140;twoviews=false;unlinkviews=false;axisextension=0.7;shownormals=false;shownormalsatpts=false;xaxislabel=x;yaxislabel=y;zaxislabel=z;edgeson=true;faceson=true;showbox=false;showaxes=true;showticks=true;perspective=true;centerxpercent=0.5;centerypercent=0.5;rotationsteps=30;autospin=true;xygrid=false;yzgrid=false;xzgrid=false;gridsonbox=true;gridplanes=false;gridcolor=rgb(128,128,128);lastaddedsurfaceactive=true;disabletrace=false;activefun=-1;xmin=-1;xmax=1;ymin=-1;ymax=1;zmin=-1;zmax=1;xscale=0.5;yscale=0.5;zscale=0.5;zcmin=-2;zcmax=2;xscalefactor=1;yscalefactor=1;zscalefactor=1;tracemode=0;keep2d=false;zoom=3.357333" target="_blank" rel="noopener noreferrer">link to the plot</url>
+              <url href="https://c3d.libretexts.org/CalcPlot3D/index.html?type=spacecurve;spacecurve=curve;curvename=r_%7B2%7D;x=cos(t);y=sin(t);z=0.1t;visible=true;width=2;view=0;tmin=0;tmax=10;tsteps=500;color=rgb(30,136,229);showtrace=false;tval=1;constcol=true;twod=false;arrows=0;showpt=true;traceptsize=4;trace=true;vel=true;acc=true;veceqs=true;osc=false;k=false;showtorsion=false;repeat=false;bounce=false;dashed=false;tanline=false;dropcurtain=false;showtvector=false;shownvector=false;showbvector=false;showtnbeqs=false;showtnblabels=false;showoscplane=false;showrectplane=false;shownormplane=false;optimizecurve=true;maxjointangle=10&amp;type=vector;vector=%3Ccos(1.7),%20sin(1.7),%20.17%3E;visible=false;color=rgb(216,27,96);size=2;initialpt=(0,0,0);dashed=undefined&amp;type=window;showfunnot=false;hsrmode=0;nomidpts=true;anaglyph=-1;center=4.941834621277992,2.85316954888546,1.8541019662496847,1;focus=0,0,0,1;up=0,0,2,1;transparent=true;alpha=140;twoviews=false;unlinkviews=false;axisextension=0.7;shownormals=false;shownormalsatpts=false;xaxislabel=x;yaxislabel=y;zaxislabel=z;edgeson=true;faceson=true;showbox=false;showaxes=true;showticks=true;perspective=true;centerxpercent=0.5;centerypercent=0.5;rotationsteps=30;autospin=true;xygrid=false;yzgrid=false;xzgrid=false;gridsonbox=true;gridplanes=false;gridcolor=rgb(128,128,128);lastaddedsurfaceactive=true;disabletrace=false;activefun=-1;xmin=-1;xmax=1;ymin=-1;ymax=1;zmin=-1;zmax=1;xscale=0.5;yscale=0.5;zscale=0.5;zcmin=-2;zcmax=2;xscalefactor=1;yscalefactor=1;zscalefactor=1;tracemode=0;keep2d=false;zoom=3.357333" target="_blank" rel="noopener noreferrer">link to the plot</url>
             </p>
           </instructions>
           <static>
@@ -186,13 +194,13 @@
       <p>
         A scalar-valued function of the form <m>z=f(x, y)</m> is a function
         whose domain (set of inputs) is a subset of the <m>x y</m>-plane
-        ( <m>\mathbb{R}^{2}</m> ) and whose range (set of outputs) is a subset
-        of the real line ( <m>\mathbb{R}</m> ).
+        (<m>\mathbb{R}^{2}</m>) and whose range (set of outputs) is a subset
+        of the real line (<m>\mathbb{R}</m>).
       </p>
 
       <p>
         The graph of <m>f</m> is called a surface and consists of all points
-        ( <m>x, y, f(x, y)</m> ) where <m>(x, y)</m> is in the domain of
+        <m>(x, y, f(x, y))</m> where <m>(x, y)</m> is in the domain of
         <m>f</m>.
       </p>
     </statement>
@@ -334,7 +342,7 @@
         <ol>
           <li>
             <p>
-              Plane, <m>f(x, y)= 4x+ y+1</m>
+              Plane, <m>f(x, y)= 4x+ y-1</m>
             </p>
           </li>
 
@@ -356,10 +364,10 @@
 
     <solution>
       <p>
-        Any pair <m>(x,y)</m> can be plugged into <m>4x+y+1</m>, so
+        Any pair <m>(x,y)</m> can be plugged into <m>4x+y-1</m>, so
         <m>\operatorname{dom}(f) = \mathbb{R}^2</m>, the entire
         <m>xy</m>-plane. For the range, fixing <m>y=0</m> the outputs
-        <m>f(x,0) = 4x+1</m> already take every real value as <m>x</m>
+        <m>f(x,0) = 4x-1</m> already take every real value as <m>x</m>
         varies, so <m>\operatorname{rang}(f) = \mathbb{R}</m>.
       </p>
     </solution>
@@ -398,11 +406,11 @@
       <figure xml:id="fig-ch02-02-ex-6-2a">
         <caption>The plane f of x and y equals 4 x plus y minus 1, in xyz-space.</caption>
         <interactive xml:id="interactive-ch02-02-ex-6-2a" variant="minimal" width="90%" aspect="3:2"
-        calcplot3d="type=z;z=4x+y+1;funname=f;visible=true;umin=-8;umax=8;vmin=-8;vmax=8;grid=31;format=normal;alpha=-1;hidemyedges=false;constcol=rgb(255,0,0);view=0;contourcolor=red;fixdomain=false;activetrace=false;contourplot=true;showcontourplot=false;firstvalue=-1;stepsize=0.2;numlevels=11;list=;uselist=false;xnum=46;ynum=46;show2d=false;hidesurface=false;hidelabels=true;showprojections=false;surfacecontours=true;projectioncolor=rgba(255,0,0,1);showxygrid=false;showxygridonbox=false;showconstraint=false&amp;type=window;showfunnot=false;hsrmode=0;nomidpts=true;anaglyph=-1;center=7.402565134086221,-6.6627148513296905,0.9001445692085965,1;focus=0,0,0,1;up=-0.07145341144323414,0.05516236849379555,0.9959174278499592,1;transparent=true;alpha=140;twoviews=false;unlinkviews=false;axisextension=0.7;shownormals=false;shownormalsatpts=false;xaxislabel=x;yaxislabel=y;zaxislabel=z;edgeson=true;faceson=true;showbox=false;showaxes=true;showticks=true;perspective=true;centerxpercent=0.5;centerypercent=0.5;rotationsteps=30;autospin=true;xygrid=false;yzgrid=false;xzgrid=false;gridsonbox=false;gridplanes=false;gridcolor=rgb(128,128,128);lastaddedsurfaceactive=true;disabletrace=false;activefun=-1;xmin=-8;xmax=8;ymin=-8;ymax=8;zmin=-8;zmax=8;xscale=4;yscale=4;zscale=4;zcmin=-16;zcmax=16;xscalefactor=1;yscalefactor=1;zscalefactor=1;tracemode=0;keep2d=false;zoom=0.03">
+        calcplot3d="type=z;z=4x+y-1;funname=f;visible=true;umin=-8;umax=8;vmin=-8;vmax=8;grid=31;format=normal;alpha=-1;hidemyedges=false;constcol=rgb(255,0,0);view=0;contourcolor=red;fixdomain=false;activetrace=false;contourplot=true;showcontourplot=false;firstvalue=-1;stepsize=0.2;numlevels=11;list=;uselist=false;xnum=46;ynum=46;show2d=false;hidesurface=false;hidelabels=true;showprojections=false;surfacecontours=true;projectioncolor=rgba(255,0,0,1);showxygrid=false;showxygridonbox=false;showconstraint=false&amp;type=window;showfunnot=false;hsrmode=0;nomidpts=true;anaglyph=-1;center=7.402565134086221,-6.6627148513296905,0.9001445692085965,1;focus=0,0,0,1;up=-0.07145341144323414,0.05516236849379555,0.9959174278499592,1;transparent=true;alpha=140;twoviews=false;unlinkviews=false;axisextension=0.7;shownormals=false;shownormalsatpts=false;xaxislabel=x;yaxislabel=y;zaxislabel=z;edgeson=true;faceson=true;showbox=false;showaxes=true;showticks=true;perspective=true;centerxpercent=0.5;centerypercent=0.5;rotationsteps=30;autospin=true;xygrid=false;yzgrid=false;xzgrid=false;gridsonbox=false;gridplanes=false;gridcolor=rgb(128,128,128);lastaddedsurfaceactive=true;disabletrace=false;activefun=-1;xmin=-8;xmax=8;ymin=-8;ymax=8;zmin=-8;zmax=8;xscale=4;yscale=4;zscale=4;zcmin=-16;zcmax=16;xscalefactor=1;yscalefactor=1;zscalefactor=1;tracemode=0;keep2d=false;zoom=0.03">
           <!--<instructions>
             <p>
               Drag with the mouse to rotate the surface. You can open the plot in a new page from here:
-              <url href="https://c3d.libretexts.org/CalcPlot3D/index.html?type=z;z=4x+y+1;funname=f;visible=true;umin=-8;umax=8;vmin=-8;vmax=8;grid=31;format=normal;alpha=-1;hidemyedges=false;constcol=rgb(255,0,0);view=0;contourcolor=red;fixdomain=false;activetrace=false;contourplot=true;showcontourplot=false;firstvalue=-1;stepsize=0.2;numlevels=11;list=;uselist=false;xnum=46;ynum=46;show2d=false;hidesurface=false;hidelabels=true;showprojections=false;surfacecontours=true;projectioncolor=rgba(255,0,0,1);showxygrid=false;showxygridonbox=false;showconstraint=false&amp;type=window;showfunnot=false;hsrmode=0;nomidpts=true;anaglyph=-1;center=7.402565134086221,-6.6627148513296905,0.9001445692085965,1;focus=0,0,0,1;up=-0.07145341144323414,0.05516236849379555,0.9959174278499592,1;transparent=true;alpha=140;twoviews=false;unlinkviews=false;axisextension=0.7;shownormals=false;shownormalsatpts=false;xaxislabel=x;yaxislabel=y;zaxislabel=z;edgeson=true;faceson=true;showbox=false;showaxes=true;showticks=true;perspective=true;centerxpercent=0.5;centerypercent=0.5;rotationsteps=30;autospin=true;xygrid=false;yzgrid=false;xzgrid=false;gridsonbox=false;gridplanes=false;gridcolor=rgb(128,128,128);lastaddedsurfaceactive=true;disabletrace=false;activefun=-1;xmin=-8;xmax=8;ymin=-8;ymax=8;zmin=-8;zmax=8;xscale=4;yscale=4;zscale=4;zcmin=-16;zcmax=16;xscalefactor=1;yscalefactor=1;zscalefactor=1;tracemode=0;keep2d=false;zoom=0.331" target="_blank" rel="noopener noreferrer">link to the plot</url>
+              <url href="https://c3d.libretexts.org/CalcPlot3D/index.html?type=z;z=4x+y-1;funname=f;visible=true;umin=-8;umax=8;vmin=-8;vmax=8;grid=31;format=normal;alpha=-1;hidemyedges=false;constcol=rgb(255,0,0);view=0;contourcolor=red;fixdomain=false;activetrace=false;contourplot=true;showcontourplot=false;firstvalue=-1;stepsize=0.2;numlevels=11;list=;uselist=false;xnum=46;ynum=46;show2d=false;hidesurface=false;hidelabels=true;showprojections=false;surfacecontours=true;projectioncolor=rgba(255,0,0,1);showxygrid=false;showxygridonbox=false;showconstraint=false&amp;type=window;showfunnot=false;hsrmode=0;nomidpts=true;anaglyph=-1;center=7.402565134086221,-6.6627148513296905,0.9001445692085965,1;focus=0,0,0,1;up=-0.07145341144323414,0.05516236849379555,0.9959174278499592,1;transparent=true;alpha=140;twoviews=false;unlinkviews=false;axisextension=0.7;shownormals=false;shownormalsatpts=false;xaxislabel=x;yaxislabel=y;zaxislabel=z;edgeson=true;faceson=true;showbox=false;showaxes=true;showticks=true;perspective=true;centerxpercent=0.5;centerypercent=0.5;rotationsteps=30;autospin=true;xygrid=false;yzgrid=false;xzgrid=false;gridsonbox=false;gridplanes=false;gridcolor=rgb(128,128,128);lastaddedsurfaceactive=true;disabletrace=false;activefun=-1;xmin=-8;xmax=8;ymin=-8;ymax=8;zmin=-8;zmax=8;xscale=4;yscale=4;zscale=4;zcmin=-16;zcmax=16;xscalefactor=1;yscalefactor=1;zscalefactor=1;tracemode=0;keep2d=false;zoom=0.331" target="_blank" rel="noopener noreferrer">link to the plot</url>
             </p>
           </instructions>-->
 
@@ -464,7 +472,7 @@
   </figure>
   <p>
     Drag with the mouse to rotate the surfaces. You can open the plots in a new page from here:
-    <url href="https://c3d.libretexts.org/CalcPlot3D/index.html?type=z;z=4x+y+1;funname=f;visible=true;umin=-8;umax=8;vmin=-8;vmax=8;grid=31;format=normal;alpha=-1;hidemyedges=false;constcol=rgb(255,0,0);view=0;contourcolor=red;fixdomain=false;activetrace=false;contourplot=true;showcontourplot=false;firstvalue=-1;stepsize=0.2;numlevels=11;list=;uselist=false;xnum=46;ynum=46;show2d=false;hidesurface=false;hidelabels=true;showprojections=false;surfacecontours=true;projectioncolor=rgba(255,0,0,1);showxygrid=false;showxygridonbox=false;showconstraint=false&amp;type=window;showfunnot=false;hsrmode=0;nomidpts=true;anaglyph=-1;center=7.402565134086221,-6.6627148513296905,0.9001445692085965,1;focus=0,0,0,1;up=-0.07145341144323414,0.05516236849379555,0.9959174278499592,1;transparent=true;alpha=140;twoviews=false;unlinkviews=false;axisextension=0.7;shownormals=false;shownormalsatpts=false;xaxislabel=x;yaxislabel=y;zaxislabel=z;edgeson=true;faceson=true;showbox=false;showaxes=true;showticks=true;perspective=true;centerxpercent=0.5;centerypercent=0.5;rotationsteps=30;autospin=true;xygrid=false;yzgrid=false;xzgrid=false;gridsonbox=false;gridplanes=false;gridcolor=rgb(128,128,128);lastaddedsurfaceactive=true;disabletrace=false;activefun=-1;xmin=-8;xmax=8;ymin=-8;ymax=8;zmin=-8;zmax=8;xscale=4;yscale=4;zscale=4;zcmin=-16;zcmax=16;xscalefactor=1;yscalefactor=1;zscalefactor=1;tracemode=0;keep2d=false;zoom=0.331" target="_blank" rel="noopener noreferrer">link to the left plot</url>,
+    <url href="https://c3d.libretexts.org/CalcPlot3D/index.html?type=z;z=4x+y-1;funname=f;visible=true;umin=-8;umax=8;vmin=-8;vmax=8;grid=31;format=normal;alpha=-1;hidemyedges=false;constcol=rgb(255,0,0);view=0;contourcolor=red;fixdomain=false;activetrace=false;contourplot=true;showcontourplot=false;firstvalue=-1;stepsize=0.2;numlevels=11;list=;uselist=false;xnum=46;ynum=46;show2d=false;hidesurface=false;hidelabels=true;showprojections=false;surfacecontours=true;projectioncolor=rgba(255,0,0,1);showxygrid=false;showxygridonbox=false;showconstraint=false&amp;type=window;showfunnot=false;hsrmode=0;nomidpts=true;anaglyph=-1;center=7.402565134086221,-6.6627148513296905,0.9001445692085965,1;focus=0,0,0,1;up=-0.07145341144323414,0.05516236849379555,0.9959174278499592,1;transparent=true;alpha=140;twoviews=false;unlinkviews=false;axisextension=0.7;shownormals=false;shownormalsatpts=false;xaxislabel=x;yaxislabel=y;zaxislabel=z;edgeson=true;faceson=true;showbox=false;showaxes=true;showticks=true;perspective=true;centerxpercent=0.5;centerypercent=0.5;rotationsteps=30;autospin=true;xygrid=false;yzgrid=false;xzgrid=false;gridsonbox=false;gridplanes=false;gridcolor=rgb(128,128,128);lastaddedsurfaceactive=true;disabletrace=false;activefun=-1;xmin=-8;xmax=8;ymin=-8;ymax=8;zmin=-8;zmax=8;xscale=4;yscale=4;zscale=4;zcmin=-16;zcmax=16;xscalefactor=1;yscalefactor=1;zscalefactor=1;tracemode=0;keep2d=false;zoom=0.331" target="_blank" rel="noopener noreferrer">link to the left plot</url>,
     <url href="https://c3d.libretexts.org/CalcPlot3D/index.html?type=z;z=x%5E2+y%5E2;funname=f;visible=true;umin=-0.5;umax=0.5;vmin=-0.5;vmax=0.5;grid=31;format=normal;alpha=-1;hidemyedges=false;constcol=rgb(255,0,0);view=0;contourcolor=red;fixdomain=false;activetrace=false;contourplot=true;showcontourplot=false;firstvalue=-1;stepsize=0.2;numlevels=11;list=;uselist=false;xnum=46;ynum=46;show2d=false;hidesurface=false;hidelabels=true;showprojections=false;surfacecontours=true;projectioncolor=rgba(255,0,0,1);showxygrid=false;showxygridonbox=false;showconstraint=false&amp;type=window;showfunnot=false;hsrmode=0;nomidpts=true;anaglyph=-1;center=4.223280852347747,-8.99185255420588,1.1447648167226068,1;focus=0,0,0,1;up=-0.09715540443664565,0.08066044015414665,0.991995322964222,1;transparent=true;alpha=140;twoviews=false;unlinkviews=false;axisextension=0.7;shownormals=false;shownormalsatpts=false;xaxislabel=x;yaxislabel=y;zaxislabel=z;edgeson=true;faceson=true;showbox=false;showaxes=true;showticks=true;perspective=true;centerxpercent=0.5;centerypercent=0.5;rotationsteps=30;autospin=true;xygrid=false;yzgrid=false;xzgrid=false;gridsonbox=false;gridplanes=false;gridcolor=rgb(128,128,128);lastaddedsurfaceactive=true;disabletrace=false;activefun=-1;xmin=-0.5;xmax=0.5;ymin=-0.5;ymax=0.5;zmin=-0.5;zmax=0.5;xscale=0.25;yscale=0.25;zscale=0.25;zcmin=-1;zcmax=1;xscalefactor=1;yscalefactor=1;zscalefactor=1;tracemode=0;keep2d=false;zoom=5.296" target="_blank" rel="noopener noreferrer">link to the middle plot</url>,
     <url href="https://c3d.libretexts.org/CalcPlot3D/index.html?type=z;z=sqrt(1-(x%5E2+y%5E2));funname=f;visible=true;umin=-2;umax=2;vmin=-2;vmax=2;grid=31;format=normal;alpha=-1;hidemyedges=false;constcol=rgb(255,0,0);view=0;contourcolor=red;fixdomain=false;activetrace=false;contourplot=true;showcontourplot=false;firstvalue=-1;stepsize=0.2;numlevels=11;list=;uselist=false;xnum=46;ynum=46;show2d=false;hidesurface=false;hidelabels=true;showprojections=false;surfacecontours=true;projectioncolor=rgba(255,0,0,1);showxygrid=false;showxygridonbox=false;showconstraint=false&amp;type=window;showfunnot=false;hsrmode=0;nomidpts=true;anaglyph=-1;center=9.883669242555984,5.70633909777092,3.7082039324993694,1;focus=0,0,0,1;up=0,0,2,1;transparent=true;alpha=140;twoviews=false;unlinkviews=false;axisextension=0.7;shownormals=false;shownormalsatpts=false;xaxislabel=x;yaxislabel=y;zaxislabel=z;edgeson=true;faceson=true;showbox=false;showaxes=true;showticks=true;perspective=true;centerxpercent=0.5;centerypercent=0.5;rotationsteps=30;autospin=true;xygrid=false;yzgrid=false;xzgrid=false;gridsonbox=false;gridplanes=false;gridcolor=rgb(128,128,128);lastaddedsurfaceactive=true;disabletrace=false;activefun=-1;xmin=-2;xmax=2;ymin=-2;ymax=2;zmin=-2;zmax=2;xscale=1;yscale=1;zscale=1;zcmin=-4;zcmax=4;xscalefactor=1;yscalefactor=1;zscalefactor=1;tracemode=0;keep2d=false;zoom=1.324" target="_blank" rel="noopener noreferrer">link to the right plot</url>
   </p>
@@ -701,7 +709,7 @@
   </example>
 
   <p>
-    Consider the picture of Devil's Tower and a topographical map for it
+    Consider the picture of Devils Tower and a topographical map for it
     given below:
   </p>
 
@@ -745,7 +753,7 @@
     <ul>
       <li>
         <p>
-          Think of Devil's Tower as a surface <m>z=f(x, y)</m>.
+          Think of Devils Tower as a surface <m>z=f(x, y)</m>.
         </p>
       </li>
 
@@ -829,7 +837,7 @@
     <statement>
       <p>
         Describe the level curve you get when intersecting the cone
-        <m>z=</m> <m>\sqrt{2x^{2}+2y^{2}}</m> with the plane <m>z=1</m>.
+        <m>z=\sqrt{2x^{2}+2y^{2}}</m> with the plane <m>z=1</m>.
       </p>
 
       <figure xml:id="fig-ch02-02-ex-6-6">
@@ -876,7 +884,7 @@
         form <m>x=x_{0}</m>, <m>y=y_{0}</m>, and <m>z=z_{0}</m>, the
         corresponding level curve is called a trace of the surface. Vertical
         trace refers to the intersection with a plane of the form
-        <m>x=x_0</m> or <m>y=y_0</m>
+        <m>x=x_0</m> or <m>y=y_0</m>.
       </p>
     </statement>
   </definition>
@@ -925,7 +933,7 @@
   <example xml:id="example-ch02-02-ex-6-8">
     <statement>
       <p>
-        From Knowledge Check: Which of the following show level curves of the
+        Which of the following show level curves of the
         function <m>z= x-y</m> for different values of <m>z</m> ?
       </p>
 

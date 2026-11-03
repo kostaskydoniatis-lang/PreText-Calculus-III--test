@@ -49,6 +49,7 @@
      and we leave the $\mathbf{y}$ coordinate unchanged" - bold coordinate names, not
      vectors. Kept as \mathbf{x}, \mathbf{y} (turning them into \vec would be wrong);
      say if you prefer plain x, y. No other \mathbf in the file.
+     [2026-11-03: fixed in source (lecture-notes audit C8): now plain <m>x</m>-coordinate, <m>y</m>-coordinate.]
  10. The second-order partial derivative table (\begin{aligned} with & alignment) is an
      <md> (align mode) with one <mrow> per line and \amp kept. Example 8.7's piecewise
      definition keeps its \begin{cases}...\end{cases} verbatim (\amp for the column
@@ -69,12 +70,16 @@
      in part 3) of Example 8.5, and parts 2) and 3) have no question mark; "Above we see
      the curve f(x, 0) and the tangent line at (0,0, f(0,0))" has no final period; the
      quoted words "partial" and "usual" are <q>s; "whilst".
+     [2026-11-03: fixed in source (lecture-notes audit C1, C9): both definitions now close the parenthesis; Example 8.7's cases row lost its stray comma and uses \neq.]
  15. Commented-out .tex material kept as XML comments where it stood: the \caption of
      the first figure, the \caption of the Example 8.2 second picture ("The curve f(x,0)
      and the tangent line at (0,0,f(0,0))"). The commented-out \caption*{\href...}
      lines under the subfigures (item 3) are not kept.
  16. Every \newpage/\vspace, the figure[H]/center/subfigure wrappers, \captionsetup,
      \\ and \setcounter dropped.
+     [2026-11-03: fixed in source and .tex (lecture-notes audit Section D): D6
+     "build on", "1) Find", "For this value" (single space), question marks on parts
+     2) and 3).]
 -->
 
 <section xml:id="sec-ch03-02-PartialDerivatives" xmlns:xi="http://www.w3.org/2001/XInclude">
@@ -148,8 +153,8 @@
     </p>
 
     <p>
-      We build up on this definition and define the rate of change of
-      <m>z=f(x, y)</m>, at the input ( <m>a, b</m> ), in the direction of
+      We build on this definition and define the rate of change of
+      <m>z=f(x, y)</m>, at the input <m>(a, b)</m>, in the direction of
       the positive <m>x</m>-axis, as
       <md>
         \frac{\partial f}{\partial x}(a, b)=\lim _{h \rightarrow 0} \frac{f(a+h, b)-f(a, b)}{h}
@@ -157,8 +162,8 @@
     </p>
 
     <p>
-      Note that the change is happening in the <m>\mathbf{x}</m>-coordinate,
-      and we leave the <m>\mathbf{y}</m> coordinate unchanged.
+      Note that the change is happening in the <m>x</m>-coordinate,
+      and we leave the <m>y</m>-coordinate unchanged.
     </p>
   </remark>
 
@@ -192,8 +197,8 @@
       Since in our definition of <m>\frac{\partial f}{\partial x}(a, b)</m>,
       the <m>y</m>-coordinate is kept constant at <m>y=b</m>, we can
       interpret this geometrically as intersecting the surface
-      <m>z=f(x, y)</m> with the plane <m>y=b</m> to get the level curve
-      <m>f(x, b)</m>.
+      <m>z=f(x, y)</m> with the plane <m>y=b</m> to get the vertical trace
+      <m>z=f(x, b)</m>.
     </p>
   </note>
 
@@ -270,7 +275,7 @@
       <p>
         Given a scalar-valued function <m>z=f(x, y)</m>, its partial
         derivative with respect to <m>x</m> at the input <m>(a, b)</m> (or
-        at the point <m>(a, b, f(a, b))</m> is defined as
+        at the point <m>(a, b, f(a, b))</m>) is defined as
         <md>
           \frac{\partial f}{\partial x}(a, b)=f_{x}(a, b)=\lim _{h \rightarrow 0} \frac{f(a+h, b)-f(a, b)}{h}
         </md>.
@@ -314,7 +319,7 @@
       <p>
         Given a scalar-valued function <m>z=f(x, y)</m>, its partial
         derivative with respect to <m>y</m> at the input <m>(a, b)</m> (or
-        at the point <m>(a, b, f(a, b))</m> is defined as
+        at the point <m>(a, b, f(a, b))</m>) is defined as
         <md>
           \frac{\partial f}{\partial y}(a, b)=f_{y}(a, b)=\lim _{h \rightarrow 0} \frac{f(a, b+h)-f(a, b)}{h}
         </md>
@@ -345,7 +350,7 @@
   </definition>
 
   <figure xml:id="fig-ch03-02-partial-y-traces">
-    <caption>The curve <m>f(0, y)</m> and the tangent line at ( <m>0,0, f(0,0)</m> )</caption>
+    <caption>The curve <m>f(0, y)</m> and the tangent line at <m>(0,0, f(0,0))</m></caption>
 
     <sidebyside widths="45% 45%" margins="auto" valign="middle">
       <figure xml:id="fig-ch03-02-partial-y-traces-a">
@@ -502,19 +507,19 @@
       </p>
 
       <p>
-        1)Find the marginal productivity of labor and marginal productivity
+        1) Find the marginal productivity of labor and marginal productivity
         of capital when 20 units of labor and 10 units of capital are
         invested.
       </p>
 
       <p>
-        2) For  this value of <m>L</m> is this Cobb-Douglas Production
-        function an increasing or decreasing function of <m>K</m>
+        2) For this value of <m>L</m> is this Cobb-Douglas Production
+        function an increasing or decreasing function of <m>K</m>?
       </p>
 
       <p>
         3) For this value of <m>k</m> is this Cobb-Douglas Production
-        function an increasing or decreasing function of <m>L</m>
+        function an increasing or decreasing function of <m>L</m>?
       </p>
     </statement>
 
@@ -626,7 +631,7 @@
     <p>
       Geometrically, this means that <m>f(x, y)</m> is differentiable at
       the input <m>(a, b)</m> if as you zoom into the point
-      ( <m>a, b, f(a, b)</m> ), the graph of <m>f</m> looks like a plane (is
+      <m>(a, b, f(a, b))</m>, the graph of <m>f</m> looks like a plane (is
       smooth).
     </p>
   </remark>
@@ -637,7 +642,7 @@
         Consider the
         <url href="https://www.desmos.com/3d/g2wwd8hvrj" target="_blank" rel="noopener noreferrer">surface</url>
         <md>
-          f(x, y)= \begin{cases}\frac{xy}{x^2+y^2} \amp (x,y)\not = (0,0) \\ 0, \amp (x,y) = (0,0) \end{cases}
+          f(x, y)= \begin{cases}\frac{xy}{x^2+y^2} \amp (x,y)\neq (0,0) \\ 0 \amp (x,y) = (0,0) \end{cases}
         </md>
       </p>
 

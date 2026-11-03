@@ -59,12 +59,16 @@
      "travelling"/"traveling" both occur (UK/US) and are kept; the quoted words
      "secant" and "take the derivative ... with f(t)." are <q>s; the double hyphen in Example 7.6
      is an <ndash/>.
+     [2026-11-03: fixed in source (lecture-notes audit C6, C14): "<m>t</m>'s"; the t_0 comma in the opening note now outside the math.]
  13. Commented-out .tex material kept as XML comments where it stood: %\section*{
      Mathematica Slide.}, %\section*{Computational Definition of the Derivative}
      (candidate split point, not split on), "%Graph of r(t)=<sqrt t, t^2/6> for
      0<t<=2, and r'(1)" and "%Knowledge Check." after Example 7.4.
  14. Every \newpage/\vspace, the figure[H]/center wrappers, \captionsetup and \\
      dropped.
+     [2026-11-03: fixed in source (lecture-notes audit A37: Constant Rule d/dt(c) = 0 vector; A38: f(t) \neq t + c in the chain-rule note).]
+     [2026-11-03: fixed in source and .tex (lecture-notes audit Section D): D5 "in
+     what direction the particle is travelling".]
 -->
 
 <section xml:id="sec-ch03-01-DerivativesVectorValuedFunctions" xmlns:xi="http://www.w3.org/2001/XInclude">
@@ -75,13 +79,13 @@
     <p>
       Given a vector-valued function
       <m>\vec{r}(t)=\langle f(t), g(t), h(t)\rangle</m>, we learned that for
-      a specific <m>t</m> value <m>t_{0}, \vec{r}\left(t_{0}\right)</m>
+      a specific <m>t</m> value <m>t_{0}</m>, <m>\vec{r}\left(t_{0}\right)</m>
       tells you the location of a particle travelling along the graph of
       <m>\vec{r}(t)</m> at time <m>t_{0}</m>.
     </p>
 
     <p>
-      What if we want to know how fast and in what direction is the particle
+      What if we want to know how fast and in what direction the particle is
       travelling at a given time? We can answer these questions using
       differentiation.
     </p>
@@ -196,8 +200,8 @@
         Consider a vector-valued function
         <m>\vec{r}(t)=\langle f(t), g(t), h(t)\rangle</m>. If <m>f, g</m>,
         and <m>h</m> are all differentiable on the <m>t</m>-interval
-        ( <m>a, b</m> ), then <m>\vec{r}(t)</m> is differentiable on the
-        <m>t</m>-interval ( <m>a, b</m> ), and its derivative is given by
+        <m>(a, b)</m>, then <m>\vec{r}(t)</m> is differentiable on the
+        <m>t</m>-interval <m>(a, b)</m>, and its derivative is given by
         the vector-valued function
         <md>
           \vec{r}^{\prime}(t)=\left\langle f^{\prime}(t), g^{\prime}(t), h^{\prime}(t)\right\rangle
@@ -266,7 +270,7 @@
           <p>
             Constant Rule:
             <md>
-              \frac{d}{d t}(\mathrm{c})=0
+              \frac{d}{d t}(\vec{c})=\vec{0}
             </md>
             for any constant vector <m>\vec{c}</m>.
           </p>
@@ -319,7 +323,7 @@
         <li>
           <p>
             When evaluating a derivative of the form
-            <m>\frac{d}{d t}[\vec{u}(f(t))]</m>, if <m>f(t) \neq t</m>, then
+            <m>\frac{d}{d t}[\vec{u}(f(t))]</m>, if <m>f(t) \neq t + c</m>, then
             <m>\frac{d}{d t}[\vec{u}(f(t))] \neq \vec{u}^{\prime}(f(t))</m>.
           </p>
         </li>
@@ -328,7 +332,7 @@
           <p>
             If <m>f(t) \neq t</m>, interpret <m>\vec{u}^{\prime}(f(t))</m>
             as <q>take the derivative of <m>\vec{u}</m> with respect to
-            <m>t</m>, then replace all <m>t</m> 's with <m>f(t)</m>.</q>
+            <m>t</m>, then replace all <m>t</m>'s with <m>f(t)</m>.</q>
           </p>
         </li>
       </ul>

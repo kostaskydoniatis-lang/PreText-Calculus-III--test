@@ -25,6 +25,9 @@
   6. The Summary remark's tabular (two columns, header row, all cells ruled) is a
      PreTeXt <tabular> with a header row and minor rules; the \tagpdfsetup line is
      dropped. Cell text kept verbatim ("curl F", "Div F", "Have phi with ...").
+     [2026-11-03: fixed in source and .tex (lecture-notes audit E12): the two cells now
+     read <m>\operatorname{Curl}\vec{F}=…</m> and <m>\operatorname{Div}\vec{F}=…</m>, and
+     Example 26.1 (c) says "zero divergence", not "zero Div".]
   7. VECTORS: \mathbf{F}, \mathbf F, \mathbf{N}, \mathbf{T}, \mathbf{r} to \vec{...}.
      The first note writes "a vector field F" with F as plain text (no math) and
      Example 26.1 (a) says "Compute Div F" in plain text; both kept as text.
@@ -33,15 +36,24 @@
      one-line <md>s (no \\ in them); \overset{\text{Polar}}{=}; empty rows dropped;
      trailing periods/commas moved after </md>.
   9. Source quirks preserved: "particles motion" (no apostrophe); "Since we are
-     dealing with curl" in the note of the DIVERGENCE theorem (copied from file 25);
+     dealing with curl" in the note of the DIVERGENCE theorem (copied from file 25)
+     [2026-11-03: fixed, now "divergence" (lecture-notes audit B22)];
      "compute the integral that represent the flux"; "Notice that both region that of
      integration"; "sourcefree" and "source-free" both occur; "$R, \mathbf{F}$ is
      conservative" with the comma inside the math; "( $a, b$ )" spacing; the quoted
      "at a point" is a <q>; "counterclockwise" vs "counter-clockwise".
+     [2026-11-03: "( $a, b$ )" spacing fixed in source and .tex (lecture-notes audit E4).]
+     [2026-11-03: fixed in source (lecture-notes audit C6): the commas now outside the math in both Div bullets and in "<m>R</m>, <m>\vec{F}</m> is conservative".]
  10. Typeset <description>s are the conversion's own text; review.
  11. Template width constants replace the .tex widths (0.35\textwidth, 0.5\linewidth).
  12. Every \newpage/\vspace, the figure[H]/center wrappers, \captionsetup and \\
      dropped.
+     [2026-11-03: fixed in source and .tex (lecture-notes audit Section D): D22 / PT
+     C49, D23 / PT C50, C51, E11 and part of B15: "particles' motion",
+     <m>\vec{F}</m>, alt text "vectors point away in all directions",
+     <m>\operatorname{Div}\vec{F}</m> in (a), "represents", "Source-Free" / "source-
+     free".]
+     [2026-11-03: fixed in source and .tex (lecture-notes audit E11): integrands that are sums or differences are now parenthesised before the differential.]
 -->
 
 <section xml:id="sec-ch05-04-GreensTheoremDivergence" xmlns:xi="http://www.w3.org/2001/XInclude">
@@ -51,8 +63,9 @@
   <note>
     <p>
       Suppose you have a SCPS curve <m>C</m> representing a boundary
-      enclosing a region <m>R</m> inside some liquid whose particles motion
-      is given by a vector field F. As before, it makes sense that the
+      enclosing a region <m>R</m> inside some liquid whose particles' motion
+      is given by a vector field <m>\vec{F}</m>. As before, it makes sense
+      that the
       behaviour of the liquid particles in <m>R</m> determines the behaviour
       of the particles near the boundary. For example, if for all (most)
       points in <m>R</m>, particles near them are moving outwards (away
@@ -63,7 +76,7 @@
   </note>
 
   <figure xml:id="fig-ch05-04-outward-motion">
-    <caption>A simple closed smooth curve, traversed counter-clockwise, with vectors placed on it, pointing outwards perpendicular to its tangent vector. The curve is enclosing multiple points from which vectors points away from in all cardinal directions.</caption>
+    <caption>A simple closed smooth curve, traversed counter-clockwise, with vectors placed on it, pointing outwards perpendicular to its tangent vector. The curve is enclosing multiple points from which vectors point away in all directions.</caption>
 
     <!-- This interactive is PENDING, it should correspond to 2025_11_25_8a4355876d2d2a66647eg-1. -->
     <interactive xml:id="interactive-ch05-04-outward-motion" width="85%" aspect="4:3" desmos="vqavop8m24">
@@ -73,9 +86,9 @@
       </instructions>
       <static>
         <image source="/images/2025_11_25_8a4355876d2d2a66647eg-1.png">
-          <shortdescription>A simple closed smooth curve, traversed counter-clockwise, with vectors placed on it, pointing outwards perpendicular to its tangent vector. The curve is enclosing multiple points from which vectors points away from in all cardinal directions.</shortdescription>
+          <shortdescription>A simple closed smooth curve, traversed counter-clockwise, with vectors placed on it, pointing outwards perpendicular to its tangent vector. The curve is enclosing multiple points from which vectors point away in all directions.</shortdescription>
           <description>
-            <p>A simple closed smooth curve, traversed counter-clockwise, with vectors placed on it, pointing outwards perpendicular to its tangent vector. The curve is enclosing multiple points from which vectors points away from in all cardinal directions.</p>
+            <p>A simple closed smooth curve, traversed counter-clockwise, with vectors placed on it, pointing outwards perpendicular to its tangent vector. The curve is enclosing multiple points from which vectors point away in all directions.</p>
           </description>
         </image>
       </static>
@@ -94,7 +107,7 @@
       <p>
         Let <m>\vec{F}=\langle f(x, y), g(x, y)\rangle</m> be a
         differentiable vector field representing the motion of particles.
-        We measure the outwards/repelling motion at a point ( <m>a, b</m> )
+        We measure the outwards/repelling motion at a point <m>(a, b)</m>
         by using
         <md>
           \operatorname{Div} \vec{F}(a, b)=\frac{\partial f}{\partial x}(a, b)+\frac{\partial g}{\partial y}(a, b)
@@ -122,14 +135,14 @@
       <ul>
         <li>
           <p>
-            If <m>\operatorname{Div} \vec{F}(a, b) \gt 0,(a, b)</m> is acting
+            If <m>\operatorname{Div} \vec{F}(a, b) \gt 0</m>, <m>(a, b)</m> is acting
             as a repellent (particles are moving away from <m>(a, b)</m>).
           </p>
         </li>
 
         <li>
           <p>
-            If <m>\operatorname{Div} \vec{F}(a, b) \lt 0,(a, b)</m> is acting
+            If <m>\operatorname{Div} \vec{F}(a, b) \lt 0</m>, <m>(a, b)</m> is acting
             as an attractor (particles are moving towards <m>(a, b)</m> ).
           </p>
         </li>
@@ -152,7 +165,7 @@
         <m>\vec{F}(x, y)=\left\langle x^2+y^2+x, y^{2}+x^2+y\right\rangle</m> :
       </p>
 
-      <p>(a) Compute Div F.</p>
+      <p>(a) Compute <m>\operatorname{Div}\vec{F}</m>.</p>
 
       <p>
         (b) Find a point that acts as an attractor and a point that acts as
@@ -185,7 +198,7 @@
 
     <solution>
       <p>
-        Not a source implies zero Div.
+        Not a source implies zero divergence.
         <md alignment="gather">
           <mrow>\operatorname{Div} \vec F = 0 \Rightarrow 2x+2y+2 = 0 \Rightarrow y = -1-x</mrow>
           <mrow>\text{An easy point for this purpose, satisfying the above restriction is }(0,-1), \ \operatorname{Div}\vec F(0,-1) = 0</mrow>
@@ -232,7 +245,7 @@
       <ol>
         <li>
           <p>
-            Since we are dealing with curl, we assume that <m>C</m> is
+            Since we are dealing with divergence, we assume that <m>C</m> is
             simple and closed (so that it encloses a region <m>R</m> ).
           </p>
         </li>
@@ -240,7 +253,7 @@
         <li>
           <p>
             Important: This theorem says that in order to compute the
-            divergence across a SCPS boundary, you add up the divergence at
+            flux across a SCPS boundary, you add up the divergence at
             each point inside the enclosed region <m>R</m>.
           </p>
         </li>
@@ -257,9 +270,9 @@
   <example xml:id="example-ch05-04-ex-26-2">
     <statement>
       <p>
-        Using Green's theorem, compute the integral that represent the flux
+        Using Green's Theorem, compute the integral that represents the flux
         <md>
-          \oint_{C}2x-y d y-x^4 d x
+          \oint_{C}(2x-y)\, d y-x^4\, d x
         </md>,
         where <m>C</m> is the unit circle (oriented counter-clockwise).
       </p>
@@ -280,8 +293,8 @@
         <md>
           \int_{C} \vec{F} \cdot \vec{N} d s= \iint_R \operatorname{Div} \vec F \ dA
         </md>.
-        Notice that both region that of integration as well as the
-        function behave well in polar coordinates. In this coordinate
+        Notice that both the region of integration and the function behave
+        well in polar coordinates. In this coordinate
         system the region is expressed as <m>0\leq r \leq 1</m> and
         <m>0\leq \theta \leq 2 \pi</m>, while
         <m>\operatorname{Div} \vec F (r,\theta ) = 2</m>. Hence
@@ -352,7 +365,7 @@
     <p>
       As we saw in the previous section, given a vector field
       <m>\vec{F}=\langle f, g\rangle</m> defined over an open, connected,
-      simply connected region <m>R, \vec{F}</m> is conservative if and only
+      simply connected region <m>R</m>, <m>\vec{F}</m> is conservative if and only
       if it is irrotational. That is, <m>\vec{F}</m> being irrotational
       implies that <m>\vec{F}=\nabla \varphi</m>, for some potential
       function <m>\varphi</m>. Is there a similar function for source-free
@@ -374,11 +387,11 @@
   </note>
 
   <remark>
-    <title>Source Free and Stream Functions</title>
+    <title>Source-Free and Stream Functions</title>
 
     <p>
       Let <m>R</m> be an open, connected, simply connected region. Then
-      <m>\vec{F}</m> is sourcefree on <m>R</m> if and only if it has a
+      <m>\vec{F}</m> is source-free on <m>R</m> if and only if it has a
       stream function on <m>R</m>.
     </p>
   </remark>
@@ -419,8 +432,8 @@
         <cell>Source-Free Field <m>\vec{F}=\langle f, g\rangle</m></cell>
       </row>
       <row>
-        <cell>curl <m>\vec{F}=g_{x}-f_{y}=0</m></cell>
-        <cell>Div <m>\vec{F}=f_{x}+g_{y}=0</m></cell>
+        <cell><m>\operatorname{Curl}\vec{F}=g_{x}-f_{y}=0</m></cell>
+        <cell><m>\operatorname{Div}\vec{F}=f_{x}+g_{y}=0</m></cell>
       </row>
       <row>
         <cell>Have <m>\varphi</m> with <m>\nabla \varphi=\vec{F}</m></cell>

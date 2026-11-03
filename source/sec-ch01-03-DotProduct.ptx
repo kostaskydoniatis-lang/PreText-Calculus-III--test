@@ -52,6 +52,8 @@
      "proj" outside the maths (Example 3.4), "opposite of $\mathbf{v}$ ." (space
      before the period), the note "...between 0 and $\pi$" with no final period,
      "\mathbf{u} \neq 0" (0, not \mathbf{0}) in the Dot Product definition.
+     [2026-11-03: fixed in source (lecture-notes audit C4, C6): proj and scal now \operatorname inside the math (Example 3.4, remark title); the two theta-range <m>s split at the comma.]
+     [2026-11-03: fixed in source and .tex (lecture-notes audit E7): the zero vector is now \vec{0} (6 places).]
  13. \mathbf to \vec throughout (no notation-contrast sentence in this file).
  14. {\doublespacing ...} around the last remark and every \newpage/\vspace dropped.
  15. Commented-out placeholders kept as XML comments where they stood:
@@ -63,6 +65,8 @@
      per panel (left, right). Uncomment to restore the per-panel form.
      NOTE: all these panels still share the placeholder graph, so every link below
      goes to the same page until the real graph ids land.
+     [2026-11-03: fixed in source and .tex (lecture-notes audit Section D): D2
+     "allows us to define"; D3 "equals".]
 -->
 
 <section xml:id="sec-ch01-03-DotProduct" xmlns:xi="http://www.w3.org/2001/XInclude">
@@ -85,7 +89,7 @@
       </p>
 
       <p>
-        If <m>\vec{u} \neq 0</m> and <m>\vec{v} \neq 0</m>, the dot product
+        If <m>\vec{u} \neq \vec{0}</m> and <m>\vec{v} \neq \vec{0}</m>, the dot product
         can also be written as
         <md>
           \vec{u} \cdot \vec{v}=|\vec{u}||\vec{v}| \cos (\theta)
@@ -143,7 +147,7 @@
 
         <li>
           <p>
-            Formula 2 is undefined if <m>\vec{u}</m> or <m>\vec{v}</m> equal
+            Formula 2 is undefined if <m>\vec{u}</m> or <m>\vec{v}</m> equals
             <m>\vec{0}</m>.
           </p>
         </li>
@@ -332,7 +336,7 @@
     <title>Orthogonal Projections</title>
 
     <p>
-      The dot product allows us define projections. Think of projections as
+      The dot product allows us to define projections. Think of projections as
       squishing (casting a shadow of) one vector into another.
     </p>
   </note>
@@ -343,7 +347,7 @@
     <statement>
       <p>
         Let <m>\vec{u}</m> and <m>\vec{v}</m> be two vectors (in 2D or 3D),
-        with <m>\vec{v} \neq 0</m>. The orthogonal projection (or simply
+        with <m>\vec{v} \neq \vec{0}</m>. The orthogonal projection (or simply
         <q>projection</q>) of <m>\vec{u}</m> into <m>\vec{v}</m> is given by
         <md>
           \operatorname{proj}_{\vec{v}} \vec{u}=\left(\frac{\vec{u} \cdot \vec{v}}{\vec{v} \cdot \vec{v}}\right) \vec{v}
@@ -449,9 +453,9 @@
           <p>
             Important: As seen in the pictures, if the angle <m>\theta</m>
             between <m>\vec{u}</m> and <m>\vec{v}</m> satisfies
-            <m>0 \leq \theta \lt \frac{\pi}{2}, \operatorname{proj}_{\vec{v}} \vec{u}</m>
+            <m>0 \leq \theta \lt \frac{\pi}{2}</m>, <m>\operatorname{proj}_{\vec{v}} \vec{u}</m>
             is in the direction of <m>\vec{v}</m>. If
-            <m>\frac{\pi}{2} \lt \theta \leq \pi, \operatorname{proj}_{\vec{v}} \vec{u}</m>
+            <m>\frac{\pi}{2} \lt \theta \leq \pi</m>, <m>\operatorname{proj}_{\vec{v}} \vec{u}</m>
             is in the direction opposite of <m>\vec{v}</m>.
           </p>
         </li>
@@ -472,7 +476,7 @@
         Given <m>\vec{u}=\langle1,2,3\rangle</m> and
         <m>\vec{v}=\langle -3,-2,-1\rangle</m>, compute
         <m>\operatorname{proj}_{\vec{v}} \vec{u}</m>. Are <m>\vec{v}</m> and
-        proj <m>_{\vec{v}} \vec{u}</m> parallel? Justify your answer.
+        <m>\operatorname{proj}_{\vec{v}} \vec{u}</m> parallel? Justify your answer.
       </p>
     </statement>
 
@@ -543,7 +547,7 @@
   </definition>
 
   <remark>
-    <title>The importance of the quantity scal <m>{ }_{\vec{v}} \vec{u}</m></title>
+    <title>The importance of the quantity <m>\operatorname{scal}_{\vec{v}} \vec{u}</m></title>
 
     <p>
       <ul>
@@ -633,7 +637,7 @@
 
     <p>
       Given two vectors <m>\vec{u}</m> and <m>\vec{v}</m> with
-      <m>\vec{v} \neq 0</m>; and <m>0 \leq \theta \leq \pi</m> the angle
+      <m>\vec{v} \neq \vec{0}</m>; and <m>0 \leq \theta \leq \pi</m> the angle
       between <m>\vec{u}</m> and <m>\vec{v}</m>, then:
     </p>
 
@@ -658,7 +662,7 @@
         <li>
           <p>
             If <m>\theta=\frac{\pi}{2}</m> or
-            <m>\vec{u}=0 \Rightarrow \operatorname{proj}_{\vec{v}} \vec{u}=0</m>.
+            <m>\vec{u}=\vec{0} \Rightarrow \operatorname{proj}_{\vec{v}} \vec{u}=\vec{0}</m>.
           </p>
         </li>
 

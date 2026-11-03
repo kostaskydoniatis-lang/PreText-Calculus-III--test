@@ -50,8 +50,13 @@
      argument that arrives in the same conclusion is that denominator is always
      non-negative"; the quoted "intermediate variables" are <q>s; "substituting $x=t$
      and $y= t+1$" spacing.
+     [2026-11-03: fixed in source (lecture-notes audit C6): "<m>y=y(s, t)</m>, <m>f</m> is still".]
  13. Every \newpage/\vspace, the figure[H]/center wrappers, \captionsetup, \\ and
      \setcounter dropped.
+     [2026-11-03: fixed in source (lecture-notes audit A39: \cos(x)).]
+     [2026-11-03: fixed in source and .tex (lecture-notes audit Section D): D7 "of a
+     single variable", "increases by 1 unit" (4x), stray "blue" removed, "arrives at
+     ... that the denominator".]
 -->
 
 <section xml:id="sec-ch03-03-ChainRule" xmlns:xi="http://www.w3.org/2001/XInclude">
@@ -70,7 +75,7 @@
           <p>
             You have a function <m>z=f(x, y)</m> where <m>x=x(t)</m> and
             <m>y=y(t)</m> (both <m>x</m> and <m>y</m> are themselves
-            functions of single variable <m>t</m> ).
+            functions of a single variable <m>t</m> ).
           </p>
         </li>
 
@@ -192,17 +197,17 @@
         <ul>
           <li>
             <p>
-              <m>L</m> increases by 2 units when <m>t</m> increases 1 unit
-              and <m>P</m> increases by 7 units when <m>L</m> increases 1
-              unit.
+              <m>L</m> increases by 2 units when <m>t</m> increases by 1 unit
+              and <m>P</m> increases by 7 units when <m>L</m> increases by
+              1 unit.
             </p>
           </li>
 
           <li>
             <p>
-              <m>K</m> increases by 0.5 units when <m>t</m> increases 1 unit
-              and <m>P</m> increases by 3 units when <m>K</m> increases 1
-              unit.
+              <m>K</m> increases by 0.5 units when <m>t</m> increases by 1 unit
+              and <m>P</m> increases by 3 units when <m>K</m> increases by
+              1 unit.
             </p>
           </li>
         </ul>
@@ -265,7 +270,7 @@
   <note>
     <p>
       Here we must use the partial derivative notation since even if we
-      substitute <m>x=x(s, t)</m> and <m>y=y(s, t), f</m> is still a
+      substitute <m>x=x(s, t)</m> and <m>y=y(s, t)</m>, <m>f</m> is still a
       function of two variables ( <m>s</m> and <m>t</m> ).
     </p>
   </note>
@@ -284,7 +289,7 @@
   <example xml:id="example-ch03-03-ex-9-3">
     <statement>
       <p>
-        Let <m>z=cos(x) \sin (y^2)</m> where <m>x=s+t</m> and <m>y=s-t</m>.
+        Let <m>z=\cos(x) \sin (y^2)</m> where <m>x=s+t</m> and <m>y=s-t</m>.
         Compute <m>z_{t}</m> in the following ways:
       </p>
 
@@ -440,7 +445,7 @@
 
       <p>
         <m>(x-0.5)^2+(y-1.5)^2=1</m> in purple and
-        <m>z( \cos (t)+0.5,  \sin (t)+1.5)</m> in yellow. blue
+        <m>z( \cos (t)+0.5,  \sin (t)+1.5)</m> in yellow.
       </p>
 
       <p>
@@ -489,7 +494,7 @@
         <m>\sqrt{2.5+\cos(t)+\sin(t)} \geq \sqrt{2.5-2} \gt 0</m>, so the
         sign of <m>z'(t)</m> is the sign of the numerator
         <m>0.5\left( \cos(t)-\sin(t) \right)</m>. Another argument that
-        arrives in the same conclusion is that denominator is always
+        arrives at the same conclusion is that the denominator is always
         non-negative (as a square root) and well defined (not zero). Solving
         <m>\cos(t) = \sin(t)</m> on <m>[0, 2\pi]</m> gives
         <m>\tan(t) = 1 \Rightarrow t = \frac{\pi}{4}</m> or

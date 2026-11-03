@@ -38,7 +38,7 @@
      Trailing periods moved after </md>.
   8. Alt text vs statement: the picture of Example 21.2 is described as "the plane x
      plus 2 y plus 3 z equals 4" while the statement says x+2y+z=4; both copied
-     verbatim.
+     verbatim. [2026-11-03: fixed in source and .tex (lecture-notes audit B7: alt now "plus z").]
   9. Source typos preserved: "a the limit of a sum"; "it suits them"; "Chose a value";
      "Since we now that"; "segment we are interested at is is in"; "1 dz dy dz"
      (21.2) and "1 dz d y dz" (21.3), "\sqrt(1-x^ 2)" with round brackets (21.3, 21.4),
@@ -47,12 +47,22 @@
      "$z=\sqrt{5-X^2-Y^2}$" with capitals; "( $x_{k}, y_{k}, z_{k}$ )" spacing; "4
      -dimensional", "3 -dimensional" spacing; "surface(2-dimensional object"; the
      quoted "base" and "height" are <q>s; "\int_0^3 \int_0^{2x} e^w dw -9 dx" (21.1).
+     [2026-11-03: fixed in source: the 21.1 differentials (dy dz -> dz dx, 2x dz -> 2x dx,
+     e^w|... dz -> dx) and the -9 moved outside the integral. Others above still verbatim.]
+     [2026-11-03: fixed in source and .tex (lecture-notes audit E4): the "( $x_{k}, y_{k}, z_{k}$ )" spacing is now <m>(...)</m>.]
  10. No \mathbf in this file. \text{Mass}, \text{Volume } kept inside math.
+     [2026-11-03: fixed in source (lecture-notes audit C18): the Volume display's second row now starts with "=".]
  11. Typeset <description>s are the conversion's own text; review.
  12. Template width constants replace the .tex widths (0.24\textwidth, max
      width=0.41/0.4\textwidth, 0.27/0.4/0.3\textwidth).
  13. Every \newpage/\vspace, the figure[H]/center wrappers, \captionsetup and \\
      dropped.
+     [2026-11-03: fixed in source (lecture-notes audit A11-A15, A17): \sqrt{...} with braces,
+     y (not z) in 21.4's bounds, y^2+2z^2, lowercase x and y, dz dy dx (twice), and the (2,1)/(2,0.5)
+     sentence in 21.2. The prose typos above are still verbatim.]
+     [2026-11-03: fixed in source and .tex (lecture-notes audit Section D): D18 / PT
+     C36-C40 and the ch04-08 part of C63: all items.]
+     [2026-11-03: fixed in source and .tex (lecture-notes audit E1, E11): OpenStax citations now read "From OpenStax, Calculus Volume 3, Section N"; integrands that are sums or differences are now parenthesised before the differential.]
 -->
 
 <section xml:id="sec-ch04-08-TripleIntegralsCartesian" xmlns:xi="http://www.w3.org/2001/XInclude">
@@ -62,7 +72,7 @@
   <note>
     <p>
       We can use double integrals to calculate the net volume bounded by a
-      surface(2-dimensional object, embedded in 3-dimensional space)
+      surface (2-dimensional object, embedded in 3-dimensional space)
       <m>f(x, y)</m> and the <m>x y</m>-plane on a region <m>R</m> in the
       <m>x y</m>-plane.
     </p>
@@ -77,8 +87,8 @@
   </note>
 
   <p>
-    In summary, we will partition the 4 -dimensional net volume into
-    4 -dimensional net volumes of 4D rectangular prisms. The process is as
+    In summary, we will partition the 4-dimensional net volume into
+    4-dimensional net volumes of 4D rectangular prisms. The process is as
     follows:
   </p>
 
@@ -91,7 +101,7 @@
         </p>
 
         <figure xml:id="fig-ch04-08-rectangular-prism">
-          <caption>The region <m>D</m> and a typical rectangular prism (from openstax)</caption>
+          <caption>The region <m>D</m> and a typical rectangular prism (from OpenStax, Calculus Volume 3, Section 5.4)</caption>
 
           <image source="/images/2025_10_28_7d65a1e4b779d77153fbg-01.jpg" width="50%">
             <shortdescription>The region D and a typical rectangular prism.</shortdescription>
@@ -113,7 +123,7 @@
             <li>
               <p>
                 <m>\Delta V_{k}</m> is the volume of the <q>base</q> of the
-                <m>k</m>-th 4 -dimensional prism.
+                <m>k</m>-th 4-dimensional prism.
               </p>
             </li>
           </ul>
@@ -122,7 +132,7 @@
 
       <li>
         <p>
-          Pick a point ( <m>x_{k}, y_{k}, z_{k}</m> ) in the <m>k</m>-th
+          Pick a point <m>(x_{k}, y_{k}, z_{k})</m> in the <m>k</m>-th
           rectangular prism and evaluate
           <m>f\left(x_{k}, y_{k}, z_{k}\right)</m>.
         </p>
@@ -132,7 +142,7 @@
             <li>
               <p>
                 <m>f\left(x_{k}, y_{k}, z_{k}\right)</m> is the
-                <q>height</q> of the <m>k</m>-th 4 -dimensional prism.
+                <q>height</q> of the <m>k</m>-th 4-dimensional prism.
               </p>
             </li>
           </ul>
@@ -142,9 +152,9 @@
   </p>
 
   <p>
-    Now, we can approximate the 4 -dimensional net volume bounded by
+    Now, we can approximate the 4-dimensional net volume bounded by
     <m>f(x, y, z)</m> and <m>x y z</m>-space, restricted to <m>D</m>, by
-    adding up the 4 -dimensional net volumes of the prisms. That is,
+    adding up the 4-dimensional net volumes of the prisms. That is,
     <md>
       V \approx \sum_{k=1}^{n} f\left(x_{k}, y_{k}, z_{k}\right) \Delta V_{k}
     </md>
@@ -171,15 +181,15 @@
 
     <p>
       To integrate a continuous function <m>f(x, y, z)</m> over a
-      3 -dimensional region <m>D</m>, rewrite the integral as follows:
+      3-dimensional region <m>D</m>, rewrite the integral as follows:
       <md>
         \iiint_{D} f(x, y, z) d V=\iint_{R}\left(\int_{G(x, y)}^{H(x, y)} f(x, y, z) d z\right) d A
       </md>
     </p>
 
     <p>
-      Here, <m>R</m> is the projection of the 3 -dimensional region
-      <m>D</m> into the <m>x y</m> plane.
+      Here, <m>R</m> is the projection of the 3-dimensional region
+      <m>D</m> onto the <m>xy</m>-plane.
     </p>
   </remark>
 
@@ -240,8 +250,8 @@
 
         <li>
           <p>
-            Project (cast a shadow) of the 3 -dimensional region <m>D</m>
-            into the <m>x y</m>-plane.
+            Project (cast a shadow of) the 3-dimensional region <m>D</m>
+            onto the <m>xy</m>-plane.
           </p>
         </li>
 
@@ -313,13 +323,13 @@
 
     <solution>
       <p>
-        The Mass can be calculated  by sectioning the volume into small,
+        The mass can be calculated  by sectioning the volume into small,
         manageable shapes, usually cubes and multiplying the volume of each
-        cube with its density. Since the density is a non constant
-        function, instead of a discrete sum we use the integral, which
-        after all, is a the limit of a sum with infinite terms. Notice that
+        cube with its density. Since the density is a non-constant function,
+        instead of a discrete sum we use the integral, which
+        after all, is the limit of a sum with infinite terms. Notice that
         since the bounds of integration for all variables are constants,
-        one can freely choose the order of integration it suits them. Since
+        one can freely choose the order of integration as it suits them. Since
         it appears that integrating with respect to <m>y</m> first is more
         manageable the integral is set up this way.
       </p>
@@ -328,10 +338,10 @@
         <md alignment="gather">
           <mrow>\text{Mass} = \iiint_D \rho (x,y,z)dV = \int_0^3\int_0^2\int_0^1 x^2ze^{xyz} dy dz dx =</mrow>
           <mrow>u=xyz,\quad du = xz dy, \quad y= 0 \Rightarrow u = 0, \quad y =1 \Rightarrow u =xz</mrow>
-          <mrow>\int_0^3\int_0^2\int_0^{xz} xe^u du dz dx = \int_0^3\int_0^2\left . xe^u\right |_0^{xz}  dy dz = \int_0^3\int_0^2 xe^{xz}-x dzdx =</mrow>
-          <mrow>\int_0^3\int_0^2 xe^{xz} dzdx -\int_0^3\int_0^2 xdzdx = \int_0^3\int_0^2 xe^{xz} dzdx  -\int_0^3 2x dz = \int_0^3\int_0^2 xe^{xz} dzdx   - 9  =</mrow>
+          <mrow>\int_0^3\int_0^2\int_0^{xz} xe^u du dz dx = \int_0^3\int_0^2\left . xe^u\right |_0^{xz}  dz dx = \int_0^3\int_0^2 (xe^{xz}-x) dzdx =</mrow>
+          <mrow>\int_0^3\int_0^2 xe^{xz} dzdx -\int_0^3\int_0^2 xdzdx = \int_0^3\int_0^2 xe^{xz} dzdx  -\int_0^3 2x dx = \int_0^3\int_0^2 xe^{xz} dzdx   - 9  =</mrow>
           <mrow>w=xz,\quad dw = x dz, \quad z= 0 \Rightarrow w = 0, \quad z =2 \Rightarrow w =2x</mrow>
-          <mrow>\int_0^3 \int_0^{2x} e^w dw -9 dx = \int_0^3 \left . e^w \right |_0^{2x} dz -9 =\int_0^3 e^{2x}- 1 dx -9 = \left . \frac{1}{2} e^{2x} -x \right |_0^3 - 9 =</mrow>
+          <mrow>\int_0^3 \int_0^{2x} e^w dw dx -9 = \int_0^3 \left . e^w \right |_0^{2x} dx -9 =\int_0^3 (e^{2x}- 1) dx -9 = \left . \frac{1}{2} e^{2x} -x \right |_0^3 - 9 =</mrow>
           <mrow>\frac{1}{2}e^6 - \frac{1}{2}  -3+0 -9 = \frac{1}{2}e^6-\frac{25}{2}</mrow>
         </md>.
       </p>
@@ -342,12 +352,12 @@
     <statement>
       <p>
         Use a triple integral to find the volume of the solid in the first
-        octant ( <m>x, y, z \geq 0</m> ) bounded by the plane
+        octant (<m>x, y, z \geq 0</m>) bounded by the plane
         <m> x+2 y+ z=4</m> and the coordinate planes.
       </p>
 
       <figure xml:id="fig-ch04-08-ex-21-2">
-        <caption>The solid in the first octant bounded by the plane x plus 2 y plus 3 z equals 4.</caption>
+        <caption>The solid in the first octant bounded by the plane x plus 2 y plus z equals 4.</caption>
 
         <!-- This interactive is PENDING, it should correspond to 2025_10_28_7d65a1e4b779d77153fbg-06. -->
         <interactive xml:id="interactive-ch04-08-ex-21-2" width="85%" aspect="4:3" desmos="vqavop8m24">
@@ -357,9 +367,9 @@
           </instructions>
           <static>
             <image source="/images/2025_10_28_7d65a1e4b779d77153fbg-06.png">
-              <shortdescription>The solid in the first octant bounded by the plane x plus 2 y plus 3 z equals 4.</shortdescription>
+              <shortdescription>The solid in the first octant bounded by the plane x plus 2 y plus z equals 4.</shortdescription>
               <description>
-                <p>The solid in the first octant bounded by the plane <m>x+2y+3z=4</m>.</p>
+                <p>The solid in the first octant bounded by the plane <m>x+2y+z=4</m>.</p>
               </description>
             </image>
           </static>
@@ -375,15 +385,15 @@
         <m>xy</m>-plane. For the intercepts of this line we have:
         <m>x= 0 \Rightarrow 4 -2y= 0\Rightarrow (0,2)</m> and
         <m>y=0 \Rightarrow 4-x = 0  \Rightarrow (4,0)</m>. From those points
-        we see that the line segment we are interested at is in the first
+        we see that the line segment we are interested in is in the first
         quadrant (the finite portion of this line). To see whether the
-        plane <m>z = 4- 2y-x</m> is above or below the <m>z=0</m>, we need a
+        plane <m>z = 4- 2y-x</m> is above or below <m>z=0</m>, we need a
         point in the triangle defined by the <m>x</m>-axis, the
-        <m>y</m>-axis, and the previous line segment. Chose a value of
+        <m>y</m>-axis, and the previous line segment. Choose a value of
         <m>x</m> within the bounds of the triangle, say <m>x=2</m>. Now to
         be within the triangle, this point has to have <m>y</m> coordinate
-        less than the corresponding one of the line <m>4-2y-x = 0</m>
-        <m>x=2</m> and <m>0 = 4- 2y-x</m> gives the point <m>(2,0.5)</m>.
+        less than the corresponding one of the line <m>4-2y-x = 0</m>.
+        Setting <m>x=2</m> in <m>0 = 4- 2y-x</m> gives the point <m>(2,1)</m> on the line, so a point inside the triangle is <m>(2,0.5)</m>.
         For these <m>x</m> and <m>y</m> coordinates the <m>z</m> coordinate
         of the plane  <m>z = 4- 2y-x</m> is
         <m>z=4 -2 \cdot 0.5 - 2 = 4-3 =1 \gt 0</m> and hence our plane is
@@ -393,14 +403,14 @@
       <p>
         Hence the bounds of integration with respect to <m>z</m> are
         <m>0 </m> as the lower one and <m>4-2y-x </m> as the upper one.
-        Since we now that our line segment is is in the first quadrant we
+        Since we know that our line segment is in the first quadrant we
         can solve <m>4-x-2y =0</m> for <m>y</m> and acquire the lower bound
         <m>0</m> and the upper bound <m>2-\frac{x}{2}</m> for <m>y</m>.
         Lastly for <m>x</m> we have <m>0</m> and <m>4</m> from the
         intercept of the line and the <m>x</m>-axis, calculated above.
         <md alignment="gather">
-          <mrow>\text{Volume }= \int_0^4 \int_0^{2-\frac{x}{2}}\int_0^{4-x-2y} 1 dz dy dz = \int_0^4 \int_0^{2-\frac{x}{2}} 4 -x -2y dy dx = \int_0^4 \left . 4y -xy -y^2 \right |_0^{2-\frac{x}{2}}</mrow>
-          <mrow>\int_0^4  4(2-\frac{x}{2}) -x(2-\frac{x}{2}) -(2-\frac{x}{2})^2  dx = \int_0^4 4 -2x +\frac{x^2}{4} dx = \left . 4x-x^2+\frac{x^3}{12}\right |_0^4 = \frac{16}{3}</mrow>
+          <mrow>\text{Volume }= \int_0^4 \int_0^{2-\frac{x}{2}}\int_0^{4-x-2y} 1 dz dy dx = \int_0^4 \int_0^{2-\frac{x}{2}} (4 -x -2y) dy dx = \int_0^4 \left . 4y -xy -y^2 \right |_0^{2-\frac{x}{2}}</mrow>
+          <mrow>= \int_0^4  \left(4(2-\frac{x}{2}) -x(2-\frac{x}{2}) -(2-\frac{x}{2})^2\right)  dx = \int_0^4 \left(4 -2x +\frac{x^2}{4}\right) dx = \left . 4x-x^2+\frac{x^3}{12}\right |_0^4 = \frac{16}{3}</mrow>
         </md>
       </p>
     </solution>
@@ -415,7 +425,7 @@
       </p>
 
       <figure xml:id="fig-ch04-08-ex-21-3">
-        <caption>The solid between the sphere x squared plus y squared plus z squared equals 5 and the cone z squared minus 4 x squared minus 4 y squared equals 0, for z greater or equal to 0.</caption>
+        <caption>The solid between the sphere x squared plus y squared plus z squared equals 5 and the cone z squared minus 4 x squared minus 4 y squared equals 0, for z greater than or equal to 0.</caption>
 
         <!-- This interactive is PENDING, it should correspond to 2025_10_28_7d65a1e4b779d77153fbg-08. -->
         <interactive xml:id="interactive-ch04-08-ex-21-3" width="85%" aspect="4:3" desmos="vqavop8m24">
@@ -425,7 +435,7 @@
           </instructions>
           <static>
             <image source="/images/2025_10_28_7d65a1e4b779d77153fbg-08.png">
-              <shortdescription>The solid between the sphere x squared plus y squared plus z squared equals 5 and the cone z squared minus 4 x squared minus 4 y squared equals 0, for z greater or equal to 0.</shortdescription>
+              <shortdescription>The solid between the sphere x squared plus y squared plus z squared equals 5 and the cone z squared minus 4 x squared minus 4 y squared equals 0, for z greater than or equal to 0.</shortdescription>
               <description>
                 <p>The solid between the sphere <m>x^2+y^2+z^2=5</m> and the cone <m>z^2-4x^2-4y^2=0</m>, for <m>z \geq 0</m>.</p>
               </description>
@@ -447,9 +457,9 @@
 
       <p>
         Hence the region of the <m>xy</m>-plane that the integral will be
-        over is the unit disk centred at the origin. Similarly past examples
+        over is the unit disk centred at the origin. Similarly to past examples
         we acquire  the bounds <m>-1\leq x \leq 1</m> and
-        <m>-\sqrt(1-x^ 2)\leq y \leq \sqrt{1-x^2}</m>. The last thing to be
+        <m>-\sqrt{1-x^2}\leq y \leq \sqrt{1-x^2}</m>. The last thing to be
         determined is if the cone is above the sphere or the other way
         around.
       </p>
@@ -461,10 +471,10 @@
         <m>0^2+0^2+z^2 = 5\overset{z\geq 0}{\Rightarrow} z= \sqrt 5</m>
         while for the cone <m>z^2-0^2-0^2 = 0 \Rightarrow z= 0</m>, hence
         the sphere is above the cone. This part of the sphere can be
-        expressed as <m>z=\sqrt{5-X^2-Y^2}</m> and this part of the cone as
+        expressed as <m>z=\sqrt{5-x^2-y^2}</m> and this part of the cone as
         <m>z=2\sqrt{x^2+y^2}</m>.
         <md>
-          \text{Volume } =\int_{-1}^1\int_{-\sqrt{1-x^2}}^{\sqrt{1-x^2}}\int_{2\sqrt{x^2+y^2}}^{\sqrt{5-x^2-y^2}} 1 dz d y dz
+          \text{Volume } =\int_{-1}^1\int_{-\sqrt{1-x^2}}^{\sqrt{1-x^2}}\int_{2\sqrt{x^2+y^2}}^{\sqrt{5-x^2-y^2}} 1 dz d y dx
         </md>
       </p>
     </solution>
@@ -578,12 +588,12 @@
       <p>
         Since <m>x</m> was provided as a function of <m>y</m> and <m>z</m>,
         the triple integral will be set up with the innermost integration
-        being with respect to <m>x</m>. For the intersect of the above
-        surface one has <m>2-y^2= 2y^2+2^2 \Rightarrow y^2+z^2 = 1</m>.
+        being with respect to <m>x</m>. For the intersection of the above
+        surfaces one has <m>2-y^2= y^2+2z^2 \Rightarrow y^2+z^2 = 1</m>.
         Hence the region of the <m>yz</m>-plane that the integral will be
-        over is the unit disk centred at the origin. Similarly past examples
+        over is the unit disk centred at the origin. Similarly to past examples
         we acquire  the bounds <m>-1\leq z \leq 1</m> and
-        <m>-\sqrt(1-z^ 2)\leq z \leq \sqrt{1-z^2}</m>.
+        <m>-\sqrt{1-z^2}\leq y \leq \sqrt{1-z^2}</m>.
       </p>
 
       <p>
