@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--
+  sec-appA-01-Exam1PracticeProblems.ptx : created by Claude 2026-11-11 on your
+  instruction.  Fragment for xi:include into app-A-PracticeProblems.ptx; not
+  standalone.
+
+  PLACEHOLDER: you asked only for the Exam 3 section to be filled, so this
+  section holds one paragraph and no problems yet.  Add the problems as
+  <example> blocks sitting directly in the section, following
+  sec-appA-03-Exam3PracticeProblems.ptx as the pattern (keep a sentence like
+  "The following problems have been used in past exams." above them: the
+  schema wants at least one ordinary block there).
+-->
+
+<section xml:id="sec-appA-01-Exam1PracticeProblems">
+
+  <title>Exam 1 Practice Problems</title>
+
+  <p>
+    The practice problems for Exam 1 will be added here.
+  </p>
+
+</section>

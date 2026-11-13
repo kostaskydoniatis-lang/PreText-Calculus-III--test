@@ -1,0 +1,477 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--
+  sec-appA-03-Exam3PracticeProblems.ptx : created by Claude 2026-11-11 on your
+  instruction, from the two LaTeX exams in
+  "Fall 2026 Calculus III/Exams/Exam 3": "Practice Exam 3.tex" (8 problems) and
+  "Practice Exam 3 F2025.tex" (8 problems).  Fragment for xi:include into
+  app-A-PracticeProblems.ptx; not standalone.
+
+  STRUCTURE (revised 2026-11-11 on your instruction): sixteen <example> blocks
+  sitting directly in the section, no <exercises> division and no
+  <subsection>s.  PreTeXt numbers example-like blocks in one sequence per
+  section, so they run 1 to 16 in the order below and print as
+  "Example A.3.1" through "Example A.3.16".
+  The one sentence before them is the <p> you asked for.  The schema requires
+  at least one ordinary block before any specialized division, and this
+  paragraph also serves that purpose, so keep it (reword freely).
+
+  ORDER: randomised, so the two exams are interleaved and neither runs in its
+  original sequence.  Each example is preceded by a comment giving its source
+  file and its problem number on that exam.  The full map, new -> old:
+     1 <- F2025 6      2 <- F2025 3      3 <- F2025 1      4 <- PE3 4
+     5 <- F2025 2      6 <- PE3 1        7 <- PE3 7        8 <- F2025 4
+     9 <- PE3 2       10 <- F2025 5     11 <- PE3 8       12 <- PE3 3
+    13 <- PE3 6       14 <- PE3 5       15 <- F2025 8     16 <- F2025 7
+  where PE3 = "Practice Exam 3.tex" and F2025 = "Practice Exam 3 F2025.tex".
+  The xml:id of each example records its origin, not its position, so the ids
+  stay correct if you reorder the examples again.
+
+  FLAGGED FOR YOUR DECISION (nothing below was silently resolved):
+  1. NO SOLUTIONS, by your instruction.  "Practice Exam 3 Solutions.tex" and
+     "Practice Exam 3 Solutions F2025.tex" hold them if you change your mind;
+     they would go in as a <solution> per part.
+  2. NOT CARRIED OVER: the point values ("(10 points)" on every problem), the
+     cover pages, the instructions lists, the three-page formula sheet, the
+     \newpage breaks and the "Extra Space" pages.  Say if you want the formula
+     sheet as a fifth section or as this appendix's introduction.
+  3. Multi-part problems use <introduction> plus one <task> per part, which is
+     how PreTeXt labels parts (a), (b), (c); the exams' own "a)" / "(a)"
+     labels are therefore dropped, not duplicated.  The cross-references
+     inside the problems ("the integral of part (b)") still read correctly.
+  4. The two hints (PE3 problems 1 and 7, now examples 6 and 7) are <hint>
+     elements on the task they belong to.  In HTML a hint is a click-to-open
+     knowl, so a student does not see it until they ask.
+  5. VECTORS: \mathbf r' is <m>\vec{r}\,'</m> here, per the project's \vec
+     convention for lowercase vectors (lecture-notes audit E13).
+  6. WORDING, changed from the .tex: "the disk ...,and above" to ", and
+     above" (missing space); "Find how far apart is the starting location of
+     the particle from the end location" to "Find how far apart the starting
+     location of the particle is from the end location"; "Consider area
+     bounded between" to "Consider the area bounded between"; "Evaluate the
+     ONE of the above" to "Evaluate one of the above"; "the bound from part
+     (b)" to "the bounds from part (b)"; "in Polar coordinates" to "in polar
+     coordinates"; the x-axis is named "the <m>x</m>-axis" where the F2025
+     exam wrote a bare "x-axis".  Everything else is the exams' wording.
+  7. "do NOT evaluate" keeps the exams' capitals.
+  8. F2025 problem 6 (now example 1) has NO stem in the .tex (the \item is
+     only "(10 points)"), so it has no <introduction> and its two parts each
+     carry their own full statement.
+  9. The commented-out problems in both .tex files (the vector-diagram
+     problem, the two intersecting planes, the alternative polar and
+     cos(x)cos(xy) problems, and the "(c) Evaluate ONE of the above" line of
+     PE3 problem 4) are NOT included.
+-->
+
+<section xml:id="sec-appA-03-Exam3PracticeProblems">
+
+  <title>Exam 3 Practice Problems</title>
+
+  <p>
+    The following problems have been used in past exams.
+  </p>
+
+  <!-- Example 1. From "Practice Exam 3 F2025.tex", problem 6. -->
+  <example xml:id="example-appA-03-f2025-06">
+    <task>
+      <statement>
+        <p>
+          Consider the volume under the cone <m>f(x,y)=3\sqrt{x^2+y^2}</m>
+          over the area between <m>y=x</m>, the <m>x</m>-axis,
+          <m>x^2+y^2=1</m> and <m>x^2+y^2=4</m>, in the first quadrant. Set
+          up and evaluate the integral that represents that volume in polar
+          coordinates.
+        </p>
+      </statement>
+    </task>
+
+    <task>
+      <statement>
+        <p>
+          Consider the volume over the cone <m>g(x,y)=\sqrt{x^2+y^2}</m> and
+          under <m>z=1</m>. Set up but do NOT evaluate the integral that
+          represents that volume in spherical coordinates.
+        </p>
+      </statement>
+    </task>
+  </example>
+
+  <!-- Example 2. From "Practice Exam 3 F2025.tex", problem 3. -->
+  <example xml:id="example-appA-03-f2025-03">
+    <statement>
+      <p>
+        Set up and evaluate the integral representing the net volume bounded
+        by
+        <me>f(x,y)=x\cos(x)\cos(xy)</me>
+        over the region
+        <m>R=\left\{ (x,y) \mid 2\pi\leq x \leq 2\pi +\frac{\pi}{2}, \ 0\leq y \leq 1 \right\}</m>.
+      </p>
+    </statement>
+  </example>
+
+  <!-- Example 3. From "Practice Exam 3 F2025.tex", problem 1. -->
+  <example xml:id="example-appA-03-f2025-01">
+    <introduction>
+      <p>
+        Assume a particle is travelling with velocity
+        <me>\vec{r}\,'(t) = \left\langle \cos (\pi t), \ \sin (\pi t), \ \sqrt{t-1} \right\rangle</me>
+        for <m>t \in [1,2]</m>.
+      </p>
+    </introduction>
+
+    <task>
+      <statement>
+        <p>Find the total length that the particle has travelled.</p>
+      </statement>
+    </task>
+
+    <task>
+      <statement>
+        <p>
+          Find how far apart the starting location of the particle is from
+          the end location.
+        </p>
+      </statement>
+    </task>
+  </example>
+
+  <!-- Example 4. From "Practice Exam 3.tex", problem 4. -->
+  <example xml:id="example-appA-03-pe3-04">
+    <introduction>
+      <p>
+        Consider the region bounded between the <m>y</m>-axis, <m>y=x+2</m>,
+        and <m>y=3^x</m>. The latter two functions intersect in the first
+        quadrant at the point <m>P(1,3)</m>.
+      </p>
+    </introduction>
+
+    <task>
+      <statement>
+        <p>
+          Set up the integral(s) of a generic function <m>f(x,y)</m>, in the
+          order of integration <m>dy\,dx</m> over the above region.
+        </p>
+      </statement>
+    </task>
+
+    <task>
+      <statement>
+        <p>
+          Set up the integral(s) of a generic function <m>f(x,y)</m>, in the
+          order of integration <m>dx\,dy</m> over the above region.
+        </p>
+      </statement>
+    </task>
+  </example>
+
+  <!-- Example 5. From "Practice Exam 3 F2025.tex", problem 2. -->
+  <example xml:id="example-appA-03-f2025-02">
+    <statement>
+      <p>
+        Find the net area below the surface
+        <m>z=1+\sqrt[3]{\dfrac{9y^2}{4}}</m> over the curve <m>\gamma</m>
+        defined by the points <m>\left(t, \dfrac{2}{3}\sqrt{t^3}\right)</m>
+        for <m>t \in [0,1]</m>.
+      </p>
+    </statement>
+  </example>
+
+  <!-- Example 6. From "Practice Exam 3.tex", problem 1. -->
+  <example xml:id="example-appA-03-pe3-01">
+    <introduction>
+      <p>
+        Assume a particle, existing in a 4D space, is travelling with
+        velocity
+        <me>\vec{r}\,'(t) = \left\langle \sqrt{6}\cdot t, \ t^2-1, \ \sqrt{3}\cos t, \ \sqrt{3}\sin t \right\rangle</me>
+        for <m>t \in [0,2]</m>.
+      </p>
+    </introduction>
+
+    <task>
+      <statement>
+        <p>Find the total length that the particle has travelled.</p>
+      </statement>
+      <hint>
+        <p>
+          Notice that <m>\left(t^4+4t^2+4\right)</m> can be seen as
+          <m>\left(t^2+2\right)^2</m>.
+        </p>
+      </hint>
+    </task>
+
+    <task>
+      <statement>
+        <p>
+          Find the displacement vector from the starting location of the
+          particle to the end location.
+        </p>
+      </statement>
+    </task>
+  </example>
+
+  <!-- Example 7. From "Practice Exam 3.tex", problem 7. -->
+  <example xml:id="example-appA-03-pe3-07">
+    <introduction>
+      <p>
+        Consider the integral
+        <me>\int_{0}^{1}\int_{0}^{\ln 2} e^x\cdot e^{e^x-y}\,dx\,dy.</me>
+      </p>
+    </introduction>
+
+    <task>
+      <statement>
+        <p>
+          Find the Jacobian of the change of variables <m>u=y</m>,
+          <m>v= e^x-y</m>.
+        </p>
+      </statement>
+    </task>
+
+    <task>
+      <statement>
+        <p>
+          Find and sketch on a <m>u</m>-<m>v</m> axis graph the new area of
+          integration.
+        </p>
+      </statement>
+    </task>
+
+    <task>
+      <statement>
+        <p>
+          Evaluate the integral, using the change of variables of part (a)
+          and the bounds from part (b).
+        </p>
+      </statement>
+      <hint>
+        <p>
+          To set up the integral on part (c) notice that <m>e^x</m> can be
+          seen as <m>\left(\left( e^x - y \right) + y \right)</m>.
+        </p>
+      </hint>
+    </task>
+  </example>
+
+  <!-- Example 8. From "Practice Exam 3 F2025.tex", problem 4. -->
+  <example xml:id="example-appA-03-f2025-04">
+    <introduction>
+      <p>
+        Consider the area bounded between <m>y=x^2</m> and <m>y=-x^3</m>.
+      </p>
+    </introduction>
+
+    <task>
+      <statement>
+        <p>
+          Set up the integral of a generic function <m>f(x,y)</m>, in the
+          order of integration <m>dy\,dx</m>.
+        </p>
+      </statement>
+    </task>
+
+    <task>
+      <statement>
+        <p>
+          Set up the integral of a generic function <m>f(x,y)</m>, in the
+          order of integration <m>dx\,dy</m>.
+        </p>
+      </statement>
+    </task>
+
+    <task>
+      <statement>
+        <p>Evaluate one of the above for <m>f(x,y)=6x^5y</m>.</p>
+      </statement>
+    </task>
+  </example>
+
+  <!-- Example 9. From "Practice Exam 3.tex", problem 2. -->
+  <example xml:id="example-appA-03-pe3-02">
+    <statement>
+      <p>
+        Find the net area below the surface <m>z=\dfrac{6x}{y}</m> over the
+        curve <m>\gamma</m> defined by the points
+        <m>\left(\dfrac{t^2}{2}, t\right)</m> for
+        <m>t \in \left[\sqrt{3}, \sqrt{8}\right]</m>.
+      </p>
+    </statement>
+  </example>
+
+  <!-- Example 10. From "Practice Exam 3 F2025.tex", problem 5. -->
+  <example xml:id="example-appA-03-f2025-05">
+    <introduction>
+      <p>
+        Consider the net volume between the function <m>f(x,y)=x^2+y^2</m>
+        and <m>g(x,y)=4-x^2-y^2</m> above the triangle defined by the
+        <m>x</m>-axis, the lines <m>y=x</m> and <m>x=1</m> on the
+        <m>xy</m>-plane.
+      </p>
+    </introduction>
+
+    <task>
+      <statement>
+        <p>Which of the two functions is above the other over this area?</p>
+      </statement>
+    </task>
+
+    <task>
+      <statement>
+        <p>
+          Set up the integral that represents that volume in Cartesian
+          coordinates.
+        </p>
+      </statement>
+    </task>
+
+    <task>
+      <statement>
+        <p>Evaluate the integral of part (b).</p>
+      </statement>
+    </task>
+  </example>
+
+  <!-- Example 11. From "Practice Exam 3.tex", problem 8. -->
+  <example xml:id="example-appA-03-pe3-08">
+    <introduction>
+      <p>
+        Consider the prism
+        <me>P=\left\{ (x,y,z) \mid \frac{\pi}{6}\leq z \leq \frac{\pi}{4}, \ 1\leq x \leq \frac{\pi}{2z}, \ 0\leq y \leq 1 \right\}.</me>
+      </p>
+    </introduction>
+
+    <task>
+      <statement>
+        <p>
+          Set up the integral of <m>f(x,y,z)= z^2x\cos(yxz)</m> over the
+          volume of <m>P</m>.
+        </p>
+      </statement>
+    </task>
+
+    <task>
+      <statement>
+        <p>Evaluate the integral of part (a).</p>
+      </statement>
+    </task>
+  </example>
+
+  <!-- Example 12. From "Practice Exam 3.tex", problem 3. -->
+  <example xml:id="example-appA-03-pe3-03">
+    <statement>
+      <p>
+        Using cylindrical coordinates, find the volume of the solid bounded
+        by the paraboloid <m>z=x^2+y^2</m>, the disk <m>x^2+y^2\leq 1</m>,
+        and above the <m>xy</m>-plane, restricted to the first quadrant
+        between the <m>x</m>-axis and the line <m>y=x</m>.
+      </p>
+    </statement>
+  </example>
+
+  <!-- Example 13. From "Practice Exam 3.tex", problem 6. -->
+  <example xml:id="example-appA-03-pe3-06">
+    <statement>
+      <p>
+        Set up in spherical coordinates, but do not evaluate, the integral of
+        the function <m>f(x,y,z) = \sqrt{x^2+y^2+z^2}</m>, over the portion
+        of the sphere <m>x^2+y^2+z^2 \leq 4</m> that lies above the plane
+        <m>z = \sqrt{3}</m>.
+      </p>
+    </statement>
+  </example>
+
+  <!-- Example 14. From "Practice Exam 3.tex", problem 5. -->
+  <example xml:id="example-appA-03-pe3-05">
+    <introduction>
+      <p>
+        Consider the net volume between the function <m>f(x,y)=2xy</m> and
+        <m>g(x,y)=3+x+2y</m> above the triangle of the <m>xy</m>-plane
+        defined by the <m>x</m>-axis, the <m>y</m>-axis, and the line
+        <m>y=1-x</m>.
+      </p>
+    </introduction>
+
+    <task>
+      <statement>
+        <p>Which of the two functions is above the other over this area?</p>
+      </statement>
+    </task>
+
+    <task>
+      <statement>
+        <p>
+          Set up the integral that represents that volume in Cartesian
+          coordinates.
+        </p>
+      </statement>
+    </task>
+
+    <task>
+      <statement>
+        <p>Evaluate the integral of part (b).</p>
+      </statement>
+    </task>
+  </example>
+
+  <!-- Example 15. From "Practice Exam 3 F2025.tex", problem 8. -->
+  <example xml:id="example-appA-03-f2025-08">
+    <introduction>
+      <p>
+        Consider the prism
+        <me>P=\left\{ (x,y,z) \mid 0\leq z \leq 2, \ 0\leq x \leq 1, \ 0\leq y \leq 1-x \right\}.</me>
+      </p>
+    </introduction>
+
+    <task>
+      <statement>
+        <p>
+          Set up the integral of <m>f(x,y,z)= xz</m> over the volume of
+          <m>P</m>.
+        </p>
+      </statement>
+    </task>
+
+    <task>
+      <statement>
+        <p>Evaluate the integral of part (a).</p>
+      </statement>
+    </task>
+  </example>
+
+  <!-- Example 16. From "Practice Exam 3 F2025.tex", problem 7. -->
+  <example xml:id="example-appA-03-f2025-07">
+    <introduction>
+      <p>
+        Consider the integral
+        <me>\int_{\left(\frac{\pi}{4}\right)^2}^{\left(\frac{\pi}{2}\right)^2}\int_{-y-1}^{-y}\cos \left( -(x+y)\sqrt{y} \right)\,dx\,dy.</me>
+      </p>
+    </introduction>
+
+    <task>
+      <statement>
+        <p>
+          Find the Jacobian of the change of variables <m>u=\sqrt{y}</m>,
+          <m>v= -(x+y)</m>.
+        </p>
+      </statement>
+    </task>
+
+    <task>
+      <statement>
+        <p>
+          Find and sketch on a <m>u</m>-<m>v</m> axis graph the new area of
+          integration.
+        </p>
+      </statement>
+    </task>
+
+    <task>
+      <statement>
+        <p>
+          Evaluate the integral, using the change of variables of part (a)
+          and the bounds from part (b).
+        </p>
+      </statement>
+    </task>
+  </example>
+
+</section>

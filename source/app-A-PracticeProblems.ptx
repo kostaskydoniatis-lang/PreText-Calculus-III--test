@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- CLAUDE 2026-11-11: Appendix A, created on your instruction, with four        -->
+<!-- sections: Exam 1, Exam 2, Exam 3 and Final Exam practice problems.          -->
+<!--                                                                            -->
+<!-- FLAGGED FOR YOUR DECISION:                                                 -->
+<!-- 1. This is a backmatter <appendix>, which is the chapter-level division     -->
+<!--    PreTeXt numbers with a letter: its heading renders as "Appendix A" plus  -->
+<!--    this <title>.  Titling it literally "Appendix A" would therefore print   -->
+<!--    "Appendix A Appendix A", so the title here is "Practice Problems".       -->
+<!--    Change it if you want different words after "Appendix A".                -->
+<!-- 2. Only section 3 (Exam 3) has problems in it, per your instruction.  The   -->
+<!--    other three sections hold a one-line placeholder paragraph so the        -->
+<!--    division is not empty; replace it when you add their problems.           -->
+<!-- To undo: delete this file, its four sec-appA-*.ptx files, and the           -->
+<!-- xi:include line in backmatter.ptx.                                          -->
+
+<appendix xml:id="app-A-PracticeProblems" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Practice Problems</title>
+
+  <introduction>
+    <p>
+      This appendix collects the practice problems for the three in-term exams
+      and the final exam. No solutions are given here.
+    </p>
+  </introduction>
+
+  <!-- include sections -->
+  <xi:include href="sec-appA-01-Exam1PracticeProblems.ptx" />
+  <xi:include href="sec-appA-02-Exam2PracticeProblems.ptx" />
+  <xi:include href="sec-appA-03-Exam3PracticeProblems.ptx" />
+  <xi:include href="sec-appA-04-FinalExamPracticeProblems.ptx" />
+</appendix>
