@@ -2,7 +2,7 @@
 
 <!-- main-solutions.ptx: the SOLUTIONS book, built by `pretext build solutions`.            -->
 <!-- Plan: PreTeXt-SolutionsGating-plan-2026-12-08.md (section 2.1), one level above the    -->
-<!-- project folder.  This is the reset state: only lecture 1 is live.                      -->
+<!-- project folder.  Reset state (git tag solutions-baseline): only lecture 1 is live.       -->
 <!--                                                                                        -->
 <!-- WEEKLY ROUTINE: release lectures STRICTLY IN ORDER, never skipping one.  Examples are  -->
 <!-- numbered chapter.section.n, and a section only gets its true number if it sits at its  -->
@@ -33,21 +33,21 @@
     <chapter xml:id="sol-ch-01">
       <title>1. Introduction to Vectors</title>
       <xi:include href="sec-ch01-01-VectorsIn2D.ptx" />                 <!-- lecture 1 -->
-      <!-- <xi:include href="sec-ch01-02-VectorsIn3D.ptx" /> -->            <!-- lecture 2 -->
-      <!-- <xi:include href="sec-ch01-03-DotProduct.ptx" /> -->             <!-- lecture 3 -->
-      <!-- <xi:include href="sec-ch01-04-CrossProduct.ptx" /> -->           <!-- lecture 4 -->
+      <xi:include href="sec-ch01-02-VectorsIn3D.ptx" />         <!-- lecture 2 -->
+      <xi:include href="sec-ch01-03-DotProduct.ptx" />             <!-- lecture 3 -->
+      <xi:include href="sec-ch01-04-CrossProduct.ptx" />           <!-- lecture 4 -->
     </chapter>
 
-    <!-- CHAPTER 2: lectures 5 and 6 (sec-ch02-01 = lecture 5, sec-ch02-02 = lecture 6)
+    <!-- CHAPTER 2: lectures 5 and 6 (sec-ch02-01 = lecture 5, sec-ch02-02 = lecture 6) -->
     <chapter xml:id="sol-ch-02">
       <title>2. Introduction to Vector and Scalar Valued Functions</title>
       <xi:include href="sec-ch02-01-VectorValuedFunctions.ptx" />
       <xi:include href="sec-ch02-02-ScalarValuedFunctions.ptx" />
     </chapter>
-    -->
+   
 
-    <!-- CHAPTER 3: lectures 7 to 13 (sec-ch03-01 = lecture 7, ... sec-ch03-07 = lecture 13)
-    <chapter xml:id="sol-ch-03">
+    <!-- CHAPTER 3: lectures 7 to 13 (sec-ch03-01 = lecture 7, ... sec-ch03-07 = lecture 13)-->
+    <chapter xml:id="sol-ch-03">  
       <title>3. Derivatives of Vector and Scalar Valued Functions</title>
       <xi:include href="sec-ch03-01-DerivativesVectorValuedFunctions.ptx" />
       <xi:include href="sec-ch03-02-PartialDerivatives.ptx" />
@@ -57,9 +57,9 @@
       <xi:include href="sec-ch03-06-CriticalPoints.ptx" />
       <xi:include href="sec-ch03-07-LagrangeMultipliers.ptx" />
     </chapter>
-    -->
+  
 
-    <!-- CHAPTER 4: lectures 14 to 22 (sec-ch04-01 = lecture 14, ... sec-ch04-09 = lecture 22)
+    <!-- CHAPTER 4: lectures 14 to 22 (sec-ch04-01 = lecture 14, ... sec-ch04-09 = lecture 22)  -->
     <chapter xml:id="sol-ch-04">
       <title>4. Integration</title>
       <xi:include href="sec-ch04-01-ArcLength.ptx" />
@@ -72,16 +72,16 @@
       <xi:include href="sec-ch04-08-TripleIntegralsCartesian.ptx" />
       <xi:include href="sec-ch04-09-TripleIntegralsCylindricalSpherical.ptx" />
     </chapter>
-    -->
+  
 
-    <!-- CHAPTER 5: lectures 23 to 25 (sec-ch05-01 = lecture 23, sec-ch05-02 = 24, sec-ch05-03 = 25)
+    <!-- CHAPTER 5: lectures 23 to 25 (sec-ch05-01 = lecture 23, sec-ch05-02 = 24, sec-ch05-03 = 25)   -->
     <chapter xml:id="sol-ch-05">
       <title>5. Vector Fields and Line Integrals</title>
       <xi:include href="sec-ch05-01-VectorFieldsAndLineIntegrals.ptx" />
       <xi:include href="sec-ch05-02-FundamentalTheoremOfLineIntegrals.ptx" />
       <xi:include href="sec-ch05-03-GreensTheoremCurlAndDivergence.ptx" />
     </chapter>
-    -->
+ 
 
   </book>
 </pretext>
