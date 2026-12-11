@@ -253,56 +253,6 @@ eBookConfig.runestone_version = '8.4.5';
 </div> 
 <div class="para" id="example-ch03-03-ex-9-1-1-3">(b) Using the Chain Rule.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-ch03-03-ex-9-1-1-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="solutions">
-<details id="example-ch03-03-ex-9-1-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
-<div class="solution solution-like knowl__content">
-<div class="para logical" id="example-ch03-03-ex-9-1-2-1">
-<div class="para">Substituting <span class="process-math">\(x=(t-1)^2\)</span> and <span class="process-math">\(y=t^3+1\)</span> into <span class="process-math">\(z\)</span> writes <span class="process-math">\(z\)</span> as a function of just the variable <span class="process-math">\(t\text{:}\)</span>
-</div>
-<div class="displaymath process-math" id="example-ch03-03-ex-9-1-2-1-6">
-\begin{equation*}
-z(t) = \left( (t-1)^2 \right)^3 - (t^3+1) = (t-1)^6 - t^3 - 1
-\end{equation*}
-</div>
-<div class="para">Differentiating with respect to <span class="process-math">\(t\text{,}\)</span> using the single-variable chain rule on <span class="process-math">\((t-1)^6\text{:}\)</span>
-</div>
-<div class="displaymath process-math" id="example-ch03-03-ex-9-1-2-1-9">
-\begin{equation*}
-z'(t) = 6(t-1)^5 - 3t^2
-\end{equation*}
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-ch03-03-ex-9-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Solution 3.3.4.1"><a tabindex="-1" href="#example-ch03-03-ex-9-1-2" title="Copy heading and permalink for Solution 3.3.4.1" aria-label="Copy heading and permalink for Solution 3.3.4.1">🔗</a></div>
-</div></details>
-<details id="example-ch03-03-ex-9-1-3" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
-<div class="solution solution-like knowl__content">
-<div class="para logical" id="example-ch03-03-ex-9-1-3-1">
-<div class="para">The partial derivatives of <span class="process-math">\(z\)</span> and the derivatives of <span class="process-math">\(x\)</span> and <span class="process-math">\(y\)</span> are</div>
-<div class="displaymath process-math" id="example-ch03-03-ex-9-1-3-1-4">
-\begin{equation*}
-\frac{\partial z}{\partial x} = 3x^2, \quad \frac{\partial z}{\partial y} = -1, \quad \frac{dx}{dt} = 2(t-1), \quad \frac{dy}{dt} = 3t^2
-\end{equation*}
-</div>
-<div class="para">so by the Chain Rule</div>
-<div class="displaymath process-math" id="example-ch03-03-ex-9-1-3-1-5">
-\begin{equation*}
-\frac{dz}{dt} = \frac{\partial z}{\partial x} \frac{dx}{dt} + \frac{\partial z}{\partial y} \frac{dy}{dt} = 3x^2 \cdot 2(t-1) + (-1) \cdot 3t^2
-\end{equation*}
-</div>
-<div class="para">Substituting <span class="process-math">\(x=(t-1)^2\)</span> to express everything in terms of <span class="process-math">\(t\text{:}\)</span>
-</div>
-<div class="displaymath process-math" id="example-ch03-03-ex-9-1-3-1-8">
-\begin{equation*}
-z'(t) = 3\left( (t-1)^2 \right)^2 \cdot 2(t-1) - 3t^2 = 6(t-1)^5 - 3t^2
-\end{equation*}
-</div>
-<div class="para">which agrees with the answer from part (a).</div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-ch03-03-ex-9-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Solution 3.3.4.2"><a tabindex="-1" href="#example-ch03-03-ex-9-1-3" title="Copy heading and permalink for Solution 3.3.4.2" aria-label="Copy heading and permalink for Solution 3.3.4.2">🔗</a></div>
-</div></details>
-</div>
 <div class="autopermalink" aria-hidden="true" data-description="Example 3.3.4"><a tabindex="-1" href="#example-ch03-03-ex-9-1" title="Copy heading and permalink for Example 3.3.4" aria-label="Copy heading and permalink for Example 3.3.4">🔗</a></div>
 </article></details>
 <article class="remark remark-like" id="sec-ch03-03-ChainRule-7"><h2 class="heading">
@@ -336,28 +286,6 @@ z'(t) = 3\left( (t-1)^2 \right)^2 \cdot 2(t-1) - 3t^2 = 6(t-1)^5 - 3t^2
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-ch03-03-ex-9-2-1-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div> 
 <div class="para" id="example-ch03-03-ex-9-2-1-3">When <span class="process-math">\(t\)</span> increases by 1 unit, how many units does <span class="process-math">\(P\)</span> increase by?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-ch03-03-ex-9-2-1-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="solutions">
-<details id="example-ch03-03-ex-9-2-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
-<div class="solution solution-like knowl__content">
-<div class="para logical" id="example-ch03-03-ex-9-2-2-1">
-<div class="para">Here <span class="process-math">\(P\)</span> depends on the intermediate variables <span class="process-math">\(L\)</span> and <span class="process-math">\(K\text{,}\)</span> and both are functions of <span class="process-math">\(t\text{,}\)</span> so by the Chain Rule</div>
-<div class="displaymath process-math" id="example-ch03-03-ex-9-2-2-1-5">
-\begin{equation*}
-\frac{dP}{dt} = \frac{\partial P}{\partial L} \frac{dL}{dt} + \frac{\partial P}{\partial K} \frac{dK}{dt}
-\end{equation*}
-</div>
-<div class="para">The given information is exactly these four rates of change: <span class="process-math">\(\frac{dL}{dt} = 2\)</span> and <span class="process-math">\(\frac{\partial P}{\partial L} = 7\)</span> from the first bullet point, and <span class="process-math">\(\frac{dK}{dt} = 0.5\)</span> and <span class="process-math">\(\frac{\partial P}{\partial K} = 3\)</span> from the second. Hence</div>
-<div class="displaymath process-math" id="example-ch03-03-ex-9-2-2-1-10">
-\begin{equation*}
-\frac{dP}{dt} = 7(2) + 3(0.5) = 14 + 1.5 = 15.5
-\end{equation*}
-</div>
-<div class="para">so when <span class="process-math">\(t\)</span> increases by 1 unit, production <span class="process-math">\(P\)</span> increases by approximately 15.5 units. Notice that we never needed explicit formulas for <span class="process-math">\(P(L,K)\text{,}\)</span> <span class="process-math">\(L(t)\text{,}\)</span> or <span class="process-math">\(K(t)\text{;}\)</span> the rates of change were enough.</div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-ch03-03-ex-9-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Solution 3.3.6.1"><a tabindex="-1" href="#example-ch03-03-ex-9-2-2" title="Copy heading and permalink for Solution 3.3.6.1" aria-label="Copy heading and permalink for Solution 3.3.6.1">🔗</a></div>
-</div></details>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Example 3.3.6"><a tabindex="-1" href="#example-ch03-03-ex-9-2" title="Copy heading and permalink for Example 3.3.6" aria-label="Copy heading and permalink for Example 3.3.6">🔗</a></div>
 </article></details>
@@ -415,56 +343,6 @@ z'(t) = 3\left( (t-1)^2 \right)^2 \cdot 2(t-1) - 3t^2 = 6(t-1)^5 - 3t^2
 </div> 
 <div class="para" id="example-ch03-03-ex-9-3-1-3">(b) Using the Chain Rule.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-ch03-03-ex-9-3-1-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="solutions">
-<details id="example-ch03-03-ex-9-3-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
-<div class="solution solution-like knowl__content">
-<div class="para logical" id="example-ch03-03-ex-9-3-2-1">
-<div class="para">Substituting <span class="process-math">\(x=s+t\)</span> and <span class="process-math">\(y=s-t\)</span> into <span class="process-math">\(z\text{:}\)</span>
-</div>
-<div class="displaymath process-math" id="example-ch03-03-ex-9-3-2-1-4">
-\begin{equation*}
-z(s,t) = \cos(s+t) \sin\left( (s-t)^2 \right)
-\end{equation*}
-</div>
-<div class="para">Differentiating with respect to <span class="process-math">\(t\)</span> (treating <span class="process-math">\(s\)</span> as a constant), using the product rule and the single-variable chain rule:</div>
-<div class="displaymath process-math" id="example-ch03-03-ex-9-3-2-1-7">
-\begin{gather*}
-z_t = -\sin(s+t) \sin\left( (s-t)^2 \right) + \cos(s+t) \cos\left( (s-t)^2 \right) \cdot 2(s-t)(-1)\\
-= -\sin(s+t) \sin\left( (s-t)^2 \right) - 2(s-t) \cos(s+t) \cos\left( (s-t)^2 \right)
-\end{gather*}
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-ch03-03-ex-9-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Solution 3.3.10.1"><a tabindex="-1" href="#example-ch03-03-ex-9-3-2" title="Copy heading and permalink for Solution 3.3.10.1" aria-label="Copy heading and permalink for Solution 3.3.10.1">🔗</a></div>
-</div></details>
-<details id="example-ch03-03-ex-9-3-3" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
-<div class="solution solution-like knowl__content">
-<div class="para logical" id="example-ch03-03-ex-9-3-3-1">
-<div class="para">The partial derivatives of <span class="process-math">\(z\text{,}\)</span> <span class="process-math">\(x\text{,}\)</span> and <span class="process-math">\(y\)</span> are</div>
-<div class="displaymath process-math" id="example-ch03-03-ex-9-3-3-1-4">
-\begin{equation*}
-\frac{\partial z}{\partial x} = -\sin(x) \sin(y^2), \quad \frac{\partial z}{\partial y} = 2y \cos(x) \cos(y^2), \quad \frac{\partial x}{\partial t} = 1, \quad \frac{\partial y}{\partial t} = -1
-\end{equation*}
-</div>
-<div class="para">so by the Chain Rule</div>
-<div class="displaymath process-math" id="example-ch03-03-ex-9-3-3-1-5">
-\begin{equation*}
-z_t = \frac{\partial z}{\partial x} \frac{\partial x}{\partial t} + \frac{\partial z}{\partial y} \frac{\partial y}{\partial t} = -\sin(x) \sin(y^2)(1) + 2y \cos(x) \cos(y^2)(-1)
-\end{equation*}
-</div>
-<div class="para">Substituting <span class="process-math">\(x=s+t\)</span> and <span class="process-math">\(y=s-t\text{:}\)</span>
-</div>
-<div class="displaymath process-math" id="example-ch03-03-ex-9-3-3-1-8">
-\begin{equation*}
-z_t = -\sin(s+t) \sin\left( (s-t)^2 \right) - 2(s-t) \cos(s+t) \cos\left( (s-t)^2 \right)
-\end{equation*}
-</div>
-<div class="para">which agrees with the answer from part (a).</div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-ch03-03-ex-9-3-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Solution 3.3.10.2"><a tabindex="-1" href="#example-ch03-03-ex-9-3-3" title="Copy heading and permalink for Solution 3.3.10.2" aria-label="Copy heading and permalink for Solution 3.3.10.2">🔗</a></div>
-</div></details>
-</div>
 <div class="autopermalink" aria-hidden="true" data-description="Example 3.3.10"><a tabindex="-1" href="#example-ch03-03-ex-9-3" title="Copy heading and permalink for Example 3.3.10" aria-label="Copy heading and permalink for Example 3.3.10">🔗</a></div>
 </article></details>
 <article class="remark remark-like" id="sec-ch03-03-ChainRule-14"><h2 class="heading">
@@ -510,23 +388,6 @@ z_t = -\sin(s+t) \sin\left( (s-t)^2 \right) - 2(s-t) \cos(s+t) \cos\left( (s-t)^
 <div class="para" id="example-ch03-03-ex-9-4-1-3">
 <span class="process-math">\(y= x+1\)</span> in purple and <span class="process-math">\(z(t, t+1)\)</span> in yellow<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-ch03-03-ex-9-4-1-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="solutions">
-<details id="example-ch03-03-ex-9-4-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
-<div class="solution solution-like knowl__content">
-<div class="para logical" id="example-ch03-03-ex-9-4-2-1">
-<div class="para">Making the substitutions <span class="process-math">\(x=t\)</span> and <span class="process-math">\(y=t+1\)</span> restricts the inputs of the surface to the line <span class="process-math">\(y=x+1\text{,}\)</span> and the height of the surface becomes a function of the single variable <span class="process-math">\(t\text{:}\)</span>
-</div>
-<div class="displaymath process-math" id="example-ch03-03-ex-9-4-2-1-5">
-\begin{equation*}
-z(t) = \sqrt{4 - (t-1)^2 - \left( (t+1)-2 \right)^2} = \sqrt{4 - (t-1)^2 - (t-1)^2} = \sqrt{4 - 2(t-1)^2}
-\end{equation*}
-</div>
-<div class="para">This is the yellow curve in the picture. Note that for <span class="process-math">\(z(t)\)</span> to be defined we need <span class="process-math">\(4 - 2(t-1)^2 \geq 0 \Rightarrow (t-1)^2 \leq 2 \Rightarrow 1-\sqrt{2} \leq t \leq 1+\sqrt{2}\text{;}\)</span> these are exactly the values of <span class="process-math">\(t\)</span> for which the line lies underneath the part of the sphere.</div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-ch03-03-ex-9-4-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Solution 3.3.13.1"><a tabindex="-1" href="#example-ch03-03-ex-9-4-2" title="Copy heading and permalink for Solution 3.3.13.1" aria-label="Copy heading and permalink for Solution 3.3.13.1">🔗</a></div>
-</div></details>
-</div>
 <div class="autopermalink" aria-hidden="true" data-description="Example 3.3.13"><a tabindex="-1" href="#example-ch03-03-ex-9-4" title="Copy heading and permalink for Example 3.3.13" aria-label="Copy heading and permalink for Example 3.3.13">🔗</a></div>
 </article></details>
 <details id="example-ch03-03-ex-9-5" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading">
@@ -553,60 +414,6 @@ z(t) = \sqrt{4 - (t-1)^2 - \left( (t+1)-2 \right)^2} = \sqrt{4 - (t-1)^2 - (t-1)
 <span class="process-math">\((x-0.5)^2+(y-1.5)^2=1\)</span> in purple and <span class="process-math">\(z( \cos (t)+0.5,  \sin (t)+1.5)\)</span> in yellow.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-ch03-03-ex-9-5-1-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div> 
 <div class="para" id="example-ch03-03-ex-9-5-1-5">(b) Imagine that you are walking on the surface directly above the curve <span class="process-math">\(C\)</span> (the surface restricted to inputs coming from <span class="process-math">\(C\)</span> ). Find the values of <span class="process-math">\(t\)</span> for which you are walking uphill ( <span class="process-math">\(z(t)\)</span> is increasing).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-ch03-03-ex-9-5-1-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="solutions">
-<details id="example-ch03-03-ex-9-5-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
-<div class="solution solution-like knowl__content">
-<div class="para logical" id="example-ch03-03-ex-9-5-2-1">
-<div class="para">We use the Chain Rule. Treating <span class="process-math">\(y\)</span> and <span class="process-math">\(x\)</span> as constants respectively, the partial derivatives of <span class="process-math">\(z\)</span> are</div>
-<div class="displaymath process-math" id="example-ch03-03-ex-9-5-2-1-4">
-\begin{equation*}
-\frac{\partial z}{\partial x} = \frac{-(x-1)}{\sqrt{4-(x-1)^2-(y-2)^2}}, \quad \frac{\partial z}{\partial y} = \frac{-(y-2)}{\sqrt{4-(x-1)^2-(y-2)^2}}
-\end{equation*}
-</div>
-<div class="para">and the derivatives of the parametrization are <span class="process-math">\(\frac{dx}{dt} = -\sin(t)\)</span> and <span class="process-math">\(\frac{dy}{dt} = \cos(t)\text{.}\)</span> Hence</div>
-<div class="displaymath process-math" id="example-ch03-03-ex-9-5-2-1-7">
-\begin{equation*}
-z'(t) = \frac{\partial z}{\partial x} \frac{dx}{dt} + \frac{\partial z}{\partial y} \frac{dy}{dt} = \frac{(x-1)\sin(t) - (y-2)\cos(t)}{\sqrt{4-(x-1)^2-(y-2)^2}}
-\end{equation*}
-</div>
-<div class="para">Substituting <span class="process-math">\(x-1 = \cos(t)-0.5\)</span> and <span class="process-math">\(y-2 = \sin(t)-0.5\text{,}\)</span> the numerator becomes</div>
-<div class="displaymath process-math" id="example-ch03-03-ex-9-5-2-1-10">
-\begin{gather*}
-\left( \cos(t)-0.5 \right)\sin(t) - \left( \sin(t)-0.5 \right)\cos(t)\\
-= \cos(t)\sin(t) - 0.5\sin(t) - \sin(t)\cos(t) + 0.5\cos(t) = 0.5\left( \cos(t) - \sin(t) \right)
-\end{gather*}
-</div>
-<div class="para">and the expression under the square root becomes</div>
-<div class="displaymath process-math" id="example-ch03-03-ex-9-5-2-1-11">
-\begin{gather*}
-4 - \left( \cos(t)-0.5 \right)^2 - \left( \sin(t)-0.5 \right)^2 = 4 - \left( \cos^2(t) + \sin^2(t) - \cos(t) - \sin(t) + 0.5 \right)\\
-= 2.5 + \cos(t) + \sin(t)
-\end{gather*}
-</div>
-<div class="para">Hence</div>
-<div class="displaymath process-math" id="example-ch03-03-ex-9-5-2-1-12">
-\begin{equation*}
-z'(t) = \frac{0.5\left( \cos(t) - \sin(t) \right)}{\sqrt{2.5 + \cos(t) + \sin(t)}}
-\end{equation*}
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-ch03-03-ex-9-5-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Solution 3.3.14.1"><a tabindex="-1" href="#example-ch03-03-ex-9-5-2" title="Copy heading and permalink for Solution 3.3.14.1" aria-label="Copy heading and permalink for Solution 3.3.14.1">🔗</a></div>
-</div></details>
-<details id="example-ch03-03-ex-9-5-3" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
-<div class="solution solution-like knowl__content">
-<div class="para logical" id="example-ch03-03-ex-9-5-3-1">
-<div class="para">We are walking uphill when <span class="process-math">\(z'(t) \gt 0\text{.}\)</span> Since <span class="process-math">\(\cos(t)+\sin(t) \geq -2\text{,}\)</span> the denominator satisfies <span class="process-math">\(\sqrt{2.5+\cos(t)+\sin(t)} \geq \sqrt{2.5-2} \gt 0\text{,}\)</span> so the sign of <span class="process-math">\(z'(t)\)</span> is the sign of the numerator <span class="process-math">\(0.5\left( \cos(t)-\sin(t) \right)\text{.}\)</span> Another argument that arrives at the same conclusion is that the denominator is always non-negative (as a square root) and well defined (not zero). Solving <span class="process-math">\(\cos(t) = \sin(t)\)</span> on <span class="process-math">\([0, 2\pi]\)</span> gives <span class="process-math">\(\tan(t) = 1 \Rightarrow t = \frac{\pi}{4}\)</span> or <span class="process-math">\(t = \frac{5\pi}{4}\text{.}\)</span> Testing a value in each of the resulting intervals: at <span class="process-math">\(t=0 \in [0,\frac{\pi}{4}]\)</span> we get <span class="process-math">\(\cos(0)-\sin(0) = 1 \gt 0\text{;}\)</span> at <span class="process-math">\(t=\pi\in [\frac{\pi}{4},\frac{5\pi}{4}]\)</span> we get <span class="process-math">\(\cos(\pi)-\sin(\pi) = -1 \lt 0\text{;}\)</span> and at <span class="process-math">\(t=\frac{3\pi}{2}\in [\frac{5\pi}{4},2\pi]\)</span> we get <span class="process-math">\(\cos\left(\frac{3\pi}{2}\right)-\sin\left(\frac{3\pi}{2}\right) = 0-(-1) = 1 \gt 0\text{.}\)</span> Hence <span class="process-math">\(z(t)\)</span> is increasing, and we are walking uphill, for</div>
-<div class="displaymath process-math" id="example-ch03-03-ex-9-5-3-1-17">
-\begin{equation*}
-0 \leq t \lt \frac{\pi}{4} \quad \text{and} \quad \frac{5\pi}{4} \lt t \leq 2\pi
-\end{equation*}
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-ch03-03-ex-9-5-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Solution 3.3.14.2"><a tabindex="-1" href="#example-ch03-03-ex-9-5-3" title="Copy heading and permalink for Solution 3.3.14.2" aria-label="Copy heading and permalink for Solution 3.3.14.2">🔗</a></div>
-</div></details>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Example 3.3.14"><a tabindex="-1" href="#example-ch03-03-ex-9-5" title="Copy heading and permalink for Example 3.3.14" aria-label="Copy heading and permalink for Example 3.3.14">🔗</a></div>
 </article></details><div class="autopermalink" aria-hidden="true" data-description="Section 3.3: Multi-Variable Chain Rule"><a tabindex="-1" href="#sec-ch03-03-ChainRule" title="Copy heading and permalink for Section 3.3: Multi-Variable Chain Rule" aria-label="Copy heading and permalink for Section 3.3: Multi-Variable Chain Rule">🔗</a></div>

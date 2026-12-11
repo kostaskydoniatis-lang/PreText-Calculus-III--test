@@ -380,22 +380,6 @@ J(u, v)=\frac{\partial(x, y)}{\partial(u, v)}=\left|\begin{array}{ll} x_{u} \amp
 <article class="example example-like knowl__content">
 <div class="para" id="example-ch04-07-ex-20-1-1-1">Find the Jacobian of the change of variables <span class="process-math">\(x=r \cos (\theta), y= r \sin (\theta)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-ch04-07-ex-20-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="solutions">
-<details id="example-ch04-07-ex-20-1-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
-<div class="solution solution-like knowl__content">
-<div class="para logical" id="example-ch04-07-ex-20-1-2-1">
-<div class="displaymath process-math" id="example-ch04-07-ex-20-1-2-1-1">
-\begin{gather*}
-\frac{\partial x}{\partial r} =\cos\theta , \quad  \frac{\partial y}{\partial r} = \sin\theta , \quad \frac{\partial x}{\partial \theta } = -r\sin\theta , \quad  \frac{\partial y}{\partial \theta } = r\cos\theta\\
-J(r,\theta ) = \left| \begin{matrix} \frac{\partial x}{\partial r} \amp  \frac{\partial y}{\partial r} \\ \frac{\partial x}{\partial \theta } \amp  \frac{\partial y}{\partial \theta } \end{matrix} \right| \text{ or } J(r,\theta ) = \left| \begin{matrix} \frac{\partial x}{\partial r} \amp \frac{\partial x}{\partial \theta } \\ \frac{\partial y}{\partial r} \amp  \frac{\partial y}{\partial \theta } \end{matrix} \right| = \left| \begin{matrix} \cos\theta \amp -r\sin\theta \\ \sin\theta \amp r\cos\theta \end{matrix} \right|   = \cos\theta \cdot r \cos\theta - (-r\sin\theta)\sin\theta\\
-=r\cos^2\theta +r \sin^2\theta = r(\cos^2\theta + \sin^2\theta) =r
-\end{gather*}
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-ch04-07-ex-20-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Solution 4.7.8.1"><a tabindex="-1" href="#example-ch04-07-ex-20-1-2" title="Copy heading and permalink for Solution 4.7.8.1" aria-label="Copy heading and permalink for Solution 4.7.8.1">🔗</a></div>
-</div></details>
-</div>
 <div class="autopermalink" aria-hidden="true" data-description="Example 4.7.8"><a tabindex="-1" href="#example-ch04-07-ex-20-1" title="Copy heading and permalink for Example 4.7.8" aria-label="Copy heading and permalink for Example 4.7.8">🔗</a></div>
 </article></details>
 <article class="note remark-like" id="sec-ch04-07-ChangeOfVariables-22"><h2 class="heading">
@@ -427,91 +411,6 @@ J(r,\theta ) = \left| \begin{matrix} \frac{\partial x}{\partial r} \amp  \frac{\
 <div class="para" id="example-ch04-07-ex-20-2-1-5">(c) Compute the Jacobian of this change of variables.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-ch04-07-ex-20-2-1-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div> 
 <div class="para" id="example-ch04-07-ex-20-2-1-6">(d) Set up the new integral in terms of <span class="process-math">\(u\)</span> and <span class="process-math">\(v\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-ch04-07-ex-20-2-1-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="solutions">
-<details id="example-ch04-07-ex-20-2-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
-<div class="solution solution-like knowl__content">
-<div class="para logical" id="example-ch04-07-ex-20-2-2-1">
-<div class="displaymath process-math" id="example-ch04-07-ex-20-2-2-1-1">
-\begin{gather*}
-\begin{matrix} u \amp = \amp x +y \\ v \amp = \amp x -y \end{matrix} \hspace{3mm}\Rightarrow \hspace{3mm} \begin{matrix} u \amp = \amp v +y +y \\ x \amp = \amp v+y \end{matrix} \hspace{3mm}  \Rightarrow \hspace{3mm} \begin{matrix} 2y \amp = \amp u-v \\ x \amp = \amp v+y \end{matrix}  \hspace{3mm} \Rightarrow \hspace{3mm} \begin{matrix} y \amp = \amp \frac{u-v}{2} \\ x \amp = \amp v+\frac{u-v}{2} \end{matrix} \hspace{3mm}  \Rightarrow \hspace{3mm}\\
-\begin{matrix} y \amp = \amp \frac{u-v}{2} \\ x \amp = \amp \frac{u+v}{2} \end{matrix}
-\end{gather*}
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-ch04-07-ex-20-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Solution 4.7.10.1"><a tabindex="-1" href="#example-ch04-07-ex-20-2-2" title="Copy heading and permalink for Solution 4.7.10.1" aria-label="Copy heading and permalink for Solution 4.7.10.1">🔗</a></div>
-</div></details>
-<details id="example-ch04-07-ex-20-2-3" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
-<div class="solution solution-like knowl__content">
-<div class="para logical" id="example-ch04-07-ex-20-2-3-1">
-<div class="displaymath process-math" id="example-ch04-07-ex-20-2-3-1-1">
-\begin{gather*}
-x= 0 \hspace{3mm} \Rightarrow \hspace{3mm} \frac{u+v}{2}= 0  \hspace{3mm} \Rightarrow \hspace{3mm} u +v = 0 \hspace{3mm}\Rightarrow\hspace{3mm} u = -v\\
-x= \frac{1}{2} \hspace{3mm} \Rightarrow \hspace{3mm} \frac{u+v}{2}= \frac{1}{2}  \hspace{3mm} \Rightarrow \hspace{3mm} u +v = 1 \hspace{3mm}\Rightarrow\hspace{3mm} u = 1-v\\
-y= x-1 \hspace{3mm} \Rightarrow \hspace{3mm} \frac{u-v}{2}= \frac{u+v}{2}-1  \hspace{3mm} \Rightarrow \hspace{3mm} u-v = u+v -2 \hspace{3mm}\Rightarrow\hspace{3mm} -2v =- 2  \hspace{3mm}\Rightarrow\hspace{3mm} v = 1\\
-y= x+1 \hspace{3mm} \Rightarrow \hspace{3mm} \frac{u-v}{2}= \frac{u+v}{2}+1  \hspace{3mm} \Rightarrow \hspace{3mm} u-v = u+v +2 \hspace{3mm}\Rightarrow\hspace{3mm} -2v = 2  \hspace{3mm}\Rightarrow\hspace{3mm} v =- 1
-\end{gather*}
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-ch04-07-ex-20-2-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<figure class="figure figure-like" id="fig-ch04-07-ex-20-2"><div class="interactive-iframe-container"><iframe src="https://www.desmos.com/calculator/vqavop8m24" id="interactive-ch04-07-ex-20-2" style="width:510px; height:383px; display: block; "></iframe></div>
-<div class="interactive-iframe-container__opener"><a href="interactive-ch04-07-ex-20-2.html" title="Open in new tab" aria-label="Open in new tab" target="_blank"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe89e;</span></a></div>
-<div class="instructions interactive__instructions">
-<details id="interactive-ch04-07-ex-20-2-1" class="solution-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading"><span class="type">Instructions<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3></summary>
-<div class="solution-like knowl__content">
-<div class="para" id="interactive-ch04-07-ex-20-2-1-1">You can minimize the side bar by clicking on the arrow icon. You can save a copy and create your own version of the graph by clicking on the "Save" button in the upper right corner of the graph. You can open in a new page from here: <a class="external" href="https://www.desmos.com/calculator/vqavop8m24" target="_blank">link to the graph</a><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#interactive-ch04-07-ex-20-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Instructions"><a tabindex="-1" href="#interactive-ch04-07-ex-20-2-1" title="Copy heading and permalink for Instructions" aria-label="Copy heading and permalink for Instructions">🔗</a></div>
-</div></details>
-</div>
-<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">4.7.6<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>The graph of the new domain of integration on the uv-plane.<div class="autopermalink" aria-hidden="true" data-description="Figure 4.7.6"><a tabindex="-1" href="#fig-ch04-07-ex-20-2" title="Copy heading and permalink for Figure 4.7.6" aria-label="Copy heading and permalink for Figure 4.7.6">🔗</a></div></figcaption>
-</figure>
-<div class="para" id="example-ch04-07-ex-20-2-3-3">The new domain of integration on the uv-plane.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-ch04-07-ex-20-2-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Solution 4.7.10.2"><a tabindex="-1" href="#example-ch04-07-ex-20-2-3" title="Copy heading and permalink for Solution 4.7.10.2" aria-label="Copy heading and permalink for Solution 4.7.10.2">🔗</a></div>
-</div></details>
-<details id="example-ch04-07-ex-20-2-4" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
-<div class="solution solution-like knowl__content">
-<div class="para logical" id="example-ch04-07-ex-20-2-4-1">
-<div class="displaymath process-math" id="example-ch04-07-ex-20-2-4-1-1">
-\begin{equation*}
-J(u,v ) = \left| \begin{matrix} \frac{\partial x}{\partial u} \amp  \frac{\partial y}{\partial u} \\ \frac{\partial x}{\partial v } \amp  \frac{\partial y}{\partial v } \end{matrix} \right| = \left| \begin{matrix} \frac{1}{2} \amp  \frac{1}{2} \\ \frac{1}{2 } \amp  -\frac{1}{2 } \end{matrix} \right| = \frac{1}{2} \left(-\frac{1}{2}\right) - \frac{1}{2} \cdot \frac{1}{2} = -\frac{1}{4}- \frac{1}{4} = - \frac{1}{2}
-\end{equation*}
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-ch04-07-ex-20-2-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Solution 4.7.10.3"><a tabindex="-1" href="#example-ch04-07-ex-20-2-4" title="Copy heading and permalink for Solution 4.7.10.3" aria-label="Copy heading and permalink for Solution 4.7.10.3">🔗</a></div>
-</div></details>
-<details id="example-ch04-07-ex-20-2-5" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">4</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
-<div class="solution solution-like knowl__content">
-<div class="para logical" id="example-ch04-07-ex-20-2-5-1">
-<div class="para">From the substitution choice we have <span class="process-math">\(56(x+y)^3(x-y)^2 = 56 u^3v^2\text{,}\)</span> from (b) we have the new bounds of integration and from (c) we have the Jacobian. Hence</div>
-<div class="displaymath process-math" id="example-ch04-07-ex-20-2-5-1-2">
-\begin{gather*}
-\int_{0}^{1/2} \int_{x-1}^{x+1} 56(x+y)^3(x-y)^2 d y d x = \int_{-1}^{1} \int_{-v}^{1-v} 56u^3v^2 \left | J \right | d u d v = \int_{-1}^{1} \int_{-v}^{1-v} 56u^3v^2 \left | - \frac{1}{2} \right | du d v\\
-= \int_{-1}^{1} \int_{-v}^{1-v} 28u^3v^2 du dv = \int_{-1}^1 \left . 7 u^4v^2 \right |^{1-v}_{-v} dv = \int_{-1}^1 \left(7(1-v)^4v^2 - 7 (-v)^4v^2\right) dv\\
-= \int_{-1}^1 7(1-v)^4v^2 dv - \int_{-1}^1  7 v^6dv =  \int_{-1}^1 7(1-v)^4v^2 dv  -\left . v^7 \right |^1_{-1} =  \int_{-1}^1 7(1-v)^4v^2 dv -2
-\end{gather*}
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-ch04-07-ex-20-2-5-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="example-ch04-07-ex-20-2-5-2">For the first integral we will use the <span class="process-math">\(w\)</span>-substitution<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-ch04-07-ex-20-2-5-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="example-ch04-07-ex-20-2-5-3">
-<span class="process-math">\(w =1-v, \quad dw =- dv,\quad v=-1 \Rightarrow w = 2, \quad v= 1 \Rightarrow w = 0 \)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-ch04-07-ex-20-2-5-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para logical" id="example-ch04-07-ex-20-2-5-4">
-<div class="displaymath process-math" id="example-ch04-07-ex-20-2-5-4-1">
-\begin{gather*}
-\int_2^0 7 w^4(1-w)^2 (-dw) -2 = 7\int_0^2 (w^4-2w^5+w^6) dw -2 = 7 \left . \left(\frac{w^5}{5}-\frac{w^6}{3}+\frac{w^7}{7}\right) \right |_0^2  -2\\
-= 7  \left(\frac{2^5}{5}-\frac{2^6}{3}+\frac{2^7}{7}\right) -2 = \frac{322}{15}
-\end{gather*}
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-ch04-07-ex-20-2-5-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Solution 4.7.10.4"><a tabindex="-1" href="#example-ch04-07-ex-20-2-5" title="Copy heading and permalink for Solution 4.7.10.4" aria-label="Copy heading and permalink for Solution 4.7.10.4">🔗</a></div>
-</div></details>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Example 4.7.10"><a tabindex="-1" href="#example-ch04-07-ex-20-2" title="Copy heading and permalink for Example 4.7.10" aria-label="Copy heading and permalink for Example 4.7.10">🔗</a></div>
 </article></details><div class="autopermalink" aria-hidden="true" data-description="Section 4.7: Change of Variables for Double Integrals"><a tabindex="-1" href="#sec-ch04-07-ChangeOfVariables" title="Copy heading and permalink for Section 4.7: Change of Variables for Double Integrals" aria-label="Copy heading and permalink for Section 4.7: Change of Variables for Double Integrals">🔗</a></div>
