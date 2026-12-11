@@ -13,14 +13,19 @@
     <!-- CLAUDE 2026-09-15: html.js.extra loads assets/mathjax-linebreak.js  -->
     <!-- (copied to external/ by the build), which turns on MathJax's        -->
     <!-- automatic line breaking so wide display math wraps inside its box. -->
-    <target name="web" format="html" publication="publication-web.ptx">
+    <!-- CLAUDE 2026-12-11 (review): deploy-dir="." is REQUIRED now that the solutions target  -->
+    <!-- has a deploy-dir.  Once any target has one, the CLI deploys ONLY targets that have one -->
+    <!-- (the CI build of "deploy targets" builds only those), so without it a CI deploy would -->
+    <!-- publish /solutions/ and drop this book from the site root.  "." stages it at the root. -->
+    <!-- The root index.html then comes from site/index.html (see the comment in that file).   -->
+    <target name="web" format="html" publication="publication-web.ptx" deploy-dir=".">
       <stringparams html.js.extra="external/mathjax-linebreak.js" />
     </target>
     <!-- CLAUDE 2026-12-11: the solutions book (see PreTeXt-SolutionsGating-plan-2026-12-08.md). -->
     <!-- It builds from main-solutions.ptx, which includes only the lectures taught so far, and -->
     <!-- with <version include="web sol"/> so the solutions tagged component="sol" are kept.    -->
-    <!-- deploy-dir puts it at /solutions/ on the site; the web target has none and so lands at -->
-    <!-- the site root.  The stringparams line is the same as the web target's.                 -->
+    <!-- deploy-dir puts it at /solutions/ on the site; the web target's deploy-dir="." puts   -->
+    <!-- the practice book at the site root.  The stringparams line is the same as web's.      -->
     <target name="solutions" format="html"
             source="main-solutions.ptx"
             publication="publication-solutions.ptx"

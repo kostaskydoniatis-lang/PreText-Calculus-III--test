@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<!-- CLAUDE 2026-12-11: root landing page for the deployed site.                           -->
+<!-- Because a target in project.ptx has a deploy-dir, `pretext deploy` would otherwise     -->
+<!-- write a generated "Web / Solutions" landing page over the practice book's index.html.  -->
+<!-- With this site/ folder present the CLI uses its "static" strategy instead and copies   -->
+<!-- this file over the root last, so the root URL behaves exactly as before: it redirects  -->
+<!-- to the practice book's first page, frontmatter.html (the same target the web build's   -->
+<!-- own index.html redirects to).  If the book's first page is ever renamed, change both   -->
+<!-- URLs below.  Delete this folder to get the generated landing page instead.             -->
+<html lang="en-US">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="refresh" content="0; URL='frontmatter.html'">
+<title>Calculus III Notes</title>
+</head>
+<body>
+<p><a href="frontmatter.html">Calculus III Notes</a></p>
+</body>
+</html>

@@ -33,17 +33,18 @@
     <chapter xml:id="sol-ch-01">
       <title>1. Introduction to Vectors</title>
       <xi:include href="sec-ch01-01-VectorsIn2D.ptx" />                 <!-- lecture 1 -->
-      <xi:include href="sec-ch01-02-VectorsIn3D.ptx" />                 <!-- lecture 2 -->
-      <xi:include href="sec-ch01-03-DotProduct.ptx" />                  <!-- lecture 3 -->
-      <xi:include href="sec-ch01-04-CrossProduct.ptx" />                <!-- lecture 4 -->
+      <!-- <xi:include href="sec-ch01-02-VectorsIn3D.ptx" /> -->            <!-- lecture 2 -->
+      <!-- <xi:include href="sec-ch01-03-DotProduct.ptx" /> -->             <!-- lecture 3 -->
+      <!-- <xi:include href="sec-ch01-04-CrossProduct.ptx" /> -->           <!-- lecture 4 -->
     </chapter>
 
-    <!-- CHAPTER 2: lectures 5 and 6 (sec-ch02-01 = lecture 5, sec-ch02-02 = lecture 6) -->
+    <!-- CHAPTER 2: lectures 5 and 6 (sec-ch02-01 = lecture 5, sec-ch02-02 = lecture 6)
     <chapter xml:id="sol-ch-02">
       <title>2. Introduction to Vector and Scalar Valued Functions</title>
       <xi:include href="sec-ch02-01-VectorValuedFunctions.ptx" />
       <xi:include href="sec-ch02-02-ScalarValuedFunctions.ptx" />
     </chapter>
+    -->
 
     <!-- CHAPTER 3: lectures 7 to 13 (sec-ch03-01 = lecture 7, ... sec-ch03-07 = lecture 13)
     <chapter xml:id="sol-ch-03">
