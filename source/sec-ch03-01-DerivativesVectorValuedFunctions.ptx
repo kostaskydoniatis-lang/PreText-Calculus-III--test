@@ -138,7 +138,7 @@
       <p>(b) <m>\vec{r}^{\prime}(1)</m>.</p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         We use the definition of the derivative, evaluating the limit in each
         component:
@@ -159,7 +159,7 @@
       </p>
     </solution>
 
-    <solution>
+    <solution component="sol">
       <p>
         Evaluating the derivative from part (a) at <m>t=1</m>:
         <md>
@@ -222,7 +222,7 @@
       <p>(b) Compute <m>\vec{r}^{\prime}(\pi)</m>.</p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         By the computational definition, <m>\vec{r}(t)</m> is differentiable
         wherever all three components are differentiable. The components
@@ -239,7 +239,7 @@
       </p>
     </solution>
 
-    <solution>
+    <solution component="sol">
       <p>
         Differentiating each component (using the single-variable chain rule
         in the first and third):
@@ -347,7 +347,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         We use the Chain Rule
         <m>\frac{d}{dt}\left[ \vec{u}(f(t)) \right] = \vec{u}'(f(t))f'(t)</m>
@@ -479,7 +479,7 @@
       </figure>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         First we find the <m>t</m>-value corresponding to the point
         <m>(1,0)</m>: we need <m>\sqrt{t} = 1</m> and <m>\ln(t) = 0</m>,
@@ -494,7 +494,7 @@
       </p>
     </solution>
 
-    <solution>
+    <solution component="sol">
       <p>
         For <m>t \gt 0</m> the magnitude of <m>\vec{r}'(t)</m> is
         <md>
@@ -587,7 +587,7 @@
       <p>(c) The direction of motion of the particle at time <m>t=1</m>.</p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         Differentiating componentwise, the velocity vector at time <m>t</m>
         is
@@ -601,7 +601,7 @@
       </p>
     </solution>
 
-    <solution>
+    <solution component="sol">
       <p>
         The speed is the magnitude of the velocity vector:
         <md>
@@ -610,7 +610,7 @@
       </p>
     </solution>
 
-    <solution>
+    <solution component="sol">
       <p>
         The direction of motion is the unit vector in the direction of the
         velocity vector:
@@ -631,7 +631,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         The tangent vector is
         <m>\vec{r}'(t) = \langle \cos(t), -\sin(t) \rangle</m>. Checking

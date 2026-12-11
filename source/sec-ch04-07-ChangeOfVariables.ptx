@@ -338,7 +338,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         <md alignment="gather">
           <mrow>\frac{\partial x}{\partial r} =\cos\theta , \quad  \frac{\partial y}{\partial r} = \sin\theta , \quad \frac{\partial x}{\partial \theta } = -r\sin\theta , \quad  \frac{\partial y}{\partial \theta } = r\cos\theta</mrow>
@@ -386,7 +386,7 @@
       <p>(d) Set up the new integral in terms of <m>u</m> and <m>v</m>.</p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         <md alignment="gather">
           <mrow>\begin{matrix} u \amp = \amp x +y \\ v \amp = \amp x -y \end{matrix} \hspace{3mm}\Rightarrow \hspace{3mm} \begin{matrix} u \amp = \amp v +y +y \\ x \amp = \amp v+y \end{matrix} \hspace{3mm}  \Rightarrow \hspace{3mm} \begin{matrix} 2y \amp = \amp u-v \\ x \amp = \amp v+y \end{matrix}  \hspace{3mm} \Rightarrow \hspace{3mm} \begin{matrix} y \amp = \amp \frac{u-v}{2} \\ x \amp = \amp v+\frac{u-v}{2} \end{matrix} \hspace{3mm}  \Rightarrow \hspace{3mm}</mrow>
@@ -395,7 +395,7 @@
       </p>
     </solution>
 
-    <solution>
+    <solution component="sol">
       <p>
         <md alignment="gather">
           <mrow>x= 0 \hspace{3mm} \Rightarrow \hspace{3mm} \frac{u+v}{2}= 0  \hspace{3mm} \Rightarrow \hspace{3mm} u +v = 0 \hspace{3mm}\Rightarrow\hspace{3mm} u = -v</mrow>
@@ -430,7 +430,7 @@
       </p>
     </solution>
 
-    <solution>
+    <solution component="sol">
       <p>
         <md>
           J(u,v ) = \left| \begin{matrix} \frac{\partial x}{\partial u} \amp  \frac{\partial y}{\partial u} \\ \frac{\partial x}{\partial v } \amp  \frac{\partial y}{\partial v } \end{matrix} \right| = \left| \begin{matrix} \frac{1}{2} \amp  \frac{1}{2} \\ \frac{1}{2 } \amp  -\frac{1}{2 } \end{matrix} \right| = \frac{1}{2} \left(-\frac{1}{2}\right) - \frac{1}{2} \cdot \frac{1}{2} = -\frac{1}{4}- \frac{1}{4} = - \frac{1}{2}
@@ -438,7 +438,7 @@
       </p>
     </solution>
 
-    <solution>
+    <solution component="sol">
       <p>
         From the substitution choice we have
         <m>56(x+y)^3(x-y)^2 = 56 u^3v^2</m>, from (b) we have the new bounds

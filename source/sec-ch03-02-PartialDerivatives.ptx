@@ -175,7 +175,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         The rate of change of <m>f</m> at the input <m>(1,1)</m> in the
         direction of the positive <m>y</m>-axis is found just like the rate
@@ -439,7 +439,7 @@
       <p>(b) <m>f_{y}</m>.</p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         Treating <m>y</m> as a constant, the term <m>e^y</m> contains no
         <m>x</m> at all, so from the point of view of <m>x</m> it is just a
@@ -458,7 +458,7 @@
       </p>
     </solution>
 
-    <solution>
+    <solution component="sol">
       <p>
         Treating <m>x</m> as a constant, both terms now depend on <m>y</m>:
         <md>
@@ -477,7 +477,7 @@
       <p>(b) <m>f_{y}</m>.</p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         Treating <m>y</m> as a constant and using the chain rule with outer
         function <m>\ln</m>:
@@ -487,7 +487,7 @@
       </p>
     </solution>
 
-    <solution>
+    <solution component="sol">
       <p>
         Treating <m>x</m> as a constant:
         <md>
@@ -523,7 +523,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         The marginal productivity of labor is the partial derivative
         <m>P_L</m> and the marginal productivity of capital is the partial
@@ -544,7 +544,7 @@
       </p>
     </solution>
 
-    <solution>
+    <solution component="sol">
       <p>
         The rate of change of <m>P</m> with respect to <m>K</m> is
         <m>P_K = L^{0.9}K^{-0.9}</m>, which for <m>L=20</m> is
@@ -555,7 +555,7 @@
       </p>
     </solution>
 
-    <solution>
+    <solution component="sol">
       <p>
         The rate of change of <m>P</m> with respect to <m>L</m> is
         <m>P_L = 9L^{-0.1}K^{0.1}</m>, which for <m>K=10</m> is
@@ -577,7 +577,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         For the first change we keep <m>y</m> fixed at 25 and increase
         <m>x</m> by <m>\Delta x = 1</m>, so we use the approximation
@@ -652,7 +652,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         We first verify that both partial derivatives exist at <m>(0,0)</m>
         using the limit definitions. Along the <m>x</m>-axis (<m>y=0</m>)
@@ -736,7 +736,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         We first compute the two first-order partial derivatives, treating
         <m>y</m> and <m>x</m> as constants respectively:

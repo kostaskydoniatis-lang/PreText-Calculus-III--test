@@ -75,7 +75,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
 
       <figure xml:id="fig-ch01-01-ex-1-1">
         <caption>
@@ -191,7 +191,7 @@
 
     </statement>
 
-    <solution>
+    <solution component="sol">
       <figure xml:id="fig-ch01-01-ex-1-2">
         <caption>
           A vector from <m>P(2,1)</m> to <m>Q(-1,0)</m> and the same vector in standard position, namely <m>\vec{v} = \langle -3, -1 \rangle</m>.
@@ -278,7 +278,7 @@
 
     </statement>
 
-    <solution>
+    <solution component="sol">
       <figure xml:id="fig-ch01-01-ex-1-3">
         <caption>
           The vector from <m>P(1,-2)</m> to <m>Q(4,2)</m> (the vector with coordinates <m>\langle 3,4\rangle</m>), in standard position, forming a right triangle with legs 3 and 4 and hypotenuse 5.
@@ -369,7 +369,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <figure xml:id="fig-ch01-01-ex-1-4">
         <caption>
          The vector <m>\vec{v}=\langle -2,-4\rangle</m>, in standard position in the third quadrant, with the angle <m>\theta</m> measured counter-clockwise from the positive <m>x</m>-axis. The angle <m>\phi</m> is the portion of <m>\theta</m> past the negative <m>x</m>-axis.
@@ -464,7 +464,7 @@
       
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         Adding and subtracting the corresponding components:
         <md alignment="gather">
@@ -580,7 +580,7 @@
       
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         Following the Triangle Rule, we first draw <m>\vec{u}</m> in standard
         position, ending at <m>(1,1)</m>. Starting at that endpoint we draw
@@ -636,7 +636,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         Multiplying each component of <m>\vec{v}</m> by 4:
         <md>
@@ -645,7 +645,7 @@
       </p>
     </solution>
 
-    <solution>
+    <solution component="sol">
       <p>
         Multiplying each component of <m>\vec{v}</m> by <m>-\frac{1}{2}</m>:
         <md>
@@ -713,7 +713,7 @@
       
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         We first graph <m>\vec{v}= \langle -1,1 \rangle</m>, which has length
         <m>|\vec{v}| = \sqrt{2}</m>. For <m>4\vec{v}</m>: since
@@ -846,7 +846,7 @@
       
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         The magnitude of <m>\vec{v}</m> is
         <m>|\vec{v}| = \sqrt{1^{2}+2^{2}}= \sqrt{5}</m>, so a unit vector in
@@ -862,7 +862,7 @@
       </p>
     </solution>
 
-    <solution>
+    <solution component="sol">
       <p>
         A vector of length 3 parallel to <m>\vec{v}</m> must point either in
         the direction of <m>\vec{v}</m> or in the direction opposite of
@@ -961,7 +961,7 @@
       
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         We place the horizontal 45 lb force along the positive <m>x</m>-axis, so
         that <m>\vec{F}_{1} = \langle 45,0 \rangle</m>. The 52 lb force then
@@ -1031,7 +1031,7 @@
       
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         The weight vector <m>\vec{w}</m> points straight down and has
         magnitude <m>|\vec{w}| = 1500</m> lb. Since the ramp makes an angle

@@ -16,6 +16,17 @@
     <target name="web" format="html" publication="publication-web.ptx">
       <stringparams html.js.extra="external/mathjax-linebreak.js" />
     </target>
+    <!-- CLAUDE 2026-12-11: the solutions book (see PreTeXt-SolutionsGating-plan-2026-12-08.md). -->
+    <!-- It builds from main-solutions.ptx, which includes only the lectures taught so far, and -->
+    <!-- with <version include="web sol"/> so the solutions tagged component="sol" are kept.    -->
+    <!-- deploy-dir puts it at /solutions/ on the site; the web target has none and so lands at -->
+    <!-- the site root.  The stringparams line is the same as the web target's.                 -->
+    <target name="solutions" format="html"
+            source="main-solutions.ptx"
+            publication="publication-solutions.ptx"
+            output-dir="solutions" deploy-dir="solutions">
+      <stringparams html.js.extra="external/mathjax-linebreak.js" />
+    </target>
     <target name="print" format="pdf" publication="publication-print.ptx" />
   </targets>
 </project>

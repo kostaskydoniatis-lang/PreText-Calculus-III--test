@@ -276,7 +276,7 @@
       <p>(c) Find all points that are irrotational.</p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         <md>
           \operatorname{Curl}\vec F = g_x - f_y = 9-x^2
@@ -284,7 +284,7 @@
       </p>
     </solution>
 
-    <solution>
+    <solution component="sol">
       <p>
         Counter-clockwise motion implies positive curl, while clockwise
         motion implies negative curl.
@@ -297,7 +297,7 @@
       </p>
     </solution>
 
-    <solution>
+    <solution component="sol">
       <p>
         Irrotational implies zero curl.
         <md>
@@ -379,7 +379,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         From previous material <m>W = \int_{C} \vec{F} \cdot \vec{T} d s</m>.
         According to the above
@@ -440,7 +440,7 @@
       </figure>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         Circulation <m>= \int_C \vec F \cdot \vec T \ ds</m>. Using the
         previous theorem, the integral can be expressed as
@@ -484,7 +484,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         By utilizing the vector field <m>\vec F = \langle 0 , x \rangle</m>
         one can calculate the line integral of this vector field over a
@@ -638,7 +638,7 @@
       <p>(c) Find a point that is not a source.</p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         <md>
           \operatorname{Div}\vec F = f_x + g_y = 2x+1 +2y +1 = 2x+2y+2
@@ -646,7 +646,7 @@
       </p>
     </solution>
 
-    <solution>
+    <solution component="sol">
       <p>
         Attractor implies <m>\operatorname{Div} \vec F \lt 0 </m> and
         repellent <m>\operatorname{Div} \vec F \gt 0</m>
@@ -659,7 +659,7 @@
       </p>
     </solution>
 
-    <solution>
+    <solution component="sol">
       <p>
         Not a source implies zero divergence.
         <md alignment="gather">
@@ -741,7 +741,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         From previous material
         <m>\text{Flux} = \int_{C} \vec{F} \cdot \vec{N} d s</m>. According
@@ -800,7 +800,7 @@
       </figure>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         Flux <m>= \int_C \vec F \cdot \vec N \ ds</m>. Using the previous
         theorem, the integral can be expressed as

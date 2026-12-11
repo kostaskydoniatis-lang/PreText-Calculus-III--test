@@ -321,7 +321,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         The mass can be calculated  by sectioning the volume into small,
         manageable shapes, usually cubes and multiplying the volume of each
@@ -377,7 +377,7 @@
       </figure>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         The coordinate plane equations are <m>z=0</m>, <m>x=0</m>, and
         <m>y=0</m>. The plane <m> x+2 y+ z=4</m> or <m>z = 4- 2y-x</m> and
@@ -445,7 +445,7 @@
       </figure>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         Since we have <m>z\geq 0</m> the shape is above the <m>xy</m>-plane.
         The intersection of the two surfaces is given by
@@ -465,7 +465,7 @@
       </p>
     </solution>
 
-    <solution>
+    <solution component="sol">
       <p>
         Using the coordinates <m>x=0</m> and <m>y=0</m> on the sphere
         <m>0^2+0^2+z^2 = 5\overset{z\geq 0}{\Rightarrow} z= \sqrt 5</m>
@@ -584,7 +584,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         Since <m>x</m> was provided as a function of <m>y</m> and <m>z</m>,
         the triple integral will be set up with the innermost integration

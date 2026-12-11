@@ -273,7 +273,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         Here <m>(a,b)=(1,1)</m> and
         <m>\vec{u}=\left\langle\frac{1}{2}, \frac{\sqrt{3}}{2}\right\rangle</m>,
@@ -328,7 +328,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         The direction vector <m>\langle 1,1\rangle</m> is not a unit vector,
         since its length is <m>\sqrt{1^2+1^2}=\sqrt{2}</m>. Dividing by its
@@ -387,7 +387,7 @@
       <p>(c) Make <m>D_{\vec{u}} f(a, b)=0</m>.</p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         From the remark,
         <m>D_{\vec{u}} f(a, b)=|\nabla f(a, b)| \cos (\theta)</m>, where
@@ -528,7 +528,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         The partial derivatives of <m>z=\sqrt{9-x^{2}-y^{2}}</m> are
         <md>
@@ -552,7 +552,7 @@
       </p>
     </solution>
 
-    <solution>
+    <solution component="sol">
       <p>
         (b) To minimize the rate of change we must move in the direction
         opposite of <m>\nabla z(2,1)</m>, that is
@@ -609,7 +609,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         (a) The vector
         <m>\vec{u}=\left\langle\frac{5}{13}, \frac{12}{13}\right\rangle</m>
@@ -657,7 +657,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         Just as in 3 dimensions, the rate of change is maximized when we
         move in the direction of the gradient vector. Since

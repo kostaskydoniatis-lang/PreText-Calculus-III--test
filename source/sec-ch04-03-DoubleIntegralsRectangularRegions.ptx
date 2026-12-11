@@ -319,7 +319,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         The region <m>R</m> is the rectangle <m>0\leq x\leq 1</m>,
         <m>0\leq y\leq 2</m>, so we evaluate the double integral as an
@@ -401,7 +401,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         This is the same integral as in
         <xref ref="example-ch04-03-ex-16-1"/>; by Fubini's Theorem we may
@@ -464,7 +464,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         Integrating in the given order would require
         <m>\int_0^1 \sin(e^y)\, dy</m>, which has no elementary

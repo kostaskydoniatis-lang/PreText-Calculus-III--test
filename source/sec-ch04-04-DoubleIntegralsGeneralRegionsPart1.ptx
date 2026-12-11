@@ -248,7 +248,7 @@
       </figure>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         At <m>x=1</m> the region <m>R</m> has <m>y</m> ranging from the
         lower bound <m>y=\frac{1}{2}x</m> to the upper bound <m>y=x</m>.
@@ -359,7 +359,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         First we find where the two curves intersect to determine the
         <m>x</m>-bounds. Setting <m>\sqrt{x} = x^2</m> gives <m>x = x^4</m>,
@@ -419,7 +419,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         The three boundary lines <m>y=0</m>, <m>y=x</m>, and <m>x=1</m> meet
         at <m>(0,0)</m>, <m>(1,0)</m>, and <m>(1,1)</m>. For a fixed
@@ -541,7 +541,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         The triangle has vertices <m>(0,0)</m>, <m>(1,0)</m>, and
         <m>(1,1)</m>. For a fixed <m>y\in[0,1]</m> a horizontal line enters
@@ -614,7 +614,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         We first find the intersection points of the three boundary curves.
         Setting <m>\frac{3}{2}\sqrt{x}=x-1</m> and letting <m>u=\sqrt{x}</m>
@@ -658,7 +658,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         The exponential <m>y=2^x</m> passes through <m>(0,1)</m> and the
         line <m>y=4-2x</m> has <m>y</m>-intercept <m>(0,4)</m> and meets the
@@ -716,7 +716,7 @@
       </figure>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         We first find the intersection points of the three boundary curves.
         Setting <m>\frac{3}{2}\sqrt{x}=x-1</m> and letting <m>u=\sqrt{x}</m>

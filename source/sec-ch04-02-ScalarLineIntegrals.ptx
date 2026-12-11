@@ -369,7 +369,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         For <m>\vec{r}(t) = \langle \cos t, \sin t\rangle</m> we have
         <m>x(t)=\cos t</m> and <m>y(t)=\sin t</m>, so
@@ -432,7 +432,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         The line segment from <m>P=(2,0)</m> to <m>Q=(0,1)</m> can be
         parametrized as
@@ -495,7 +495,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         For <m>\vec{r}(t) = \langle -4t^2+2, 2t^2\rangle</m> we have
         <m>x(t)=2-4t^2</m> and <m>y(t)=2t^2</m>; at <m>t=0</m> this gives

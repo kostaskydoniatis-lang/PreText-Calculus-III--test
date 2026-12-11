@@ -138,7 +138,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         <md>
           \left. \begin{matrix} \varphi_x = 3 x^2\\ \varphi_y  = 2+2y \end{matrix} \right\} \Rightarrow \nabla \varphi (x,y) =  \langle 3x^2 , 2+2y \rangle = \vec F
@@ -219,7 +219,7 @@
       <p>(b) <m>\vec{F}=\langle yz+y, xz+x,xy+x+y\rangle</m>.</p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         <md alignment="gather">
           <mrow>f(x,y)= 3x^2+2xy+y^2 , \ g(x,y) = x^2+2xy+1</mrow>
@@ -229,7 +229,7 @@
       </p>
     </solution>
 
-    <solution>
+    <solution component="sol">
       <p>
         <md alignment="gather">
           <mrow>f(x,y,z)=  yz+y , \ g(x,y,z) = xz+x, \ h(x,y,z) =  xy+x+y</mrow>
@@ -257,7 +257,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         A potential function <m>\varphi</m> would satisfy
         <m>\nabla \varphi = \vec F</m> and that would imply that
@@ -287,7 +287,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         A potential function <m>\varphi</m> would satisfy
         <m>\nabla \varphi = \vec F</m> and that would imply that
@@ -388,7 +388,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         All the components of the vector field are polynomials defined on
         the entire <m>xy</m>-plane. Hence one can apply the aforementioned
@@ -399,7 +399,7 @@
       </p>
     </solution>
 
-    <solution>
+    <solution component="sol">
       <p>
         <md alignment="gather">
           <mrow>\vec r(t)=\langle 0,0 \rangle + t \langle 1,1 \rangle = \langle t,t \rangle, \ 0\leq t \leq 1, \ \vec r'(t) = \langle 1,1 \rangle</mrow>
@@ -409,7 +409,7 @@
       </p>
     </solution>
 
-    <solution>
+    <solution component="sol">
       <p>
         From the fact that <m>\vec F</m> is conservative we have path
         independence and hence the answer is the same as part (b)
@@ -476,7 +476,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         <md alignment="gather">
           <mrow>\varphi_x = xy^2, \ \varphi_y = x^2y+1 \Rightarrow \nabla \varphi = \vec F</mrow>
@@ -513,7 +513,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         Assume that a SCPS curve <m>C</m> has <m>n</m> smooth pieces,
         <m>C_1</m> from point <m>P_1</m> to point <m>P_2</m>, <m>C_2</m>
@@ -547,7 +547,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         The unit circle is a SCPS curve. Notice that <m>\vec F</m> is
         conservative since <m>\varphi (x,y) = xy</m> is a potential function
@@ -584,7 +584,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         Indeed
         <md alignment="gather">

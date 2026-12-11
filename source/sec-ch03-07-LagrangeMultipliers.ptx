@@ -243,7 +243,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         To write the constraint in the form <m>g(x,y)=0</m> we move
         everything to one side of the equation. Subtracting <m>1</m> from
@@ -342,7 +342,7 @@
       </figure>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         A curve is smooth when it is differentiable everywhere: it has no
         sharp corners and it does not intersect itself. The circle
@@ -388,7 +388,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         We first write the constraint in the form <m>g(x,y)=0</m>: from
         <m>y=2x</m> we get <m>g(x,y) = y - 2x = 0</m>. The gradients are
@@ -470,7 +470,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         We write the constraint as <m>g(x,y) = x^{2}+y^{2}-1 = 0</m>. The
         gradients are
@@ -505,7 +505,7 @@
       </p>
     </solution>
 
-    <solution>
+    <solution component="sol">
       <p>
         It remains to evaluate <m>f</m> at the two candidates found in
         <xref ref="example-ch03-07-ex-13-5"/>:
@@ -668,7 +668,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         The region <m>R</m> consists of the ellipse <m>x^{2}+4y^{2}=1</m>
         (the boundary) together with its interior, so it is a region
@@ -700,7 +700,7 @@
       </p>
     </solution>
 
-    <solution>
+    <solution component="sol">
       <p>
         <alert>Boundary.</alert> We write the constraint as
         <m>g(x,y) = x^{2}+4y^{2}-1 = 0</m>, with
@@ -738,7 +738,7 @@
       </p>
     </solution>
 
-    <solution>
+    <solution component="sol">
       <p>
         We now evaluate <m>f</m> at the interior candidate and at all of the
         boundary candidates:
@@ -811,7 +811,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         We write the constraint as <m>g(x,y,z) = x+y+z-1 = 0</m>. The
         gradients are <m>\nabla f = \langle 2x, 2y, 2z \rangle</m> and
@@ -867,7 +867,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         The total cost of <m>x</m> units of labour and <m>y</m> units of
         capital is <m>40x+50y</m> dollars, so the budgetary constraint is
@@ -900,7 +900,7 @@
       </p>
     </solution>
 
-    <solution>
+    <solution component="sol">
       <p>
         Substituting <m>y = \frac{44}{45}x</m> into the budgetary
         constraint:

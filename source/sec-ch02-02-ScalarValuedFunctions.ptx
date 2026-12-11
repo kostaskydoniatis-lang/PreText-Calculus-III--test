@@ -277,7 +277,7 @@
       </figure>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         A point <m>(x_0, y_0, z_0)</m> lies on the graph of <m>f</m> exactly
         when <m>z_0 = f(x_0, y_0)</m>. For the first point:
@@ -362,7 +362,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         Any pair <m>(x,y)</m> can be plugged into <m>4x+y-1</m>, so
         <m>\operatorname{dom}(f) = \mathbb{R}^2</m>, the entire
@@ -372,7 +372,7 @@
       </p>
     </solution>
 
-    <solution>
+    <solution component="sol">
       <p>
         Again any pair can be plugged in, so
         <m>\operatorname{dom}(f) = \mathbb{R}^2</m>. Since
@@ -383,7 +383,7 @@
       </p>
     </solution>
 
-    <solution>
+    <solution component="sol">
       <p>
         Here we need the expression under the square root to be
         non-negative:
@@ -565,7 +565,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         To find an equation for the plane we need a point in the plane (we
         have three) and a normal vector, which we get as the cross product of
@@ -648,7 +648,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         The normal vectors are <m>\vec{n}_1 = \langle 3,2,1 \rangle</m> and
         <m>\vec{n}_2 = \langle -3,4,6 \rangle</m>, and we answer the question
@@ -677,7 +677,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         The normal vectors are <m>\vec{n}_1 = \langle 3,2,1 \rangle</m> and
         <m>\vec{n}_2 = \langle 1,1,1 \rangle</m>, which are not scalar
@@ -861,7 +861,7 @@
       </figure>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         The level curve is defined by the equation
         <m>1 = \sqrt{2x^2+2y^2}</m>. Squaring both sides:
@@ -917,7 +917,7 @@
       </figure>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         Substituting <m>y=1</m> into the equation of the surface:
         <md>
@@ -1039,7 +1039,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         Setting <m>z=c</m> for a constant <m>c</m>, the level curves are
         given by
@@ -1078,7 +1078,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         The level surface is defined by the equation
         <md>
@@ -1166,14 +1166,14 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         Since <m>z</m> is by itself on one side of the equation, <m>z</m> is
         given explicitly as a function of <m>x</m> and <m>y</m>.
       </p>
     </solution>
 
-    <solution>
+    <solution component="sol">
       <p>
         Here <m>z</m> appears on both sides of the equation and is not by
         itself, so <m>z</m> is given implicitly. Solving for <m>z</m>:
@@ -1184,7 +1184,7 @@
       </p>
     </solution>
 
-    <solution>
+    <solution component="sol">
       <p>
         Again <m>z</m> is given implicitly. Attempting to solve for
         <m>z</m>:

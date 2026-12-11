@@ -500,7 +500,7 @@
       </figure>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         Using <m>\rho^{2}=x^{2}+y^{2}+z^{2}</m> the function
         <m>f(x,y,z) =  x^2+y^2+z^2</m> transforms to
@@ -558,7 +558,7 @@
       </figure>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         Using <m>r^{2}=x^{2}+y^{2}</m> the function
         <m>f(x,y,z) =  2z(x^2+y^2)</m> transforms to
@@ -625,7 +625,7 @@
       <p>Let <m>u=\rho, v=\varphi</m>, and <m>w=\theta</m>. Compute the Jacobian <m>J(\rho, \varphi, \theta)</m>.</p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         <md alignment="gather">
           <mrow>J(\rho, \varphi, \theta)  =\left|\begin{array}{ccc} \sin (\varphi) \cos (\theta) \amp \rho \cos (\varphi) \cos (\theta) \amp -\rho \sin (\varphi) \sin (\theta)  \\ \sin (\varphi) \sin (\theta) \amp \rho\cos (\varphi) \sin (\theta) \amp \rho \sin (\varphi) \cos (\theta)  \\ \cos (\varphi) \amp -\rho \sin (\varphi) \amp 0 \end{array}\right| =</mrow>
@@ -639,7 +639,7 @@
       </p>
     </solution>
 
-    <solution>
+    <solution component="sol">
       <p>
         Since <m>0 \leq \varphi \leq \pi, \sin (\varphi) \geq 0</m>. It
         follows that
@@ -660,7 +660,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         Using <m>\rho^{2}=x^{2}+y^{2}+z^{2}</m> the sphere
         <m>x^2+y^2+z^2=4</m> transforms to
@@ -729,7 +729,7 @@
       </figure>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         Using <m>\rho^{2}=x^{2}+y^{2}+z^{2}</m> the sphere
         <m>x^2+y^2+z^2\leq 1</m> transforms to <m>\rho\leq 1 </m>
@@ -794,7 +794,7 @@
       </figure>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         Using <m>\rho^{2}=x^{2}+y^{2}+z^{2}</m> the sphere
         <m>x^2+y^2+z^2=a^2</m> transforms to
@@ -843,7 +843,7 @@
       </figure>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         Using <m>x=\rho\sin\varphi\cos\theta</m> and
         <m>y=\rho\sin\varphi\sin\theta</m>, the cylinder <m>x^2+y^2=1</m>
@@ -906,7 +906,7 @@
       </figure>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         Using <m>r^{2}=x^{2}+y^{2}</m> the paraboloid
         <m>z= 4-(x^2+y^2)</m> transforms to <m>z=4-r^2 </m>. For the

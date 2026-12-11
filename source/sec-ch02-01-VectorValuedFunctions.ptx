@@ -248,7 +248,7 @@
       </figure>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         The domain of <m>\vec{r}(t)</m> is the intersection of the domains of
         its three components. Each of <m>\cos(t)</m>, <m>\sin(t)</m>, and
@@ -269,7 +269,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         The domain of <m>\vec{r}(t)</m> is the intersection of the domains of
         its two components. The first, <m>\sqrt t</m>, is defined for
@@ -352,7 +352,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         The function
         <md>
@@ -387,7 +387,7 @@
       </figure>
     </solution>
 
-    <solution>
+    <solution component="sol">
       <p>
         Letting <m>x=t</m>, the point on the graph above <m>x</m> is
         <m>(t, t^2-1)</m>, so
@@ -446,7 +446,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         To trace the graph from right to left we need the <m>x</m>-coordinate
         to decrease as <m>t</m> increases and there are multiple options to
@@ -644,7 +644,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         Using <m>P(1,2,3)</m> as the point on the line and
         <m>\vec{v}=\langle 3,2,1 \rangle</m> as the direction vector, the
@@ -704,7 +704,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         The direction vectors are <m>\vec{v}_1 = \langle 1,2,3 \rangle</m>
         for the first line and <m>\vec{v}_2 = \langle 3,2,1 \rangle</m> for

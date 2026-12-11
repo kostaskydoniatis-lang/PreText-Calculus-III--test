@@ -394,7 +394,7 @@
       <p>(b) <m>f(x, y)=e^{y}-y e^{x}</m>.</p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         Both partial derivatives exist at every point of
         <m>\mathbb{R}^2</m>, so the critical points come from solving
@@ -414,7 +414,7 @@
       </p>
     </solution>
 
-    <solution>
+    <solution component="sol">
       <p>
         Both partial derivatives exist at every point of
         <m>\mathbb{R}^2</m>:
@@ -440,7 +440,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         We have <m>f(0,0)=0</m>, and since squares are never negative,
         <m>f(x,y) = x^2+y^2 \geq 0 = f(0,0)</m> for every point <m>(x,y)</m>
@@ -527,7 +527,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         We have <m>f(0,0)=0</m>. Consider any open circle of radius
         <m>r \gt 0</m> centered at <m>(0,0)</m>. Moving away from the origin
@@ -608,7 +608,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         Both partial derivatives exist at every point of
         <m>\mathbb{R}^2</m>, so we solve <m>f_x=0</m> and <m>f_y=0</m>

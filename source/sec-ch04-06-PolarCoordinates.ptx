@@ -142,7 +142,7 @@
       <p>(b) <m>(3,-4)</m></p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         The circle, centred at the origin, that passes through the point
         <m>(x,y)= (2,0)</m>, has radius 2. Also, since the point is on the
@@ -151,7 +151,7 @@
       </p>
     </solution>
 
-    <solution>
+    <solution component="sol">
       <p>
         The circle, centred at the origin, that passes through the point
         <m>(x,y)= (3,-4)</m>, has radius 5, as much as the distance of that
@@ -219,7 +219,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         The disk can be expressed as <m>x^2+y^2\leq 4 </m>. This gives us
         the bounds <m>-\sqrt{4-x^2}\leq y \leq \sqrt{4-x^2}</m> and
@@ -337,7 +337,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         The disk can now be expressed as <m>r^2\leq 4 </m> and since we
         insist on a positive value for <m>r</m>, <m>0\leq r \leq 2</m>. Since
@@ -391,7 +391,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         From <m>x=r\cos\theta</m> and <m>y=r\sin\theta</m> we see that
         <m>f(r,\theta ) = 2 - \sqrt{9r^2\cos^2\theta +9r^2\sin^2\theta}</m>
@@ -453,7 +453,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         Let <m>f(x,y)=12-2x^{2}-2y^{2}</m> and <m>g(x,y)= x^{2}+y^{2}</m>.
         They intersect at
@@ -588,7 +588,7 @@
       </figure>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         From <m>x=r\cos\theta</m> and <m>y=r\sin\theta</m> we see that
         <m>x^2+y^2=1</m> we obtain <m>r=1</m>. Also <m>y=\frac{1}{2}</m>
@@ -664,7 +664,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         Since we want outside the circle <m>r=2</m> we immediately have the
         lower bound for <m>r</m> being 2. Since we want inside the circle
@@ -740,7 +740,7 @@
       </figure>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         The problem here arises from the fact that there is not a
         single integral in the order of integration <m>drd\theta</m> that can
@@ -774,7 +774,7 @@
       </p>
     </solution>
 
-    <solution>
+    <solution component="sol">
       <p>
         Between <m>-\frac{\pi}{2}</m> and <m>-\frac{\pi}{3}</m> the points
         of the circle <m>r =4</m> are closer to the origin

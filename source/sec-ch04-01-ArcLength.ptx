@@ -112,7 +112,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         By the definition of integrability of curves, we integrate
         component-wise. For the first component:
@@ -247,7 +247,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         By the definition of the displacement vector, we integrate
         <m>\vec{r}'(t)</m> component-wise:
@@ -493,7 +493,7 @@
       </figure>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         The length of the glider's path is the arc length of
         <m>\vec{r}(t)</m> from <m>t=0</m> to <m>t=2\pi</m>. First we
@@ -582,7 +582,7 @@
       </figure>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         First we find the two endpoints. At <m>t=\frac{\pi}{2}</m>:
         <md>
@@ -603,7 +603,7 @@
       </p>
     </solution>
 
-    <solution>
+    <solution component="sol">
       <p>
         For the length of the curve we differentiate, using the chain rule
         on the second component:

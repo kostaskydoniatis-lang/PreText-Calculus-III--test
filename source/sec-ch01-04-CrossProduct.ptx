@@ -245,7 +245,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         In each of the figures (a)<ndash/>(d) above, both vectors lie in the
         <m>xy</m>-plane, so <m>\vec{u} \times \vec{v}</m> points either in the
@@ -354,7 +354,7 @@
       </figure>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         From the figure, <m>\vec{u} = \langle 0,2,0 \rangle</m> lies on the
         positive <m>y</m>-axis and <m>\vec{v} = \langle 0,0,4 \rangle</m> lies
@@ -366,7 +366,7 @@
       </p>
     </solution>
 
-    <solution>
+    <solution component="sol">
       <p>
         The angle between the positive <m>y</m>-axis and the positive
         <m>z</m>-axis is <m>\theta = \frac{\pi}{2}</m>, so
@@ -376,7 +376,7 @@
       </p>
     </solution>
 
-    <solution>
+    <solution component="sol">
       <p>
         Combining the two previous parts, <m>\vec{u} \times \vec{v}</m> is
         the vector of length 8 pointing in the positive <m>x</m>-direction:
@@ -414,7 +414,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         Using the computational definition:
         <md alignment="gather">
@@ -454,7 +454,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         We compute the cross product:
         <md alignment="gather">
@@ -488,7 +488,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         Suppose there were a scalar <m>c</m> such that
         <m>c\vec{u} = \vec{v}</m>. Comparing components:
@@ -560,7 +560,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         The triangle is half of the parallelogram defined by the vectors
         <m>\vec{AB}</m> and <m>\vec{AC}</m>, so its area is

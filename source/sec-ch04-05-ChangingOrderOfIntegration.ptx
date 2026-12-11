@@ -125,7 +125,7 @@
       <p>(c) Evaluate the double integral.</p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         The bounds <m>-1\leq x \leq 1</m> and <m>x^2\leq y \leq 2-x^2</m>
         describe the region between the upward-opening parabola
@@ -158,7 +158,7 @@
       <!--\includegraphics[max width=0.5\textwidth, center]{2025_10_25_a794e0d5148c83ceb0d0g-2}-->
     </solution>
 
-    <solution>
+    <solution component="sol">
       <p>
         To integrate in the order <m>dx\,dy</m>, we need to express
         <m>x</m> as a function of <m>y</m>. From the two parabolas:
@@ -177,7 +177,7 @@
       </p>
     </solution>
 
-    <solution>
+    <solution component="sol">
       <p>
         Evaluating using the original order is more straightforward here.
         <md alignment="gather">
@@ -203,7 +203,7 @@
       <p>(c) Evaluate the double integral.</p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         The bounds <m>-1\leq x\leq 0</m> and <m>x\leq y\leq -x^2</m>
         describe the region above the line <m>y=x</m> and below the
@@ -235,7 +235,7 @@
       <!--\includegraphics[max width=0.5\textwidth, center]{2025_10_25_a794e0d5148c83ceb0d0g-3}-->
     </solution>
 
-    <solution>
+    <solution component="sol">
       <p>
         To integrate in the order <m>dx\,dy</m>, we express <m>x</m> as a
         function of <m>y</m>. From <m>y=-x^2</m> we get <m>x=-\sqrt{-y}</m>
@@ -253,7 +253,7 @@
       </p>
     </solution>
 
-    <solution>
+    <solution component="sol">
       <p>
         Evaluating using the original order is more straightforward here.
         <md alignment="gather">
@@ -324,7 +324,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         First we determine which surface is on top. The region of
         integration <m>R</m> is the part of the unit disk
@@ -367,7 +367,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         Recall that <m>\iint_R f(x,y)\, dA</m> gives the net volume of the
         solid bounded by the surface <m>z=f(x,y)</m> and the

@@ -205,7 +205,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
           
        <p>
         The <m>xz</m>-plane is defined by the equation <m>y=0</m>, and any
@@ -353,7 +353,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         Working from the inside out, we first compute the vector
         <m>\vec{v}-2\vec{u}</m> coordinate-wise:
@@ -471,7 +471,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         The magnitude of <m>\vec{v}</m> is
         <m>|\vec{v}| = \sqrt{1^{2}+2^{2}+1^{2}} = \sqrt{6}</m>, so a unit
@@ -482,7 +482,7 @@
       </p>
     </solution>
 
-    <solution>
+    <solution component="sol">
       <p>
         A vector of length 3 parallel to <m>\vec{v}</m> points either in
         the direction of <m>\vec{v}</m> or in the direction opposite of
@@ -565,7 +565,7 @@
       </p>
     </statement>
 
-    <solution>
+    <solution component="sol">
       <p>
         Writing each scaled coordinate vector in component form and adding
         coordinate-wise:
