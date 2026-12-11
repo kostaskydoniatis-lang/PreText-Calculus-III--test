@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<!-- CLAUDE 2026-09-17: chapter 5, lecture-notes files 23-26 on your instruction. The     -->
+<!-- CLAUDE 2026-09-17: chapter 5, lecture-notes files 23-26 on your instruction (files  -->
+<!-- 25 and 26 were merged into one on 2026-12-08, so it is 23-25 now). The            -->
 <!-- chapter title and the one-sentence introduction are Claude's wording; edit freely.  -->
 <!-- To undo: delete this file and its xi:include line in main.ptx.                       -->
 
@@ -14,6 +15,12 @@
   <!-- include sections -->
   <xi:include href="sec-ch05-01-VectorFieldsAndLineIntegrals.ptx" />
   <xi:include href="sec-ch05-02-FundamentalTheoremOfLineIntegrals.ptx" />
-  <xi:include href="sec-ch05-03-GreensTheoremCurl.ptx" />
-  <xi:include href="sec-ch05-04-GreensTheoremDivergence.ptx" />
+  <!-- CLAUDE 2026-12-08: sections 5.3 (curl) and 5.4 (divergence) were merged into one -->
+  <!-- section, mirroring the merge of lecture files 25 and 26 into                     -->
+  <!-- "25. Green s Theorem_ Curl and Divergence - Solutions.tex" the same day. The two -->
+  <!-- pre-merge files are still in source/ as sec-ch05-03-GreensTheoremCurl-Legacy.ptx -->
+  <!-- and sec-ch05-04-GreensTheoremDivergence-Legacy.ptx; they are included nowhere,   -->
+  <!-- so do not edit them. To undo: restore the two xi:include lines below and drop    -->
+  <!-- the merged file.                                                                 -->
+  <xi:include href="sec-ch05-03-GreensTheoremCurlAndDivergence.ptx" />
 </chapter>

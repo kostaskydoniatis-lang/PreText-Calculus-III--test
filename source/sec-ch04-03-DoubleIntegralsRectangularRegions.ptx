@@ -55,6 +55,9 @@
      [2026-11-03: fixed in source and .tex (lecture-notes audit Section D): D14 / PT
      C16: "setup" (2x), comma after A(y) removed.]
      [2026-11-03: fixed in source and .tex (lecture-notes audit E1): OpenStax citations now read "From OpenStax, Calculus Volume 3, Section N".]
+     [2026-11-16: new final remark (separable integrand over a constant rectangle)
+     added to the .tex and carried here; its display keeps its period inside the
+     <md>, unlike the older displays in this file.]
 -->
 
 <section xml:id="sec-ch04-03-DoubleIntegralsRectangularRegions" xmlns:xi="http://www.w3.org/2001/XInclude">
@@ -485,5 +488,20 @@
       </p>
     </solution>
   </example>
+
+  <remark>
+    <p>
+      Suppose the bounds of integration are constant and the integrand can be
+      written as a product of a function of <m>x</m> alone and a function of
+      <m>y</m> alone. Then the double integral is the product of two single
+      integrals. That is, if <m>a,b,c,d</m> are constants and
+      <m>f(x,y)=g(x)\cdot h(y)</m>, then
+      <md>
+        \int_a^b\int_c^d f(x,y) \, d y \, d x = \int_a^b\int_c^d g(x)\cdot h(y) \, d y \, d x = \left(\int_a^b g(x) \, d x \right)\cdot \left(\int_c^d h(y) \, d y \right).
+      </md>
+      This works because <m>g(x)</m> is constant with respect to <m>y</m>, so
+      it factors out of the inner integral.
+    </p>
+  </remark>
 
 </section>

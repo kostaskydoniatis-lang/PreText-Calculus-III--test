@@ -88,6 +88,17 @@
      double integral in polar coordinates" (user's wording); D28 "less than or equal
      to" in the alt texts.]
      [2026-11-03: fixed in source and .tex (lecture-notes audit E1, E11): OpenStax citations now read "From OpenStax, Calculus Volume 3, Section N"; integrands that are sums or differences are now parenthesised before the differential.]
+     [2026-11-20: verification pass on Definition 22.1 and Examples 22.3, 22.8 (user
+     request). The mathematics checked out in all three (both cofactor expansions in
+     the definition, every minor and simplification in 22.3, and 22.8's polar
+     conversion, bounds and final integral). Fixed in source and both .tex: the
+     definition's closing sentence had the direction of the Jacobian reversed and now
+     reads "volume around a point (u, v, w) changes as we move to xyz-space"; in 22.8's
+     solution the stray "the" before theta is gone, "sub-interval" is now
+     "subinterval"/"proper subinterval", and the theta-range is written as the closed
+     interval [-pi/2, pi/2] to agree with the final integral's limits. In the .tex only:
+     Example 22.3's statement now reads "the change of variables to spherical
+     coordinates" (the .ptx statement is worded differently and needed nothing).]
 -->
 
 <section xml:id="sec-ch04-09-TripleIntegralsCylindricalSpherical" xmlns:xi="http://www.w3.org/2001/XInclude">
@@ -603,8 +614,8 @@
           <mrow>\amp =z_{u}\left(x_{v} y_{w}-x_{w} y_{v}\right)-z_{v}\left(x_{u} y_{w}-x_{w} y_{u}\right)+z_{w}\left(x_{u} y_{v}-x_{v} y_{u}\right)</mrow>
         </md>
         is the Jacobian of the transformation <m>T</m> which measures how
-        volume around a point <m>(x, y, z)</m> changes as we move to
-        <m>u v w</m>-space.
+        volume around a point <m>(u, v, w)</m> changes as we move to
+        <m>x y z</m>-space.
       </p>
     </statement>
   </definition>
@@ -901,7 +912,7 @@
         <m>z= 4-(x^2+y^2)</m> transforms to <m>z=4-r^2 </m>. For the
         cylinder <m>(x-1)^{2}+y^{2}=1</m>, notice that it lies above the
         first and fourth quadrants; hence <m>\theta</m> must be on a
-        sub-interval of <m>(-\frac{\pi}{2},\frac{\pi}{2})</m>. Utilizing
+        subinterval of <m>\left[-\frac{\pi}{2},\frac{\pi}{2}\right]</m>. Utilizing
         <m>x=r\cos\theta</m> and <m>y=r\sin\theta</m>, one has
         <md alignment="gather">
           <mrow>(x-1)^2+y^2= 1 \Rightarrow (r\cos\theta - 1)^2+r^2\sin^2\theta = 1 \Rightarrow r^2\cos^2\theta -2r\cos\theta +1 +r^2\sin^2\theta = 1 \Rightarrow</mrow>
@@ -910,8 +921,8 @@
         For the range of <m>\theta</m> mentioned above,
         <m>r=2\cos\theta \geq 0</m> and hence one has the lower and upper
         bound for <m>r</m> as <m>0</m> and <m>2\cos\theta</m> respectively.
-        Lastly, to verify that the <m>\theta</m> ranges over
-        <m>(-\frac{\pi}{2},\frac{\pi}{2})</m> and not a subinterval, observe
+        Lastly, to verify that <m>\theta</m> ranges over
+        <m>\left[-\frac{\pi}{2},\frac{\pi}{2}\right]</m> and not a proper subinterval, observe
         that the second coordinate of the points of this circle <m>y_c</m>
         satisfies <m>y_c = r \sin\theta = 2\cos\theta\sin\theta</m>. In this
         expression for <m>\theta = -\frac{\pi}{2}</m> the coordinate is 0,
