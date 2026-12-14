@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<section xml:id="sec-ch01-01-Vectors2DIntroduction" xmlns:xi="http://www.w3.org/2001/XInclude">
+<!-- CLAUDE 2026-12-14: xml:id renamed from "sec-ch01-01-Vectors2DIntroduction" to match the -->
+<!-- filename, like the other 24 sections (PreTeXt audit item E18).  The id is the page name, -->
+<!-- so the page is now sec-ch01-01-VectorsIn2D.html and the old URL no longer exists.        -->
+<!-- No xref anywhere pointed at the old id.                                                  -->
+<section xml:id="sec-ch01-01-VectorsIn2D" xmlns:xi="http://www.w3.org/2001/XInclude">
 
   <title>Vectors in 2D</title>
 
