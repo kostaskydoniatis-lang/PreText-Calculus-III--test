@@ -13,13 +13,16 @@
     <!-- CLAUDE 2026-09-15: html.js.extra loads assets/mathjax-linebreak.js  -->
     <!-- (copied to external/ by the build), which turns on MathJax's        -->
     <!-- automatic line breaking so wide display math wraps inside its box. -->
+    <!-- CLAUDE 2026-12-14: html.css.extra loads assets/prefigure-darkmode.css (also copied to -->
+    <!-- external/), which keeps PreFigure diagrams' uncoloured labels (axis numbers, x/y,     -->
+    <!-- point names) black in dark mode; without it they turn white on the white image.      -->
     <!-- CLAUDE 2026-12-11 (review): deploy-dir="." is REQUIRED now that the solutions target  -->
     <!-- has a deploy-dir.  Once any target has one, the CLI deploys ONLY targets that have one -->
     <!-- (the CI build of "deploy targets" builds only those), so without it a CI deploy would -->
     <!-- publish /solutions/ and drop this book from the site root.  "." stages it at the root. -->
     <!-- The root index.html then comes from site/index.html (see the comment in that file).   -->
     <target name="web" format="html" publication="publication-web.ptx" deploy-dir=".">
-      <stringparams html.js.extra="external/mathjax-linebreak.js" />
+      <stringparams html.js.extra="external/mathjax-linebreak.js" html.css.extra="external/prefigure-darkmode.css" />
     </target>
     <!-- CLAUDE 2026-12-11: the solutions book (see PreTeXt-SolutionsGating-plan-2026-12-08.md). -->
     <!-- It builds from main-solutions.ptx, which includes only the lectures taught so far, and -->
@@ -30,7 +33,7 @@
             source="main-solutions.ptx"
             publication="publication-solutions.ptx"
             output-dir="solutions" deploy-dir="solutions">
-      <stringparams html.js.extra="external/mathjax-linebreak.js" />
+      <stringparams html.js.extra="external/mathjax-linebreak.js" html.css.extra="external/prefigure-darkmode.css" />
     </target>
     <target name="print" format="pdf" publication="publication-print.ptx" />
   </targets>

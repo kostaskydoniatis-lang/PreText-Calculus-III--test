@@ -1,5 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
+<!-- CLAUDE 2026-12-14: GeoGebra.  The point (6, 4.5, 8), Example 2.1's plane y = 9 (was a PENDING Desmos placeholder) and the vector <2,5,3> were CalcPlot3D interactives and are now GeoGebra
+     3D applets, approved by the user from a side-by-side review (Claude's Domain/GeoGebra-ch1-proposal-2026-12-14/,
+     notes §13).  The point and the tip of <2,5,3> can be dragged; their labels show live coordinates. Example 2.1 adds a faint xz-plane.
+     Each applet loads a SAVED STATE, assets/geogebra/<name>.ggb, through the slate's source attribute; it is
+     not built from API commands, because GeoGebra's reset icon returns to the state the applet started from,
+     which would be empty.  To change a figure: open the .ggb in GeoGebra, edit, save over it.  Every object is
+     fixed except the draggable points; a hidden text 'altText3D' is the screen-reader description.  The
+     <static> images are unchanged and remain the print/PDF fallback. -->
+
 <section xml:id="sec-ch01-02-VectorsIn3D" xmlns:xi="http://www.w3.org/2001/XInclude">
 
   <title>Vectors in 3D</title>
@@ -130,13 +139,14 @@
   <figure xml:id="fig-ch01-02-point-6-4-5-8">
     <caption>The point <m>(6, 4.5, 8)</m> plotted in <m>xyz</m>-space.</caption>
     <!-- CLAUDE 2026-09-06: long-form CalcPlot3D scene supplied by Kostas (replaces the compressed c~ string). -->
-    <interactive xml:id="interactive-ch01-02-point-6-4-5-8" variant="minimal" width="90%" aspect="3:2"
-    calcplot3d="type=text;text=(6%2C4.5%2C8);visible=true;point=(6,4.5,8);color=rgb(51,34,136);font=Times%20New%20Roman;fontsize=14pt;bold=true;italic=false;fontmath=true;align=Lower-right&amp;type=vector;vector=%3C6,%200,%200%3E;label=v-%3E_%7B10%7D;showlabel=false;labelposition=end;visible=true;color=rgb(204,102,119);size=4.9;initialpt=(0,0,0);dashed=false&amp;type=vector;vector=%3C0,%204.5,%200%3E;label=v-%3E_%7B11%7D;showlabel=false;labelposition=end;visible=true;color=rgb(136,205,238);size=2;initialpt=(6,0,0);dashed=false&amp;type=vector;vector=%3C0,%200,%208%3E;label=v-%3E_%7B12%7D;showlabel=false;labelposition=end;visible=true;color=rgb(51,34,136);size=2;initialpt=(6,4.5,0);dashed=false&amp;type=window;showfunnot=true;hsrmode=0;nomidpts=false;anaglyph=-1;center=32.945564141853275,19.021130325903066,12.360679774997898,1;focus=0,0,0,1;up=0,0,2,1;transparent=false;alpha=140;twoviews=false;unlinkviews=false;axisextension=0.7;shownormals=false;shownormalsatpts=false;xaxislabel=x;yaxislabel=y;zaxislabel=z;edgeson=true;faceson=true;showbox=true;showaxes=true;showticks=true;perspective=true;centerxpercent=0.5;centerypercent=0.5;rotationsteps=30;autospin=true;xygrid=false;yzgrid=false;xzgrid=false;gridsonbox=true;gridplanes=false;gridcolor=rgb(128,128,128);lastaddedsurfaceactive=true;disabletrace=false;activefun=-1;xmin=-8;xmax=8;ymin=-8;ymax=8;zmin=-8;zmax=8;xscale=4;yscale=4;zscale=4;zcmin=-16;zcmax=16;xscalefactor=1;yscalefactor=1;zscalefactor=1;tracemode=0;keep2d=false;zoom=0.25">
+    <interactive xml:id="interactive-ch01-02-point-6-4-5-8" platform="geogebra" width="85%" aspect="5:4">
+      <slate xml:id="slate-ch01-02-point-6-4-5-8" surface="geogebra" source="geogebra/ch01-02-point-6-4-5-8.ggb" perspective="T"
+             material-width="500" material-height="400" reset-icon="yes" shift-drag-zoom="yes"/>
       <instructions>
         <p>
-          Drag with the mouse to rotate the surface. You can open the plot in a new page from here:
-          <url href="https://c3d.libretexts.org/CalcPlot3D/index.html?type=text;text=(6%2C4.5%2C8);visible=true;point=(6,4.5,8);color=rgb(51,34,136);font=Times%20New%20Roman;fontsize=14pt;bold=true;italic=false;fontmath=true;align=Lower-right&amp;type=vector;vector=%3C6,%200,%200%3E;label=v-%3E_%7B10%7D;showlabel=false;labelposition=end;visible=true;color=rgb(204,102,119);size=4.9;initialpt=(0,0,0);dashed=false&amp;type=vector;vector=%3C0,%204.5,%200%3E;label=v-%3E_%7B11%7D;showlabel=false;labelposition=end;visible=true;color=rgb(136,205,238);size=2;initialpt=(6,0,0);dashed=false&amp;type=vector;vector=%3C0,%200,%208%3E;label=v-%3E_%7B12%7D;showlabel=false;labelposition=end;visible=true;color=rgb(51,34,136);size=2;initialpt=(6,4.5,0);dashed=false&amp;type=window;showfunnot=true;hsrmode=0;nomidpts=false;anaglyph=-1;center=32.945564141853275,19.021130325903066,12.360679774997898,1;focus=0,0,0,1;up=0,0,2,1;transparent=false;alpha=140;twoviews=false;unlinkviews=false;axisextension=0.7;shownormals=false;shownormalsatpts=false;xaxislabel=x;yaxislabel=y;zaxislabel=z;edgeson=true;faceson=true;showbox=true;showaxes=true;showticks=true;perspective=true;centerxpercent=0.5;centerypercent=0.5;rotationsteps=30;autospin=true;xygrid=false;yzgrid=false;xzgrid=false;gridsonbox=true;gridplanes=false;gridcolor=rgb(128,128,128);lastaddedsurfaceactive=true;disabletrace=false;activefun=-1;xmin=-8;xmax=8;ymin=-8;ymax=8;zmin=-8;zmax=8;xscale=4;yscale=4;zscale=4;zcmin=-16;zcmax=16;xscalefactor=1;yscalefactor=1;zscalefactor=1;tracemode=0;keep2d=false;zoom=0.5" target="_blank" rel="noopener noreferrer">link to the plot</url>
+          Drag the figure to rotate it, and hold Shift while scrolling to zoom. The circular-arrow icon in the corner restores the original view. With a keyboard or screen reader, click the figure (or Tab to it and press Enter) to hear a description of it. You can also move the black point: drag it, or select it with Tab and use the arrow keys (Page Up and Page Down move it up and down). Its label shows its coordinates as it moves.
         </p>
+        <p>Made with GeoGebra® (<url href="https://www.geogebra.org" visual="geogebra.org">geogebra.org</url>).</p>
       </instructions>
       <static>
         <image source="/images/2025_08_01_578ccdf8ba98801b0a3bg-2.jpg">
@@ -227,10 +237,14 @@
       </p>
       <figure xml:id="fig-ch01-02-ex-2-1">
         <caption>The plane parallel to the xz-plane through the point (1,9,4).</caption>
-        <interactive xml:id="interactive-ch01-02-ex-2-1" width="85%" aspect="4:3" desmos="vqavop8m24">
+        <interactive xml:id="interactive-ch01-02-ex-2-1" platform="geogebra" width="85%" aspect="5:4">
+          <slate xml:id="slate-ch01-02-ex-2-1" surface="geogebra" source="geogebra/ch01-02-ex-2-1.ggb" perspective="T"
+                 material-width="500" material-height="400" reset-icon="yes" shift-drag-zoom="yes"/>
           <instructions>
-            <p>You can minimize the side bar by clicking on the arrow icon. You can save a copy and create your own version of the graph by clicking on the "Save" button in the upper right corner of the graph. You can open in a new page from here:
-            <url href="https://www.desmos.com/calculator/vqavop8m24" target="_blank" rel="noopener noreferrer">link to the graph</url></p>
+            <p>
+              Drag the figure to rotate it, and hold Shift while scrolling to zoom. The circular-arrow icon in the corner restores the original view. With a keyboard or screen reader, click the figure (or Tab to it and press Enter) to hear a description of it.
+            </p>
+            <p>Made with GeoGebra® (<url href="https://www.geogebra.org" visual="geogebra.org">geogebra.org</url>).</p>
           </instructions>
           <static>
             <image source="/images/Example-2.1.png">
@@ -278,13 +292,14 @@
   <figure xml:id="fig-ch01-02-vector-2-5-3">
     <caption>The vector <m>\vec{v}=\langle 2,5,3\rangle</m>, drawn in standard position in <m>xyz</m>-space.</caption>
     <!-- CLAUDE 2026-09-06: long-form CalcPlot3D scene supplied by Kostas, replacing the PENDING Desmos placeholder. -->
-    <interactive xml:id="interactive-ch01-02-vector-2-5-3" variant="minimal" width="90%" aspect="3:2"
-    calcplot3d="type=text;text=%3C2%2C5%2C3%3E;visible=true;point=(2,5,3);color=rgb(51,34,136);font=Times%20New%20Roman;fontsize=14pt;bold=true;italic=false;fontmath=true;align=Lower-right&amp;type=vector;vector=%3C2,%200,%200%3E;label=v-%3E_%7B10%7D;showlabel=false;labelposition=end;visible=true;color=rgb(204,102,119);size=4.9;initialpt=(0,0,0);dashed=false&amp;type=vector;vector=%3C0,%205,%200%3E;label=v-%3E_%7B11%7D;showlabel=false;labelposition=end;visible=true;color=rgb(136,205,238);size=2;initialpt=(2,0,0);dashed=false&amp;type=vector;vector=%3C0,%200,%203%3E;label=v-%3E_%7B12%7D;showlabel=false;labelposition=end;visible=true;color=rgb(221,204,119);size=2;initialpt=(2,5,0);dashed=false&amp;type=vector;vector=%3C2,5,3%3E;label=v-%3E_%7B3%7D;showlabel=false;labelposition=end;visible=true;color=rgb(51,34,136);size=2;initialpt=(0,0,0);dashed=false&amp;type=window;showfunnot=true;hsrmode=0;nomidpts=false;anaglyph=-1;center=9.688401334708512,38.231027746872904,6.672585480563284,1;focus=0,0,0,1;up=-0.0621161537973817,-0.26172402004813805,0.9631417968125264,1;transparent=false;alpha=140;twoviews=false;unlinkviews=false;axisextension=0.7;shownormals=false;shownormalsatpts=false;xaxislabel=x;yaxislabel=y;zaxislabel=z;edgeson=true;faceson=true;showbox=true;showaxes=true;showticks=true;perspective=true;centerxpercent=0.5;centerypercent=0.5;rotationsteps=30;autospin=true;xygrid=false;yzgrid=false;xzgrid=false;gridsonbox=true;gridplanes=false;gridcolor=rgb(128,128,128);lastaddedsurfaceactive=true;disabletrace=false;activefun=-1;xmin=-6;xmax=6;ymin=-6;ymax=6;zmin=-6;zmax=6;xscale=3;yscale=3;zscale=3;zcmin=-12;zcmax=12;xscalefactor=1;yscalefactor=1;zscalefactor=1;tracemode=0;keep2d=false;zoom=0.5">
+    <interactive xml:id="interactive-ch01-02-vector-2-5-3" platform="geogebra" width="85%" aspect="5:4">
+      <slate xml:id="slate-ch01-02-vector-2-5-3" surface="geogebra" source="geogebra/ch01-02-vector-2-5-3.ggb" perspective="T"
+             material-width="500" material-height="400" reset-icon="yes" shift-drag-zoom="yes"/>
       <instructions>
         <p>
-          Drag with the mouse to rotate the surface. You can open the plot in a new page from here:
-          <url href="https://c3d.libretexts.org/CalcPlot3D/index.html?type=text;text=%3C2%2C5%2C3%3E;visible=true;point=(2,5,3);color=rgb(51,34,136);font=Times%20New%20Roman;fontsize=14pt;bold=true;italic=false;fontmath=true;align=Lower-right&amp;type=vector;vector=%3C2,%200,%200%3E;label=v-%3E_%7B10%7D;showlabel=false;labelposition=end;visible=true;color=rgb(204,102,119);size=4.9;initialpt=(0,0,0);dashed=false&amp;type=vector;vector=%3C0,%205,%200%3E;label=v-%3E_%7B11%7D;showlabel=false;labelposition=end;visible=true;color=rgb(136,205,238);size=2;initialpt=(2,0,0);dashed=false&amp;type=vector;vector=%3C0,%200,%203%3E;label=v-%3E_%7B12%7D;showlabel=false;labelposition=end;visible=true;color=rgb(221,204,119);size=2;initialpt=(2,5,0);dashed=false&amp;type=vector;vector=%3C2,5,3%3E;label=v-%3E_%7B3%7D;showlabel=false;labelposition=end;visible=true;color=rgb(51,34,136);size=2;initialpt=(0,0,0);dashed=false&amp;type=window;showfunnot=true;hsrmode=0;nomidpts=false;anaglyph=-1;center=9.688401334708512,38.231027746872904,6.672585480563284,1;focus=0,0,0,1;up=-0.0621161537973817,-0.26172402004813805,0.9631417968125264,1;transparent=false;alpha=140;twoviews=false;unlinkviews=false;axisextension=0.7;shownormals=false;shownormalsatpts=false;xaxislabel=x;yaxislabel=y;zaxislabel=z;edgeson=true;faceson=true;showbox=true;showaxes=true;showticks=true;perspective=true;centerxpercent=0.5;centerypercent=0.5;rotationsteps=30;autospin=true;xygrid=false;yzgrid=false;xzgrid=false;gridsonbox=true;gridplanes=false;gridcolor=rgb(128,128,128);lastaddedsurfaceactive=true;disabletrace=false;activefun=-1;xmin=-6;xmax=6;ymin=-6;ymax=6;zmin=-6;zmax=6;xscale=3;yscale=3;zscale=3;zcmin=-12;zcmax=12;xscalefactor=1;yscalefactor=1;zscalefactor=1;tracemode=0;keep2d=false;zoom=0.5" target="_blank" rel="noopener noreferrer">link to the plot</url>
+          Drag the figure to rotate it, and hold Shift while scrolling to zoom. The circular-arrow icon in the corner restores the original view. With a keyboard or screen reader, click the figure (or Tab to it and press Enter) to hear a description of it. You can also move the black point at the tip of the vector: drag it, or select it with Tab and use the arrow keys (Page Up and Page Down move it up and down). Its label shows its coordinates as it moves.
         </p>
+        <p>Made with GeoGebra® (<url href="https://www.geogebra.org" visual="geogebra.org">geogebra.org</url>).</p>
       </instructions>
       <static>
         <image source="/images/2025_08_01_578ccdf8ba98801b0a3bg-5.jpg">

@@ -22,6 +22,10 @@
 
   <colophon>
     <p> This book was authored in <pretext />. </p>
+    <!-- CLAUDE 2026-12-14: GeoGebra credit, required by its licence (geogebra.org/license, section 9: the notice   -->
+    <!-- "Made with GeoGebra®" plus a link).  Each GeoGebra applet also carries it in its instructions, since  -->
+    <!-- the solutions book has no back matter.                                                                -->
+    <p> Interactive 3D figures made with GeoGebra® (<url href="https://www.geogebra.org" visual="geogebra.org">geogebra.org</url>), used under its non-commercial licence. </p>
   </colophon>
 </backmatter>
 

@@ -1,5 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
+<!-- CLAUDE 2026-12-14: GeoGebra.  Example 4.2 (u = <0,2,0>, v = <0,0,4>) were CalcPlot3D interactives and are now GeoGebra
+     3D applets, approved by the user from a side-by-side review (Claude's Domain/GeoGebra-ch1-proposal-2026-12-14/,
+     notes §13).  It deliberately does not draw u x v: the figure is in the statement.
+     Each applet loads a SAVED STATE, assets/geogebra/<name>.ggb, through the slate's source attribute; it is
+     not built from API commands, because GeoGebra's reset icon returns to the state the applet started from,
+     which would be empty.  To change a figure: open the .ggb in GeoGebra, edit, save over it.  Every object is
+     fixed except the draggable points; a hidden text 'altText3D' is the screen-reader description.  The
+     <static> images are unchanged and remain the print/PDF fallback. -->
+
+<!-- CLAUDE 2026-12-14: PreFigure.  The four Example 4.1 panels (Desmos interactives) were     -->
+<!-- replaced by PreFigure diagrams, approved by the user from a side-by-side review.  They     -->
+<!-- follow the live Desmos graphs (|u| = |v| = 2); the old PNGs had longer vectors in the same -->
+<!-- directions.  The Desmos links stay in the paragraph below the figure.  The OpenStax        -->
+<!-- figures are unchanged (user: never redraw OpenStax images).  Notes §12.                    -->
+
 <!--
   sec-ch01-04-CrossProduct.ptx : converted from "4. The Cross Product - Solutions.tex"
   by the bbeaccess-pretext skill (2026-09-06). Fragment for xi:include into
@@ -157,87 +172,182 @@
           <sidebyside widths="45% 45%" margins="auto" valign="middle">
             <figure xml:id="fig-ch01-04-ex-4-1a">
               <caption>Pair of vectors u and v in the xy-plane for case a. The angle from u to v is 3 pi over 4.</caption>
-              <interactive xml:id="interactive-ch01-04-ex-4-1a" width="85%" aspect="4:3" desmos="vt5wf6hrh7">
-                <!--<instructions>
-                  <p>You can minimize the side bar by clicking on the arrow icon. You can save a copy and create your own version of the graph by clicking on the "Save" button in the upper right corner of the graph. You can open in a new page from here:
-                  <url href="https://www.desmos.com/calculator/vqavop8m24" target="_blank" rel="noopener noreferrer">link to the graph</url></p>
-                </instructions>-->
+              <image>
+                <shortdescription>Pair of vectors u and v in the xy-plane for case a. The angle from u to v is 3 pi over 4.</shortdescription>
+                <description>
+                  <p>Pair of vectors <m>\vec{u}</m> and <m>\vec{v}</m> in the <m>xy</m>-plane for case a. The angle from <m>\vec{u}</m> to <m>\vec{v}</m> is <m>\frac{3\pi}{4}</m>.</p>
+                </description>
+                <prefigure xmlns="https://prefigure.org" label="pf-ch01-04-ex-4-1a">
+                  <diagram dimensions="(300,300)" margins="5">
+                    <!-- Example 4.1(a) (sec-ch01-04, fig-ch01-04-ex-4-1a): u at angle 0 degrees, v at 135 degrees, both of length 2;
+                         the angle from u to v, counter-clockwise, is \frac{3\pi}{4}. Data from Desmos vt5wf6hrh7 (phi_1, phi_2). -->
+                    <definition>u=2*(cos(0*pi/180),sin(0*pi/180))</definition>
+                    <definition>v=2*(cos(135*pi/180),sin(135*pi/180))</definition>
+                    <coordinates bbox="[-2.5,-2.5,2.5,2.5]">
+                      <grid-axes at="grid-axes" xlabel="x" ylabel="y"/>
 
-                <static>
-                  <image source="/images/2025_08_04_6cd67e91fafb048556b2g-3.png">
-                    <shortdescription>Pair of vectors u and v in the xy-plane for case a. The angle from u to v is 3 pi over 4.</shortdescription>
-                    <description>
-                      <p>Pair of vectors <m>\vec{u}</m> and <m>\vec{v}</m> in the <m>xy</m>-plane for case a. The angle from <m>\vec{u}</m> to <m>\vec{v}</m> is <m>\frac{3\pi}{4}</m>.</p>
-                    </description>
-                  </image>
-                </static>
-              </interactive>
+                      <group at="angle">
+                        <arc center="(0,0)" radius="1.2" range="(0,135)" sector="yes" fill="#AA3377" fill-opacity="0.18" stroke="#AA3377" thickness="2"/>
+                        <label anchor="(0.631,1.524)" alignment="c" color="#AA3377" clear-background="yes"><m>\frac{3\pi}{4}</m></label>
+                      </group>
+
+                      <group at="vector-u">
+                        <vector v="u" stroke="#0072B2" thickness="3"/>
+                        <label anchor="0.7*u+0.3*(sin(0*pi/180),-cos(0*pi/180))" alignment="c" color="#0072B2"><m>\vec{u}</m></label>
+                      </group>
+
+                      <group at="vector-v">
+                        <vector v="v" stroke="#D55E00" thickness="3"/>
+                        <label anchor="0.7*v+0.3*(-sin(135*pi/180),cos(135*pi/180))" alignment="c" color="#B34700"><m>\vec{v}</m></label>
+                      </group>
+                    </coordinates>
+
+                    <annotations text="Case a: two vectors u and v in the x y plane, with the angle from u to v measured counter-clockwise equal to 3 pi over 4.">
+                      <annotation ref="grid-axes" text="The coordinate grid and axes, with x and y from negative 2 to 2."/>
+                      <annotation ref="vector-u" text="The vector u, of length 2, at angle 0 from the positive x axis."/>
+                      <annotation ref="vector-v" text="The vector v, of length 2, at angle 3 pi over 4 from the positive x axis."/>
+                      <annotation ref="angle" text="The angle from u to v, measured counter-clockwise: 3 pi over 4."/>
+                    </annotations>
+                  </diagram>
+                </prefigure>
+              </image>
             </figure>
 
             <figure xml:id="fig-ch01-04-ex-4-1b">
               <caption>Pair of vectors u and v in the xy-plane for case b. The angle from u to v is 13 pi over 12.</caption>
-              <interactive xml:id="interactive-ch01-04-ex-4-1b" width="85%" aspect="4:3" desmos="iz99n4chok">
-                <!--<instructions>
-                  <p>You can minimize the side bar by clicking on the arrow icon. You can save a copy and create your own version of the graph by clicking on the "Save" button in the upper right corner of the graph. You can open in a new page from here:
-                  <url href="https://www.desmos.com/calculator/vqavop8m24" target="_blank" rel="noopener noreferrer">link to the graph</url></p>
-                </instructions>-->
+              <image>
+                <shortdescription>Pair of vectors u and v in the xy-plane for case b. The angle from u to v is 13 pi over 12.</shortdescription>
+                <description>
+                  <p>Pair of vectors <m>\vec{u}</m> and <m>\vec{v}</m> in the <m>xy</m>-plane for case b. The angle from <m>\vec{u}</m> to <m>\vec{v}</m> is <m>\frac{13\pi}{12}</m>.</p>
+                </description>
+                <prefigure xmlns="https://prefigure.org" label="pf-ch01-04-ex-4-1b">
+                  <diagram dimensions="(300,300)" margins="5">
+                    <!-- Example 4.1(b) (sec-ch01-04, fig-ch01-04-ex-4-1b): u at angle 30 degrees, v at 225 degrees, both of length 2;
+                         the angle from u to v, counter-clockwise, is \frac{13\pi}{12}. Data from Desmos iz99n4chok (phi_1, phi_2). -->
+                    <definition>u=2*(cos(30*pi/180),sin(30*pi/180))</definition>
+                    <definition>v=2*(cos(225*pi/180),sin(225*pi/180))</definition>
+                    <coordinates bbox="[-2.5,-2.5,2.5,2.5]">
+                      <grid-axes at="grid-axes" xlabel="x" ylabel="y"/>
 
-                <static>
-                  <image source="/images/2025_08_04_6cd67e91fafb048556b2g-3-2.png">
-                    <shortdescription>Pair of vectors u and v in the xy-plane for case b. The angle from u to v is 13 pi over 12.</shortdescription>
-                    <description>
-                      <p>Pair of vectors <m>\vec{u}</m> and <m>\vec{v}</m> in the <m>xy</m>-plane for case b. The angle from <m>\vec{u}</m> to <m>\vec{v}</m> is <m>\frac{13\pi}{12}</m>.</p>
-                    </description>
-                  </image>
-                </static>
-              </interactive>
+                      <group at="angle">
+                        <arc center="(0,0)" radius="1.2" range="(30,225)" sector="yes" fill="#AA3377" fill-opacity="0.18" stroke="#AA3377" thickness="2"/>
+                        <label anchor="(-1.004,1.309)" alignment="c" color="#AA3377" clear-background="yes"><m>\frac{13\pi}{12}</m></label>
+                      </group>
+
+                      <group at="vector-u">
+                        <vector v="u" stroke="#0072B2" thickness="3"/>
+                        <label anchor="0.7*u+0.3*(sin(30*pi/180),-cos(30*pi/180))" alignment="c" color="#0072B2"><m>\vec{u}</m></label>
+                      </group>
+
+                      <group at="vector-v">
+                        <vector v="v" stroke="#D55E00" thickness="3"/>
+                        <label anchor="0.7*v+0.3*(-sin(225*pi/180),cos(225*pi/180))" alignment="c" color="#B34700"><m>\vec{v}</m></label>
+                      </group>
+                    </coordinates>
+
+                    <annotations text="Case b: two vectors u and v in the x y plane, with the angle from u to v measured counter-clockwise equal to 13 pi over 12.">
+                      <annotation ref="grid-axes" text="The coordinate grid and axes, with x and y from negative 2 to 2."/>
+                      <annotation ref="vector-u" text="The vector u, of length 2, at angle pi over 6 from the positive x axis."/>
+                      <annotation ref="vector-v" text="The vector v, of length 2, at angle 5 pi over 4 from the positive x axis."/>
+                      <annotation ref="angle" text="The angle from u to v, measured counter-clockwise: 13 pi over 12."/>
+                    </annotations>
+                  </diagram>
+                </prefigure>
+              </image>
             </figure>
           </sidebyside>
 
           <sidebyside widths="45% 45%" margins="auto" valign="middle">
             <figure xml:id="fig-ch01-04-ex-4-1c">
               <caption>Pair of vectors u and v in the xy-plane for case c. The angle from u to v is 5 pi over 4.</caption>
-              <interactive xml:id="interactive-ch01-04-ex-4-1c" width="85%" aspect="4:3" desmos="6afpkg7emn">
-                <!--<instructions>
-                  <p>You can minimize the side bar by clicking on the arrow icon. You can save a copy and create your own version of the graph by clicking on the "Save" button in the upper right corner of the graph. You can open in a new page from here:
-                  <url href="https://www.desmos.com/calculator/vqavop8m24" target="_blank" rel="noopener noreferrer">link to the graph</url></p>
-                </instructions>-->
+              <image>
+                <shortdescription>Pair of vectors u and v in the xy-plane for case c. The angle from u to v is 5 pi over 4.</shortdescription>
+                <description>
+                  <p>Pair of vectors <m>\vec{u}</m> and <m>\vec{v}</m> in the <m>xy</m>-plane for case c. The angle from <m>\vec{u}</m> to <m>\vec{v}</m> is <m>\frac{5\pi}{4}</m>.</p>
+                </description>
+                <prefigure xmlns="https://prefigure.org" label="pf-ch01-04-ex-4-1c">
+                  <diagram dimensions="(300,300)" margins="5">
+                    <!-- Example 4.1(c) (sec-ch01-04, fig-ch01-04-ex-4-1c): u at angle 0 degrees, v at 225 degrees, both of length 2;
+                         the angle from u to v, counter-clockwise, is \frac{5\pi}{4}. Data from Desmos 6afpkg7emn (phi_1, phi_2). -->
+                    <definition>u=2*(cos(0*pi/180),sin(0*pi/180))</definition>
+                    <definition>v=2*(cos(225*pi/180),sin(225*pi/180))</definition>
+                    <coordinates bbox="[-2.5,-2.5,2.5,2.5]">
+                      <grid-axes at="grid-axes" xlabel="x" ylabel="y"/>
 
-                <static>
-                  <image source="/images/2025_08_04_6cd67e91fafb048556b2g-3-3.png">
-                    <shortdescription>Pair of vectors u and v in the xy-plane for case c. The angle from u to v is 5 pi over 4.</shortdescription>
-                    <description>
-                      <p>Pair of vectors <m>\vec{u}</m> and <m>\vec{v}</m> in the <m>xy</m>-plane for case c. The angle from <m>\vec{u}</m> to <m>\vec{v}</m> is <m>\frac{5\pi}{4}</m>.</p>
-                    </description>
-                  </image>
-                </static>
-              </interactive>
+                      <group at="angle">
+                        <arc center="(0,0)" radius="1.2" range="(0,225)" sector="yes" fill="#AA3377" fill-opacity="0.18" stroke="#AA3377" thickness="2"/>
+                        <label anchor="(-0.631,1.524)" alignment="c" color="#AA3377" clear-background="yes"><m>\frac{5\pi}{4}</m></label>
+                      </group>
+
+                      <group at="vector-u">
+                        <vector v="u" stroke="#0072B2" thickness="3"/>
+                        <label anchor="0.7*u+0.3*(sin(0*pi/180),-cos(0*pi/180))" alignment="c" color="#0072B2"><m>\vec{u}</m></label>
+                      </group>
+
+                      <group at="vector-v">
+                        <vector v="v" stroke="#D55E00" thickness="3"/>
+                        <label anchor="0.7*v+0.3*(-sin(225*pi/180),cos(225*pi/180))" alignment="c" color="#B34700"><m>\vec{v}</m></label>
+                      </group>
+                    </coordinates>
+
+                    <annotations text="Case c: two vectors u and v in the x y plane, with the angle from u to v measured counter-clockwise equal to 5 pi over 4.">
+                      <annotation ref="grid-axes" text="The coordinate grid and axes, with x and y from negative 2 to 2."/>
+                      <annotation ref="vector-u" text="The vector u, of length 2, at angle 0 from the positive x axis."/>
+                      <annotation ref="vector-v" text="The vector v, of length 2, at angle 5 pi over 4 from the positive x axis."/>
+                      <annotation ref="angle" text="The angle from u to v, measured counter-clockwise: 5 pi over 4."/>
+                    </annotations>
+                  </diagram>
+                </prefigure>
+              </image>
             </figure>
 
             <figure xml:id="fig-ch01-04-ex-4-1d">
               <caption>Pair of vectors u and v in the xy-plane for case d. The angle from u to v is 5 pi over 12.</caption>
-              <interactive xml:id="interactive-ch01-04-ex-4-1d" width="85%" aspect="4:3" desmos="vaerdn1qjn">
-                <!--<instructions>
-                  <p>You can minimize the side bar by clicking on the arrow icon. You can save a copy and create your own version of the graph by clicking on the "Save" button in the upper right corner of the graph. You can open in a new page from here:
-                  <url href="https://www.desmos.com/calculator/vqavop8m24" target="_blank" rel="noopener noreferrer">link to the graph</url></p>
-                </instructions>-->
+              <image>
+                <shortdescription>Pair of vectors u and v in the xy-plane for case d. The angle from u to v is 5 pi over 12.</shortdescription>
+                <description>
+                  <p>Pair of vectors <m>\vec{u}</m> and <m>\vec{v}</m> in the <m>xy</m>-plane for case d. The angle from <m>\vec{u}</m> to <m>\vec{v}</m> is <m>\frac{5\pi}{12}</m>.</p>
+                </description>
+                <prefigure xmlns="https://prefigure.org" label="pf-ch01-04-ex-4-1d">
+                  <diagram dimensions="(300,300)" margins="5">
+                    <!-- Example 4.1(d) (sec-ch01-04, fig-ch01-04-ex-4-1d): u at angle 240 degrees, v at 315 degrees, both of length 2;
+                         the angle from u to v, counter-clockwise, is \frac{5\pi}{12}. Data from Desmos vaerdn1qjn (phi_1, phi_2). -->
+                    <definition>u=2*(cos(240*pi/180),sin(240*pi/180))</definition>
+                    <definition>v=2*(cos(315*pi/180),sin(315*pi/180))</definition>
+                    <coordinates bbox="[-2.5,-2.5,2.5,2.5]">
+                      <grid-axes at="grid-axes" xlabel="x" ylabel="y"/>
 
-                <static>
-                  <image source="/images/2025_08_04_6cd67e91fafb048556b2g-3-1.png">
-                    <shortdescription>Pair of vectors u and v in the xy-plane for case d. The angle from u to v is 5 pi over 12.</shortdescription>
-                    <description>
-                      <p>Pair of vectors <m>\vec{u}</m> and <m>\vec{v}</m> in the <m>xy</m>-plane for case d. The angle from <m>\vec{u}</m> to <m>\vec{v}</m> is <m>\frac{5\pi}{12}</m>.</p>
-                    </description>
-                  </image>
-                </static>
-              </interactive>
+                      <group at="angle">
+                        <arc center="(0,0)" radius="1.2" range="(240,315)" sector="yes" fill="#AA3377" fill-opacity="0.18" stroke="#AA3377" thickness="2"/>
+                        <label anchor="(0.215,-1.636)" alignment="c" color="#AA3377" clear-background="yes"><m>\frac{5\pi}{12}</m></label>
+                      </group>
+
+                      <group at="vector-u">
+                        <vector v="u" stroke="#0072B2" thickness="3"/>
+                        <label anchor="0.7*u+0.3*(sin(240*pi/180),-cos(240*pi/180))" alignment="c" color="#0072B2"><m>\vec{u}</m></label>
+                      </group>
+
+                      <group at="vector-v">
+                        <vector v="v" stroke="#D55E00" thickness="3"/>
+                        <label anchor="0.7*v+0.3*(-sin(315*pi/180),cos(315*pi/180))" alignment="c" color="#B34700"><m>\vec{v}</m></label>
+                      </group>
+                    </coordinates>
+
+                    <annotations text="Case d: two vectors u and v in the x y plane, with the angle from u to v measured counter-clockwise equal to 5 pi over 12.">
+                      <annotation ref="grid-axes" text="The coordinate grid and axes, with x and y from negative 2 to 2."/>
+                      <annotation ref="vector-u" text="The vector u, of length 2, at angle 4 pi over 3 from the positive x axis."/>
+                      <annotation ref="vector-v" text="The vector v, of length 2, at angle 7 pi over 4 from the positive x axis."/>
+                      <annotation ref="angle" text="The angle from u to v, measured counter-clockwise: 5 pi over 12."/>
+                    </annotations>
+                  </diagram>
+                </prefigure>
+              </image>
             </figure>
           </sidebyside>
         </sbsgroup>
       </figure>
       <p>
-         You can minimize the side bar by clicking on the arrow icon. You can save a copy and create your own version of the graph by clicking on the "Save" button in the upper right corner of the graph. 
-         You can open in a new page from here:
+         You can explore these graphs in Desmos:
          <url href="https://www.desmos.com/calculator/vt5wf6hrh7" target="_blank" rel="noopener noreferrer">link to the top left graph</url>,
          <url href="https://www.desmos.com/calculator/iz99n4chok" target="_blank" rel="noopener noreferrer">link to the top right graph</url>,
          <url href="https://www.desmos.com/calculator/6afpkg7emn" target="_blank" rel="noopener noreferrer">link to the bottom left graph</url>,
@@ -334,13 +444,14 @@
 
       <figure xml:id="fig-ch01-04-ex-4-2">
         <caption>Vector <m>\vec{u}=\langle 0,2,0\rangle</m>, and vector <m>\vec{v}=\langle 0,0,4\rangle</m>, in <m>xyz</m>-space.</caption>
-        <interactive xml:id="interactive-ch01-04-ex-4-2" variant="minimal" width="90%" aspect="3:2"
-        calcplot3d="type=vector;vector=%3C0,%202,%200%3E;visible=true;color=rgb(255,193,7);size=2;initialpt=(0,0,0);dashed=false&amp;type=vector;vector=%3C0,%200,%204%3E;visible=true;color=rgb(30,136,229);size=2;initialpt=(0,0,0);dashed=undefined&amp;type=text;text=v~%3C0%2C0%2C4%3E;visible=true;point=(0,0.2,4);color=rgb(30,136,229);font=Times%20New%20Roman;fontsize=14pt;bold=true;italic=false;fontmath=true;align=Lower-right&amp;type=text;text=u~%3C0%2C2%2C0%3E;visible=true;point=(0,2.5,0);color=rgb(255,193,7);font=Times%20New%20Roman;fontsize=14pt;bold=true;italic=false;fontmath=true;align=Upper-right&amp;type=window;showfunnot=false;hsrmode=0;nomidpts=true;anaglyph=-1;center=8.236391035463319,4.755282581475766,3.0901699437494745,1;focus=0,0,0,1;up=0,0,2,1;transparent=false;alpha=140;twoviews=false;unlinkviews=false;axisextension=0.7;shownormals=false;shownormalsatpts=false;xaxislabel=x;yaxislabel=y;zaxislabel=z;edgeson=true;faceson=true;showbox=true;showaxes=true;showticks=true;perspective=true;centerxpercent=0.5;centerypercent=0.5;rotationsteps=30;autospin=true;xygrid=false;yzgrid=false;xzgrid=false;gridsonbox=true;gridplanes=false;gridcolor=rgb(128,128,128);lastaddedsurfaceactive=true;disabletrace=false;activefun=-1;xmin=-4;xmax=4;ymin=-4;ymax=4;zmin=-4;zmax=4;xscale=2;yscale=2;zscale=2;zcmin=-8;zcmax=8;xscalefactor=1;yscalefactor=1;zscalefactor=1;tracemode=0;keep2d=false;zoom=0.4">
+        <interactive xml:id="interactive-ch01-04-ex-4-2" platform="geogebra" width="85%" aspect="5:4">
+          <slate xml:id="slate-ch01-04-ex-4-2" surface="geogebra" source="geogebra/ch01-04-ex-4-2.ggb" perspective="T"
+                 material-width="500" material-height="400" reset-icon="yes" shift-drag-zoom="yes"/>
           <instructions>
             <p>
-              Drag with the mouse to rotate the surface. You can open the plot in a new page from here:
-              <url href="http://c3d.libretexts.org/CalcPlot3D/index.html?type=vector;vector=%3C0,%202,%200%3E;visible=true;color=rgb(255,193,7);size=2;initialpt=(0,0,0);dashed=false&amp;type=vector;vector=%3C0,%200,%204%3E;visible=true;color=rgb(30,136,229);size=2;initialpt=(0,0,0);dashed=undefined&amp;type=text;text=v~%3C0%2C0%2C4%3E;visible=true;point=(0,0.2,4);color=rgb(30,136,229);font=Times%20New%20Roman;fontsize=14pt;bold=true;italic=false;fontmath=true;align=Lower-right&amp;type=text;text=u~%3C0%2C2%2C0%3E;visible=true;point=(0,2.5,0);color=rgb(255,193,7);font=Times%20New%20Roman;fontsize=14pt;bold=true;italic=false;fontmath=true;align=Upper-right&amp;type=window;showfunnot=false;hsrmode=0;nomidpts=true;anaglyph=-1;center=8.236391035463319,4.755282581475766,3.0901699437494745,1;focus=0,0,0,1;up=0,0,2,1;transparent=false;alpha=140;twoviews=false;unlinkviews=false;axisextension=0.7;shownormals=false;shownormalsatpts=false;xaxislabel=x;yaxislabel=y;zaxislabel=z;edgeson=true;faceson=true;showbox=true;showaxes=true;showticks=true;perspective=true;centerxpercent=0.5;centerypercent=0.5;rotationsteps=30;autospin=true;xygrid=false;yzgrid=false;xzgrid=false;gridsonbox=true;gridplanes=false;gridcolor=rgb(128,128,128);lastaddedsurfaceactive=true;disabletrace=false;activefun=-1;xmin=-4;xmax=4;ymin=-4;ymax=4;zmin=-4;zmax=4;xscale=2;yscale=2;zscale=2;zcmin=-8;zcmax=8;xscalefactor=1;yscalefactor=1;zscalefactor=1;tracemode=0;keep2d=false;zoom=0.51" target="_blank" rel="noopener noreferrer">link to the plot</url>
+              Drag the figure to rotate it, and hold Shift while scrolling to zoom. The circular-arrow icon in the corner restores the original view. With a keyboard or screen reader, click the figure (or Tab to it and press Enter) to hear a description of it.
             </p>
+            <p>Made with GeoGebra® (<url href="https://www.geogebra.org" visual="geogebra.org">geogebra.org</url>).</p>
           </instructions>
           <static>
             <image source="/images/2025_08_04_6cd67e91fafb048556b2g-4.png">

@@ -4,6 +4,16 @@
 <!-- filename, like the other 24 sections (PreTeXt audit item E18).  The id is the page name, -->
 <!-- so the page is now sec-ch01-01-VectorsIn2D.html and the old URL no longer exists.        -->
 <!-- No xref anywhere pointed at the old id.                                                  -->
+<!-- CLAUDE 2026-12-14: PreFigure.  Seven Desmos interactives were replaced by PreFigure       -->
+<!-- diagrams, approved by the user from a side-by-side review: Examples 1.1, 1.2, 1.3, 1.4,   -->
+<!-- 1.6 and both panels of 1.8.  Each <figure> keeps its id and caption; the <image> keeps     -->
+<!-- the old <shortdescription>/<description> and adds an inline <prefigure> with keyboard /    -->
+<!-- screen-reader annotations.  The Desmos link moved from <instructions> to a <p> after the   -->
+<!-- figure.  Changes beyond a redraw: 1.3 labels the legs 3, 4, |v| = 5 (was A, O, H); 1.8     -->
+<!-- right reads -1/2 v (the Desmos graph and PNG dropped the minus sign; the Desmos graph       -->
+<!-- 9hybq5dgmi itself still has it).  Example 1.10 (placeholder) and the OpenStax boat picture -->
+<!-- of 1.12 are unchanged (user: never redraw OpenStax images).  The old PNGs stay on disk.    -->
+<!-- Sources and review page: Claude's Domain/PreFigure-ch1-proposal-2026-12-14/ ; notes §12.   -->
 <section xml:id="sec-ch01-01-VectorsIn2D" xmlns:xi="http://www.w3.org/2001/XInclude">
 
   <title>Vectors in 2D</title>
@@ -85,27 +95,56 @@
         <caption>
             Two vectors drawn in the <m>xy</m>-plane: <m> \vec{PQ} </m> with initial point  <m>(0,0)</m> and terminal point <m>(3,2)</m>, and vector <m> \vec{RS} </m> with initial point <m>(0.5,2)</m> and terminal point <m>(3.5,4)</m>.
         </caption>
-        <interactive xml:id="interactive-ch01-01-ex-1-1" width="85%" aspect="4:3"
-          desmos="ffkjxxfmap">
-          <instructions>
+        <image width="55%">
+          <shortdescription>Two vectors drawn in the xy-plane: vector PQ with initial point x = 0, y = 0 and terminal point x = 3, y = 2, and vector RS with initial point x = 0.5, y = 2 and terminal point x = 3.5, y = 4.</shortdescription>
+          <description>
             <p>
-              You can minimize the side bar by clicking on the arrow icon. You can save a copy and create your own version of the graph by clicking on the "Save" button in the upper right corner of the graph. You can open in a new page from here:
-              <url href="https://www.desmos.com/calculator/ffkjxxfmap" target="_blank" rel="noopener noreferrer">link to the graph</url>
+              Two vectors drawn in the <m>xy</m>-plane: <m> \vec{PQ} </m> with initial point  <m>(0,0)</m> and terminal point <m>(3,2)</m>, and vector <m> \vec{RS} </m> with initial point <m>(0.5,2)</m> and terminal point <m>(3.5,4)</m>.
             </p>
-          </instructions>
+          </description>
+          <prefigure xmlns="https://prefigure.org" label="pf-ch01-01-ex-1-1">
+            <diagram dimensions="(360,320)" margins="5">
+              <!-- Example 1.1: PQ from (0,0) to (3,2); RS from (0.5,2) to (3.5,4). Data from Desmos ffkjxxfmap. -->
+              <definition>P=(0,0)</definition>
+              <definition>Q=(3,2)</definition>
+              <definition>R=(0.5,2)</definition>
+              <definition>S=(3.5,4)</definition>
+              <coordinates bbox="[-0.5,-0.5,4.5,4.5]">
+                <grid-axes at="grid-axes" xlabel="x" ylabel="y"/>
 
-          <static>
-            <image source="/images/Example-1.1.png">
-              <shortdescription>Two vectors drawn in the xy-plane: vector PQ with initial point x = 0, y = 0 and terminal point x = 3, y = 2, and vector RS with initial point x = 0.5, y = 2 and terminal point x = 3.5, y = 4.</shortdescription>
-              <description>
-                <p>
-                  Two vectors drawn in the <m>xy</m>-plane: <m> \vec{PQ} </m> with initial point  <m>(0,0)</m> and terminal point <m>(3,2)</m>, and vector <m> \vec{RS} </m> with initial point <m>(0.5,2)</m> and terminal point <m>(3.5,4)</m>.
-                </p>
-              </description>
-            </image>
-          </static>
-        </interactive>
+                <group at="vector-PQ">
+                  <vector v="Q-P" tail="P" stroke="#0072B2" thickness="3"/>
+                  <label anchor="midpoint(P,Q)" alignment="se" offset="(4,-2)" color="#0072B2"><m>\vec{PQ}</m></label>
+                  <point at="point-P" p="P" fill="black" size="3" alignment="nw"><m>P</m></point>
+                  <point at="point-Q" p="Q" fill="black" size="3" alignment="se"><m>Q</m></point>
+                </group>
+
+                <group at="vector-RS">
+                  <vector v="S-R" tail="R" stroke="#D55E00" thickness="3"/>
+                  <label anchor="midpoint(R,S)" alignment="nw" offset="(-4,2)" color="#B34700"><m>\vec{RS}</m></label>
+                  <point at="point-R" p="R" fill="black" size="3" alignment="s"><m>R</m></point>
+                  <point at="point-S" p="S" fill="black" size="3" alignment="nw"><m>S</m></point>
+                </group>
+              </coordinates>
+
+              <annotations text="Two vectors in the x y plane, P Q and R S, that have the same length and the same direction but start at different points.">
+                <annotation ref="grid-axes" text="The coordinate grid and axes, with x and y from 0 to 4."/>
+                <annotation ref="vector-PQ" text="The vector P Q, from P at the origin to Q at 3 comma 2.">
+                  <annotation ref="point-P" text="The point P at 0 comma 0, the tail of the vector."/>
+                  <annotation ref="point-Q" text="The point Q at 3 comma 2, the head of the vector."/>
+                </annotation>
+                <annotation ref="vector-RS" text="The vector R S, from R at 0.5 comma 2 to S at 3.5 comma 4. It is P Q moved half a unit right and 2 units up.">
+                  <annotation ref="point-R" text="The point R at 0.5 comma 2, the tail of the vector."/>
+                  <annotation ref="point-S" text="The point S at 3.5 comma 4, the head of the vector."/>
+                </annotation>
+              </annotations>
+            </diagram>
+          </prefigure>
+        </image>
       </figure>
+      <p>
+        You can explore this graph in Desmos: <url href="https://www.desmos.com/calculator/ffkjxxfmap">link to the graph</url>.
+      </p>
 
       <p>
         Moving from <m>P(0,0)</m> to <m>Q(3,2)</m> we travel 3 units in the
@@ -201,27 +240,50 @@
           A vector from <m>P(2,1)</m> to <m>Q(-1,0)</m> and the same vector in standard position, namely <m>\vec{v} = \langle -3, -1 \rangle</m>.
         </caption>
 
-        <interactive xml:id="interactive-ch01-01-ex-1-2" width="85%" aspect="4:3"
-          desmos="jppqa3slgf">
-          <instructions>
+        <image width="70%">
+          <shortdescription> A vector from P, x = 2, y = 1, to Q, x = -1, y = 0, and the same vector in standard position, namely vector v with coordinates x = -3, y = -1.</shortdescription>
+          <description>
             <p>
-              You can minimize the side bar by clicking on the arrow icon. You can save a copy and create your own version of the graph by clicking on the "Save" button in the upper right corner of the graph. You can open in a new page from here:
-              <url href="https://www.desmos.com/calculator/jppqa3slgf" target="_blank" rel="noopener noreferrer">link to the graph</url>
+              A vector from <m>P(2,1)</m> to <m>Q(-1,0)</m> and the same vector in standard position, namely <m>\vec{v} = \langle -3, -1 \rangle</m>.
             </p>
-          </instructions>
+          </description>
+          <prefigure xmlns="https://prefigure.org" label="pf-ch01-01-ex-1-2">
+            <diagram dimensions="(480,240)" margins="5">
+              <!-- Example 1.2: P(2,1) to Q(-1,0), and the same vector in standard position, <-3,-1>. Data from Desmos jppqa3slgf. -->
+              <definition>P=(2,1)</definition>
+              <definition>Q=(-1,0)</definition>
+              <definition>v=Q-P</definition>
+              <coordinates bbox="[-3.5,-1.5,2.5,1.5]">
+                <grid-axes at="grid-axes" xlabel="x" ylabel="y"/>
 
-          <static>
-            <image source="/images/Example-1.2.png">
-              <shortdescription> A vector from P, x = 2, y = 1, to Q, x = -1, y = 0, and the same vector in standard position, namely vector v with coordinates x = -3, y = -1.</shortdescription>
-              <description>
-                <p>
-                  A vector from <m>P(2,1)</m> to <m>Q(-1,0)</m> and the same vector in standard position, namely <m>\vec{v} = \langle -3, -1 \rangle</m>.
-                </p>
-              </description>
-            </image>
-          </static>
-        </interactive>
+                <group at="vector-PQ">
+                  <vector v="v" tail="P" stroke="#D55E00" thickness="3"/>
+                  <label anchor="midpoint(P,Q)" alignment="n" offset="(0,4)" color="#B34700"><m>\vec{PQ}</m></label>
+                  <point at="point-P" p="P" fill="black" size="3" alignment="nw"><m>P(2,1)</m></point>
+                  <point at="point-Q" p="Q" fill="black" size="3" alignment="nw"><m>Q(-1,0)</m></point>
+                </group>
+
+                <group at="vector-v">
+                  <vector v="v" stroke="#0072B2" thickness="3"/>
+                  <label anchor="(-1.5,-0.5)" alignment="se" offset="(2,-2)" color="#0072B2"><m>\vec{v}=\langle -3,-1\rangle</m></label>
+                </group>
+              </coordinates>
+
+              <annotations text="A vector from P at 2 comma 1 to Q at negative 1 comma 0, and the same vector moved to standard position, v equals negative 3 comma negative 1.">
+                <annotation ref="grid-axes" text="The coordinate grid and axes, with x from negative 3 to 2 and y from negative 1 to 1."/>
+                <annotation ref="vector-PQ" text="The vector P Q, from P at 2 comma 1 to Q at negative 1 comma 0. It moves 3 units left and 1 unit down.">
+                  <annotation ref="point-P" text="The point P at 2 comma 1, the tail of the vector."/>
+                  <annotation ref="point-Q" text="The point Q at negative 1 comma 0, the head of the vector."/>
+                </annotation>
+                <annotation ref="vector-v" text="The same vector in standard position: from the origin to negative 3 comma negative 1. It is parallel to P Q and has the same length."/>
+              </annotations>
+            </diagram>
+          </prefigure>
+        </image>
       </figure>
+      <p>
+        You can explore this graph in Desmos: <url href="https://www.desmos.com/calculator/jppqa3slgf">link to the graph</url>.
+      </p>
       <p>
         Both graphs are shown above. Using the formula, the ending point of the
         vector in standard position is
@@ -288,27 +350,62 @@
           The vector from <m>P(1,-2)</m> to <m>Q(4,2)</m> (the vector with coordinates <m>\langle 3,4\rangle</m>), in standard position, forming a right triangle with legs 3 and 4 and hypotenuse 5.
         </caption>
 
-        <interactive xml:id="interactive-ch01-01-ex-1-3" width="85%" aspect="4:3"
-          desmos="ysp6xaf8mq">
-          <instructions>
+        <image width="50%">
+          <shortdescription> The vector from P, x = 1, y = -2, to Q, x = 4, y = 2 (the vector with coordinates x = 3, y = 4), in standard position, forming a right triangle with legs 3 and 4 and hypotenuse 5.</shortdescription>
+          <description>
             <p>
-              You can minimize the side bar by clicking on the arrow icon. You can save a copy and create your own version of the graph by clicking on the "Save" button in the upper right corner of the graph. You can open in a new page from here:
-              <url href="https://www.desmos.com/calculator/ysp6xaf8mq" target="_blank" rel="noopener noreferrer">link to the graph</url>
+              The vector from <m>P(1,-2)</m> to <m>Q(4,2)</m> (the vector with coordinates <m>\langle 3,4\rangle</m>), in standard position, forming a right triangle with legs 3 and 4 and hypotenuse 5.
             </p>
-          </instructions>
+          </description>
+          <prefigure xmlns="https://prefigure.org" label="pf-ch01-01-ex-1-3">
+            <diagram dimensions="(360,420)" margins="5">
+              <!-- Example 1.3: P(1,-2) to Q(4,2); in standard position <3,4>, the hypotenuse of a 3-4-5 right triangle. Data from Desmos ysp6xaf8mq. -->
+              <definition>P=(1,-2)</definition>
+              <definition>Q=(4,2)</definition>
+              <definition>v=Q-P</definition>
+              <coordinates bbox="[-1,-2.5,5,4.5]">
+                <grid-axes at="grid-axes" xlabel="x" ylabel="y"/>
 
-          <static>
-            <image source="/images/Example-1.3.png">
-              <shortdescription> The vector from P, x = 1, y = -2, to Q, x = 4, y = 2 (the vector with coordinates x = 3, y = 4), in standard position, forming a right triangle with legs 3 and 4 and hypotenuse 5.</shortdescription>
-              <description>
-                <p>
-                  The vector from <m>P(1,-2)</m> to <m>Q(4,2)</m> (the vector with coordinates <m>\langle 3,4\rangle</m>), in standard position, forming a right triangle with legs 3 and 4 and hypotenuse 5.
-                </p>
-              </description>
-            </image>
-          </static>
-        </interactive>
+                <group at="vector-PQ">
+                  <vector v="v" tail="P" stroke="#D55E00" thickness="3"/>
+                  <point at="point-P" p="P" fill="black" size="3" alignment="e"><m>P(1,-2)</m></point>
+                  <point at="point-Q" p="Q" fill="black" size="3" alignment="e"><m>Q(4,2)</m></point>
+                </group>
+
+                <group at="triangle">
+                  <line at="leg-x" p1="(0,0)" p2="(3,0)" stroke="#009E73" thickness="4"/>
+                  <line at="leg-y" p1="(3,0)" p2="(3,4)" stroke="#009E73" thickness="4"/>
+                  <angle-marker at="right-angle" points="((3,4),(3,0),(0,0))" stroke="#009E73"/>
+                  <label anchor="(1.5,0)" alignment="n" offset="(0,3)" color="#00785A"><m>3</m></label>
+                  <label anchor="(3,2.9)" alignment="e" offset="(3,0)" color="#00785A"><m>4</m></label>
+                </group>
+
+                <group at="vector-v">
+                  <vector v="v" stroke="#0072B2" thickness="3"/>
+                  <label anchor="(1.5,2)" alignment="nw" offset="(-2,2)" color="#0072B2"><m>|\vec{v}|=5</m></label>
+                </group>
+              </coordinates>
+
+              <annotations text="The vector from P at 1 comma negative 2 to Q at 4 comma 2, and the same vector, 3 comma 4, in standard position. In standard position it is the hypotenuse of a right triangle with legs 3 and 4, so its length is 5.">
+                <annotation ref="grid-axes" text="The coordinate grid and axes, with x from negative 1 to 5 and y from negative 2 to 4."/>
+                <annotation ref="vector-PQ" text="The vector from P at 1 comma negative 2 to Q at 4 comma 2.">
+                  <annotation ref="point-P" text="The point P at 1 comma negative 2."/>
+                  <annotation ref="point-Q" text="The point Q at 4 comma 2."/>
+                </annotation>
+                <annotation ref="vector-v" text="The vector v equals 3 comma 4 in standard position, from the origin to 3 comma 4. It is the hypotenuse of the triangle and has length 5."/>
+                <annotation ref="triangle" text="A right triangle with the vector as its hypotenuse.">
+                  <annotation ref="leg-x" text="The horizontal leg, along the x axis from 0 to 3. Its length 3 is the x component of v."/>
+                  <annotation ref="leg-y" text="The vertical leg, from 3 comma 0 up to 3 comma 4. Its length 4 is the y component of v."/>
+                  <annotation ref="right-angle" text="The right angle at 3 comma 0."/>
+                </annotation>
+              </annotations>
+            </diagram>
+          </prefigure>
+        </image>
       </figure>
+      <p>
+        You can explore this graph in Desmos: <url href="https://www.desmos.com/calculator/ysp6xaf8mq">link to the graph</url>.
+      </p>
 
       <p>
         In standard position the vector is
@@ -379,27 +476,50 @@
          The vector <m>\vec{v}=\langle -2,-4\rangle</m>, in standard position in the third quadrant, with the angle <m>\theta</m> measured counter-clockwise from the positive <m>x</m>-axis. The angle <m>\phi</m> is the portion of <m>\theta</m> past the negative <m>x</m>-axis.
         </caption>
 
-        <interactive xml:id="interactive-ch01-01-ex-1-4" width="85%" aspect="4:2"
-          desmos="u2zjru9ihk">
-          <instructions>
+        <image width="50%">
+          <shortdescription> The vector v with coordinates x = -2, y = -4, in standard position in the third quadrant, with the angle theta measured counter-clockwise from the positive x-axis. The angle phi is the portion of theta past the negative x-axis.</shortdescription>
+          <description>
             <p>
-              You can minimize the side bar by clicking on the arrow icon. You can save a copy and create your own version of the graph by clicking on the "Save" button in the upper right corner of the graph. You can open in a new page from here:
-              <url href="https://www.desmos.com/calculator/u2zjru9ihk" target="_blank" rel="noopener noreferrer">link to the graph</url>
+              The vector <m>\vec{v}=\langle -2,-4\rangle</m>, in standard position in the third quadrant, with the angle <m>\theta</m> measured counter-clockwise from the positive <m>x</m>-axis. The angle <m>\phi</m> is the portion of <m>\theta</m> past the negative <m>x</m>-axis.
             </p>
-          </instructions>
+          </description>
+          <prefigure xmlns="https://prefigure.org" label="pf-ch01-01-ex-1-4">
+            <diagram dimensions="(400,500)" margins="5">
+              <!-- Example 1.4: v=<-2,-4>; theta = pi + arctan(2), about 243.43 degrees; phi = arctan(2), the part past the negative x-axis. Data from Desmos u2zjru9ihk. -->
+              <definition>v=(-2,-4)</definition>
+              <definition>th=180+atan(2)*180/pi</definition>
+              <coordinates bbox="[-3,-4.5,2,1.75]">
+                <grid-axes at="grid-axes" xlabel="x" ylabel="y"/>
 
-          <static>
-            <image source="/images/Example-1.4.png">
-              <shortdescription> The vector v with coordinates x = -2, y = -4, in standard position in the third quadrant, with the angle theta measured counter-clockwise from the positive x-axis. The angle phi is the portion of theta past the negative x-axis.</shortdescription>
-              <description>
-                <p>
-                  The vector <m>\vec{v}=\langle -2,-4\rangle</m>, in standard position in the third quadrant, with the angle <m>\theta</m> measured counter-clockwise from the positive <m>x</m>-axis. The angle <m>\phi</m> is the portion of <m>\theta</m> past the negative <m>x</m>-axis.
-                </p>
-              </description>
-            </image>
-          </static>
-        </interactive>
+                <group at="angle-theta">
+                  <arc center="(0,0)" radius="1" range="(0,th)" sector="yes" fill="#AA3377" fill-opacity="0.18" stroke="#AA3377" thickness="2"/>
+                  <label anchor="(-0.25,1.2)" alignment="n" color="#AA3377"><m>\theta</m></label>
+                </group>
+
+                <group at="angle-phi">
+                  <arc center="(0,0)" radius="1.4" range="(180,th)" sector="yes" fill="#0072B2" fill-opacity="0.15" stroke="#0072B2" thickness="2" dash="6 4"/>
+                  <label anchor="(-1.45,-0.95)" alignment="sw" color="#0072B2"><m>\phi</m></label>
+                </group>
+
+                <group at="vector-v">
+                  <vector v="v" stroke="#D55E00" thickness="3"/>
+                  <label anchor="(-1.2,-2.4)" alignment="e" offset="(6,0)" color="#B34700"><m>\vec{v}=\langle -2,-4\rangle</m></label>
+                </group>
+              </coordinates>
+
+              <annotations text="The vector v equals negative 2 comma negative 4 in standard position, in the third quadrant, with its direction angle theta, and the angle phi between v and the negative x axis.">
+                <annotation ref="grid-axes" text="The coordinate grid and axes, with x from negative 3 to 2 and y from negative 4 to 1."/>
+                <annotation ref="vector-v" text="The vector v, from the origin to negative 2 comma negative 4, in the third quadrant."/>
+                <annotation ref="angle-theta" text="The direction angle theta, measured counter-clockwise from the positive x axis to v. It is pi plus the arctangent of 2, about 243 degrees."/>
+                <annotation ref="angle-phi" text="The angle phi, from the negative x axis to v. It is the part of theta past pi, and tangent of phi equals 4 over 2, so phi is the arctangent of 2."/>
+              </annotations>
+            </diagram>
+          </prefigure>
+        </image>
       </figure>
+      <p>
+        You can explore this graph in Desmos: <url href="https://www.desmos.com/calculator/u2zjru9ihk">link to the graph</url>.
+      </p>
 
       <p>
         Both components of <m>\vec{v}= \langle -2,-4 \rangle</m> are
@@ -560,27 +680,56 @@
           The Triangle Rule for adding vector <m>\vec{u}=\langle 1,1\rangle</m> and vector <m>\vec{v}=\langle 1,-2\rangle</m>: <m>\vec{u}</m> is drawn from the origin, <m>\vec{v}</m> is drawn from the tip of <m>\vec{u}</m>, and the sum <m>\vec{u}+\vec{v}</m> is drawn from the origin to the tip of <m>\vec{v}</m>.
         </caption>
 
-        <interactive xml:id="interactive-ch01-01-ex-1-6" width="85%" aspect="4:3"
-          desmos="bdv2oivnna">
-          <instructions>
+        <image width="45%">
+          <shortdescription> The Triangle Rule for adding vector u with coordinates x = 1, y = 1 and vector v with coordinates x = 1, y = -2: u is drawn from the origin, v is drawn from the tip of u, and the sum u plus v is drawn from the origin to the tip of v.</shortdescription>
+          <description>
             <p>
-              You can minimize the side bar by clicking on the arrow icon. You can save a copy and create your own version of the graph by clicking on the "Save" button in the upper right corner of the graph. You can open in a new page from here:
-              <url href="https://www.desmos.com/calculator/bdv2oivnna" target="_blank" rel="noopener noreferrer">link to the graph</url>
+              The Triangle Rule for adding vector <m>\vec{u}=\langle 1,1\rangle</m> and vector <m>\vec{v}=\langle 1,-2\rangle</m>: <m>\vec{u}</m> is drawn from the origin, <m>\vec{v}</m> is drawn from the tip of <m>\vec{u}</m>, and the sum <m>\vec{u}+\vec{v}</m> is drawn from the origin to the tip of <m>\vec{v}</m>.
             </p>
-          </instructions>
+          </description>
+          <prefigure xmlns="https://prefigure.org" label="pf-ch01-01-ex-1-6">
+            <diagram dimensions="(325,400)" margins="5">
+              <!-- Example 1.6: Triangle Rule for u=<1,1>, v=<1,-2>; u+v=<2,-1>. The dashed vectors (v first, then u) are in the Desmos original bdv2oivnna. -->
+              <definition>u=(1,1)</definition>
+              <definition>v=(1,-2)</definition>
+              <coordinates bbox="[-0.5,-2.5,2.75,1.5]">
+                <grid-axes at="grid-axes" xlabel="x" ylabel="y"/>
 
-          <static>
-            <image source="/images/Example-1.6.png">
-              <shortdescription> The Triangle Rule for adding vector u with coordinates x = 1, y = 1 and vector v with coordinates x = 1, y = -2: u is drawn from the origin, v is drawn from the tip of u, and the sum u plus v is drawn from the origin to the tip of v.</shortdescription>
-              <description>
-                <p>
-                  The Triangle Rule for adding vector <m>\vec{u}=\langle 1,1\rangle</m> and vector <m>\vec{v}=\langle 1,-2\rangle</m>: <m>\vec{u}</m> is drawn from the origin, <m>\vec{v}</m> is drawn from the tip of <m>\vec{u}</m>, and the sum <m>\vec{u}+\vec{v}</m> is drawn from the origin to the tip of <m>\vec{v}</m>.
-                </p>
-              </description>
-            </image>
-          </static>
-        </interactive>
+                <group at="other-order">
+                  <vector v="v" stroke="#D55E00" thickness="2" dash="6 4" stroke-opacity="0.6"/>
+                  <vector v="u" tail="v" stroke="#0072B2" thickness="2" dash="6 4" stroke-opacity="0.6"/>
+                </group>
+
+                <group at="vector-u">
+                  <vector v="u" stroke="#0072B2" thickness="3"/>
+                  <label anchor="(0.5,0.5)" alignment="nw" color="#0072B2"><m>\vec{u}</m></label>
+                </group>
+
+                <group at="vector-v">
+                  <vector v="v" tail="u" stroke="#D55E00" thickness="3"/>
+                  <label anchor="(1.65,-0.3)" alignment="e" offset="(4,0)" color="#B34700"><m>\vec{v}</m></label>
+                </group>
+
+                <group at="vector-sum">
+                  <vector v="u+v" stroke="black" thickness="3"/>
+                  <label anchor="(1,-0.5)" alignment="sw" offset="(-2,-2)"><m>\vec{u}+\vec{v}</m></label>
+                </group>
+              </coordinates>
+
+              <annotations text="The Triangle Rule for adding u equals 1 comma 1 and v equals 1 comma negative 2. The sum u plus v is 2 comma negative 1.">
+                <annotation ref="grid-axes" text="The coordinate grid and axes, with x from 0 to 2 and y from negative 2 to 1."/>
+                <annotation ref="vector-u" text="Step 1: u in standard position, from the origin to 1 comma 1."/>
+                <annotation ref="vector-v" text="Step 2: v drawn from the tip of u, from 1 comma 1 to 2 comma negative 1."/>
+                <annotation ref="vector-sum" text="Step 3: the sum u plus v, from the origin to the tip of v, at 2 comma negative 1."/>
+                <annotation ref="other-order" text="Dashed: adding in the other order, v first and then u, ends at the same point, 2 comma negative 1."/>
+              </annotations>
+            </diagram>
+          </prefigure>
+        </image>
       </figure>
+      <p>
+        You can explore this graph in Desmos: <url href="https://www.desmos.com/calculator/bdv2oivnna">link to the graph</url>.
+      </p>
       
     </statement>
 
@@ -739,53 +888,78 @@
             <caption>
             The vector <m>\vec{v}</m> with coordinates <m>x = -1, y = 1</m>, and the scaled vector <m>4\vec{v}</m> with coordinates <m>x = -4, y = 4</m>.
             </caption>
-            <interactive xml:id="interactive-ch01-01-ex-1-8a" width="85%" aspect="4:3"
-              desmos="wyy5tliu4r">
-              <!--<instructions>
+            <image>
+              <shortdescription>The vector v with coordinates x = -1, y = 1, and the scaled vector 4 v with coordinates x = -4, y = 4.</shortdescription>
+              <description>
                 <p>
-                  You can minimize the side bar by clicking on the arrow icon. You can save a copy and create your own version of the graph by clicking on the "Save" button in the upper right corner of the graph. You can open in a new page from here:
-                  <url href="https://www.desmos.com/calculator/wyy5tliu4r" target="_blank" rel="noopener noreferrer">link to the graph</url>
-                </p>
-              </instructions>-->
+                  The vector <m>\vec{v}</m> with coordinates <m>x = -1, y = 1</m>, and the scaled vector <m>4\vec{v}</m> with coordinates <m>x = -4, y = 4</m>.
+                  </p>
+              </description>
+              <prefigure xmlns="https://prefigure.org" label="pf-ch01-01-ex-1-8a">
+                <diagram dimensions="(330,300)" margins="5">
+                  <!-- Example 1.8 (left): v=<-1,1> and 4v=<-4,4>. Data from Desmos wyy5tliu4r. -->
+                  <definition>v=(-1,1)</definition>
+                  <coordinates bbox="[-4.5,-0.5,1,4.5]">
+                    <grid-axes at="grid-axes" xlabel="x" ylabel="y"/>
 
-              <static>
-                <image source="/images/Example-1.8-1.png">
-                  <shortdescription>The vector v with coordinates x = -1, y = 1, and the scaled vector 4 v with coordinates x = -4, y = 4.</shortdescription>
-                  <description>
-                    <p>
-                      The vector <m>\vec{v}</m> with coordinates <m>x = -1, y = 1</m>, and the scaled vector <m>4\vec{v}</m> with coordinates <m>x = -4, y = 4</m>.
-                      </p>
-                  </description>
-                </image>
-              </static>
-            </interactive>
+                    <group at="vector-4v">
+                      <vector v="4*v" stroke="#0072B2" thickness="3"/>
+                      <label anchor="(-2.5,2.5)" alignment="ne" offset="(2,2)" color="#0072B2"><m>4\vec{v}=\langle -4,4\rangle</m></label>
+                    </group>
+
+                    <group at="vector-v">
+                      <vector v="v" stroke="#D55E00" thickness="5"/>
+                      <label anchor="(-0.5,0.5)" alignment="sw" offset="(-4,-4)" color="#B34700"><m>\vec{v}</m></label>
+                    </group>
+                  </coordinates>
+
+                  <annotations text="The vector v equals negative 1 comma 1 and the vector 4 v equals negative 4 comma 4, both in standard position along the same line.">
+                    <annotation ref="grid-axes" text="The coordinate grid and axes, with x from negative 4 to 1 and y from 0 to 4."/>
+                    <annotation ref="vector-v" text="The vector v, from the origin to negative 1 comma 1. Its length is the square root of 2."/>
+                    <annotation ref="vector-4v" text="The vector 4 v, from the origin to negative 4 comma 4. It points the same way as v and is 4 times as long."/>
+                  </annotations>
+                </diagram>
+              </prefigure>
+            </image>
           </figure>
           <figure xml:id="fig-ch01-01-ex-1-8b">
             <caption>
             The vector <m>\vec{v}</m> with coordinates <m>x = -1, y = 1</m>, and the scaled vector <m>-\frac{1}{2}\vec{v}</m> with coordinates <m>x = \frac{1}{2}, y = -\frac{1}{2}</m>.
             </caption>
 
-            <interactive xml:id="interactive-ch01-01-ex-1-8b" width="85%" aspect="4:3"
-              desmos="9hybq5dgmi">
-              <!--<instructions>
+            <image>
+              <shortdescription>The vector v with coordinates x = -1, y = 1, and the scaled vector negative 0.5 v with coordinates x = 0.5, y = -0.5.</shortdescription>
+              <description>
                 <p>
-                  You can minimize the side bar by clicking on the arrow icon. You can save a copy and create your own version of the graph by clicking on the "Save" button in the upper right corner of the graph. You can open in a new page from here:
-                  <url href="https://www.desmos.com/calculator/9hybq5dgmi" target="_blank" rel="noopener noreferrer">link to the graph</url>
+                The vector <m>\vec{v}</m> with coordinates <m>x = -1, y = 1</m>, and the scaled vector <m>-\frac{1}{2}\vec{v}</m> with coordinates <m>x = \frac{1}{2}, y = -\frac{1}{2}</m>.
                 </p>
-              </instructions>-->
+              </description>
+              <prefigure xmlns="https://prefigure.org" label="pf-ch01-01-ex-1-8b">
+                <diagram dimensions="(420,300)" margins="5">
+                  <!-- Example 1.8 (right): v=<-1,1> and -(1/2)v=<1/2,-1/2>. Data from Desmos 9hybq5dgmi, whose label reads "1/2 v" (minus sign missing); corrected here. -->
+                  <definition>v=(-1,1)</definition>
+                  <coordinates bbox="[-1.5,-1,2,1.5]">
+                    <grid-axes at="grid-axes" xlabel="x" ylabel="y"/>
 
-              <static>
-                <image source="/images/Example-1.8-2.png">
-                  <shortdescription>The vector v with coordinates x = -1, y = 1, and the scaled vector negative 0.5 v with coordinates x = 0.5, y = -0.5.</shortdescription>
-                  <description>
-                    <p>
-                    The vector <m>\vec{v}</m> with coordinates <m>x = -1, y = 1</m>, and the scaled vector <m>-\frac{1}{2}\vec{v}</m> with coordinates <m>x = \frac{1}{2}, y = -\frac{1}{2}</m>.
-                    </p>
-                  </description>
-                </image>
-              </static>
-            
-            </interactive>
+                    <group at="vector-v">
+                      <vector v="v" stroke="#D55E00" thickness="3"/>
+                      <label anchor="(-0.5,0.5)" alignment="ne" offset="(5,5)" color="#B34700"><m>\vec{v}=\langle -1,1\rangle</m></label>
+                    </group>
+
+                    <group at="vector-half">
+                      <vector v="-0.5*v" stroke="#0072B2" thickness="3"/>
+                      <label anchor="(0.5,-0.5)" alignment="se" offset="(6,-8)" color="#0072B2"><m>-\frac{1}{2}\vec{v}=\left\langle \frac{1}{2},-\frac{1}{2}\right\rangle</m></label>
+                    </group>
+                  </coordinates>
+
+                  <annotations text="The vector v equals negative 1 comma 1 and the vector negative one half v equals one half comma negative one half, both in standard position along the same line.">
+                    <annotation ref="grid-axes" text="The coordinate grid and axes, with x from negative 1.5 to 1 and y from negative 1 to 1.5."/>
+                    <annotation ref="vector-v" text="The vector v, from the origin to negative 1 comma 1."/>
+                    <annotation ref="vector-half" text="The vector negative one half v, from the origin to one half comma negative one half. It points the opposite way to v and is half as long."/>
+                  </annotations>
+                </diagram>
+              </prefigure>
+            </image>
           </figure>
 
         </sidebyside>
@@ -794,7 +968,7 @@
 
       </figure>
       <p>
-         You can minimize the side bar by clicking on the arrow icon. You can save a copy and create your own version of the graph by clicking on the "Save" button in the upper right corner of the graph. You can open in a new page from here:
+         You can explore these graphs in Desmos:
          <url href="https://www.desmos.com/calculator/wyy5tliu4r" target="_blank" rel="noopener noreferrer">link to the left graph</url>,
          <url href="https://www.desmos.com/calculator/9hybq5dgmi" target="_blank" rel="noopener noreferrer">link to the right graph</url>
       </p>
