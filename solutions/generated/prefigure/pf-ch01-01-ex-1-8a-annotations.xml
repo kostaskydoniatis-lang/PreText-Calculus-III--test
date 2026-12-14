@@ -1,0 +1,70 @@
+<diagram>
+  <annotations language="en">
+    <annotation id="pf-ch01-01-ex-1-8a-figure" speech2="The vector v equals negative 1 comma 1 and the vector 4 v equals negative 4 comma 4, both in standard position along the same line.">
+      <grouped>pf-ch01-01-ex-1-8a-figure</grouped>
+      <position>1</position>
+      <children>
+        <active>pf-ch01-01-ex-1-8a-grid-axes</active>
+        <active>pf-ch01-01-ex-1-8a-grid-axes</active>
+        <active>pf-ch01-01-ex-1-8a-vector-v</active>
+        <active>pf-ch01-01-ex-1-8a-vector-4v</active>
+      </children>
+      <components>
+        <active>pf-ch01-01-ex-1-8a-grid-axes</active>
+        <active>pf-ch01-01-ex-1-8a-grid-axes</active>
+        <active>pf-ch01-01-ex-1-8a-vector-v</active>
+        <active>pf-ch01-01-ex-1-8a-vector-4v</active>
+      </components>
+    </annotation>
+    <annotation id="pf-ch01-01-ex-1-8a-grid-axes" speech2="The coordinate grid and axes">
+      <grouped>pf-ch01-01-ex-1-8a-grid-axes</grouped>
+      <position>1</position>
+      <children>
+        <active>pf-ch01-01-ex-1-8a-grid</active>
+        <active>pf-ch01-01-ex-1-8a-axes</active>
+      </children>
+      <components>
+        <active>pf-ch01-01-ex-1-8a-grid</active>
+        <active>pf-ch01-01-ex-1-8a-axes</active>
+      </components>
+      <parents>
+        <grouped>pf-ch01-01-ex-1-8a-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-01-ex-1-8a-grid" speech2="The coordinate grid">
+      <active>pf-ch01-01-ex-1-8a-grid</active>
+      <position>1</position>
+      <parents>
+        <grouped>pf-ch01-01-ex-1-8a-grid-axes</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-01-ex-1-8a-axes" speech2="The coordinate axes">
+      <active>pf-ch01-01-ex-1-8a-axes</active>
+      <position>2</position>
+      <parents>
+        <grouped>pf-ch01-01-ex-1-8a-grid-axes</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-01-ex-1-8a-grid-axes" speech2="The coordinate grid and axes, with x from negative 4 to 1 and y from 0 to 4.">
+      <active>pf-ch01-01-ex-1-8a-grid-axes</active>
+      <position>2</position>
+      <parents>
+        <grouped>pf-ch01-01-ex-1-8a-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-01-ex-1-8a-vector-v" speech2="The vector v, from the origin to negative 1 comma 1. Its length is the square root of 2.">
+      <active>pf-ch01-01-ex-1-8a-vector-v</active>
+      <position>3</position>
+      <parents>
+        <grouped>pf-ch01-01-ex-1-8a-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-01-ex-1-8a-vector-4v" speech2="The vector 4 v, from the origin to negative 4 comma 4. It points the same way as v and is 4 times as long.">
+      <active>pf-ch01-01-ex-1-8a-vector-4v</active>
+      <position>4</position>
+      <parents>
+        <grouped>pf-ch01-01-ex-1-8a-figure</grouped>
+      </parents>
+    </annotation>
+  </annotations>
+</diagram>

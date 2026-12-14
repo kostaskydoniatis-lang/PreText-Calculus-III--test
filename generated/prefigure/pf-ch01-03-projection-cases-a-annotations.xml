@@ -1,0 +1,106 @@
+<diagram>
+  <annotations language="en">
+    <annotation id="pf-ch01-03-projection-cases-a-figure" speech2="The orthogonal projection of u onto v when the angle theta between them is less than pi over 2. The projection points in the same direction as v.">
+      <grouped>pf-ch01-03-projection-cases-a-figure</grouped>
+      <position>1</position>
+      <children>
+        <active>pf-ch01-03-projection-cases-a-grid-axes</active>
+        <active>pf-ch01-03-projection-cases-a-grid-axes</active>
+        <active>pf-ch01-03-projection-cases-a-vector-v</active>
+        <active>pf-ch01-03-projection-cases-a-line-v</active>
+        <active>pf-ch01-03-projection-cases-a-vector-u</active>
+        <active>pf-ch01-03-projection-cases-a-angle-theta</active>
+        <active>pf-ch01-03-projection-cases-a-perpendicular</active>
+        <active>pf-ch01-03-projection-cases-a-vector-proj</active>
+      </children>
+      <components>
+        <active>pf-ch01-03-projection-cases-a-grid-axes</active>
+        <active>pf-ch01-03-projection-cases-a-grid-axes</active>
+        <active>pf-ch01-03-projection-cases-a-vector-v</active>
+        <active>pf-ch01-03-projection-cases-a-line-v</active>
+        <active>pf-ch01-03-projection-cases-a-vector-u</active>
+        <active>pf-ch01-03-projection-cases-a-angle-theta</active>
+        <active>pf-ch01-03-projection-cases-a-perpendicular</active>
+        <active>pf-ch01-03-projection-cases-a-vector-proj</active>
+      </components>
+    </annotation>
+    <annotation id="pf-ch01-03-projection-cases-a-grid-axes" speech2="The coordinate grid and axes">
+      <grouped>pf-ch01-03-projection-cases-a-grid-axes</grouped>
+      <position>1</position>
+      <children>
+        <active>pf-ch01-03-projection-cases-a-grid</active>
+        <active>pf-ch01-03-projection-cases-a-axes</active>
+      </children>
+      <components>
+        <active>pf-ch01-03-projection-cases-a-grid</active>
+        <active>pf-ch01-03-projection-cases-a-axes</active>
+      </components>
+      <parents>
+        <grouped>pf-ch01-03-projection-cases-a-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-03-projection-cases-a-grid" speech2="The coordinate grid">
+      <active>pf-ch01-03-projection-cases-a-grid</active>
+      <position>1</position>
+      <parents>
+        <grouped>pf-ch01-03-projection-cases-a-grid-axes</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-03-projection-cases-a-axes" speech2="The coordinate axes">
+      <active>pf-ch01-03-projection-cases-a-axes</active>
+      <position>2</position>
+      <parents>
+        <grouped>pf-ch01-03-projection-cases-a-grid-axes</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-03-projection-cases-a-grid-axes" speech2="The coordinate grid and axes.">
+      <active>pf-ch01-03-projection-cases-a-grid-axes</active>
+      <position>2</position>
+      <parents>
+        <grouped>pf-ch01-03-projection-cases-a-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-03-projection-cases-a-vector-v" speech2="The vector v equals 4 comma 3.">
+      <active>pf-ch01-03-projection-cases-a-vector-v</active>
+      <position>3</position>
+      <parents>
+        <grouped>pf-ch01-03-projection-cases-a-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-03-projection-cases-a-line-v" speech2="The line through the origin in the direction of v.">
+      <active>pf-ch01-03-projection-cases-a-line-v</active>
+      <position>4</position>
+      <parents>
+        <grouped>pf-ch01-03-projection-cases-a-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-03-projection-cases-a-vector-u" speech2="The vector u equals negative 1 comma 5.">
+      <active>pf-ch01-03-projection-cases-a-vector-u</active>
+      <position>5</position>
+      <parents>
+        <grouped>pf-ch01-03-projection-cases-a-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-03-projection-cases-a-angle-theta" speech2="The angle theta between u and v, about 64 degrees, which is less than pi over 2.">
+      <active>pf-ch01-03-projection-cases-a-angle-theta</active>
+      <position>6</position>
+      <parents>
+        <grouped>pf-ch01-03-projection-cases-a-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-03-projection-cases-a-perpendicular" speech2="A segment from the tip of u that meets the line of v at a right angle.">
+      <active>pf-ch01-03-projection-cases-a-perpendicular</active>
+      <position>7</position>
+      <parents>
+        <grouped>pf-ch01-03-projection-cases-a-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-03-projection-cases-a-vector-proj" speech2="The projection of u onto v, from the origin to where the perpendicular meets the line. It points the same way as v.">
+      <active>pf-ch01-03-projection-cases-a-vector-proj</active>
+      <position>8</position>
+      <parents>
+        <grouped>pf-ch01-03-projection-cases-a-figure</grouped>
+      </parents>
+    </annotation>
+  </annotations>
+</diagram>

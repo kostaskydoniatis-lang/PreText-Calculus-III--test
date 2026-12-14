@@ -1,0 +1,7 @@
+/* PreFigure diagrams in dark mode (CLAUDE 2026-12-14, added at the user's request).
+   Loaded by html.css.extra in project.ptx (web and solutions targets); the build copies it to external/.
+   PreTeXt keeps a white background behind images in dark mode (--ptx-image-bg: white), but
+   PreFigure's MathJax labels and axis numbers are drawn in currentColor, which dark mode turns
+   near-white, so uncoloured labels vanish. This keeps them black. Remove it if PreTeXt ever gives
+   images a dark background in dark mode. */
+.dark-mode .image-box .ChemAccess-element svg { color: #000; }

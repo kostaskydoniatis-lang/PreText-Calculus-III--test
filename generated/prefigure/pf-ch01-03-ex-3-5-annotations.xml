@@ -1,0 +1,106 @@
+<diagram>
+  <annotations language="en">
+    <annotation id="pf-ch01-03-ex-3-5-figure" speech2="The vectors u, v and w, with the projections of u and w onto v. The projection of u points the same way as v; the projection of w points the opposite way.">
+      <grouped>pf-ch01-03-ex-3-5-figure</grouped>
+      <position>1</position>
+      <children>
+        <active>pf-ch01-03-ex-3-5-grid-axes</active>
+        <active>pf-ch01-03-ex-3-5-grid-axes</active>
+        <active>pf-ch01-03-ex-3-5-vector-v</active>
+        <active>pf-ch01-03-ex-3-5-vector-u</active>
+        <active>pf-ch01-03-ex-3-5-vector-proj-u</active>
+        <active>pf-ch01-03-ex-3-5-vector-w</active>
+        <active>pf-ch01-03-ex-3-5-vector-proj-w</active>
+        <active>pf-ch01-03-ex-3-5-perpendiculars</active>
+      </children>
+      <components>
+        <active>pf-ch01-03-ex-3-5-grid-axes</active>
+        <active>pf-ch01-03-ex-3-5-grid-axes</active>
+        <active>pf-ch01-03-ex-3-5-vector-v</active>
+        <active>pf-ch01-03-ex-3-5-vector-u</active>
+        <active>pf-ch01-03-ex-3-5-vector-proj-u</active>
+        <active>pf-ch01-03-ex-3-5-vector-w</active>
+        <active>pf-ch01-03-ex-3-5-vector-proj-w</active>
+        <active>pf-ch01-03-ex-3-5-perpendiculars</active>
+      </components>
+    </annotation>
+    <annotation id="pf-ch01-03-ex-3-5-grid-axes" speech2="The coordinate grid and axes">
+      <grouped>pf-ch01-03-ex-3-5-grid-axes</grouped>
+      <position>1</position>
+      <children>
+        <active>pf-ch01-03-ex-3-5-grid</active>
+        <active>pf-ch01-03-ex-3-5-axes</active>
+      </children>
+      <components>
+        <active>pf-ch01-03-ex-3-5-grid</active>
+        <active>pf-ch01-03-ex-3-5-axes</active>
+      </components>
+      <parents>
+        <grouped>pf-ch01-03-ex-3-5-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-03-ex-3-5-grid" speech2="The coordinate grid">
+      <active>pf-ch01-03-ex-3-5-grid</active>
+      <position>1</position>
+      <parents>
+        <grouped>pf-ch01-03-ex-3-5-grid-axes</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-03-ex-3-5-axes" speech2="The coordinate axes">
+      <active>pf-ch01-03-ex-3-5-axes</active>
+      <position>2</position>
+      <parents>
+        <grouped>pf-ch01-03-ex-3-5-grid-axes</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-03-ex-3-5-grid-axes" speech2="The coordinate grid and axes, with x from negative 4 to 6 and y from negative 4 to 12.">
+      <active>pf-ch01-03-ex-3-5-grid-axes</active>
+      <position>2</position>
+      <parents>
+        <grouped>pf-ch01-03-ex-3-5-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-03-ex-3-5-vector-v" speech2="The vector v equals 5 comma 12.">
+      <active>pf-ch01-03-ex-3-5-vector-v</active>
+      <position>3</position>
+      <parents>
+        <grouped>pf-ch01-03-ex-3-5-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-03-ex-3-5-vector-u" speech2="The vector u equals 4 comma 3.">
+      <active>pf-ch01-03-ex-3-5-vector-u</active>
+      <position>4</position>
+      <parents>
+        <grouped>pf-ch01-03-ex-3-5-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-03-ex-3-5-vector-proj-u" speech2="The projection of u onto v, 56 over 169 times v, about 1.66 comma 3.98. It lies along v and points the same way.">
+      <active>pf-ch01-03-ex-3-5-vector-proj-u</active>
+      <position>5</position>
+      <parents>
+        <grouped>pf-ch01-03-ex-3-5-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-03-ex-3-5-vector-w" speech2="The vector w equals negative 4 comma negative 3, which is negative u.">
+      <active>pf-ch01-03-ex-3-5-vector-w</active>
+      <position>6</position>
+      <parents>
+        <grouped>pf-ch01-03-ex-3-5-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-03-ex-3-5-vector-proj-w" speech2="The projection of w onto v, negative 56 over 169 times v, about negative 1.66 comma negative 3.98. It points opposite to v.">
+      <active>pf-ch01-03-ex-3-5-vector-proj-w</active>
+      <position>7</position>
+      <parents>
+        <grouped>pf-ch01-03-ex-3-5-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-03-ex-3-5-perpendiculars" speech2="Dashed segments from the tips of u and w that meet the line of v at right angles.">
+      <active>pf-ch01-03-ex-3-5-perpendiculars</active>
+      <position>8</position>
+      <parents>
+        <grouped>pf-ch01-03-ex-3-5-figure</grouped>
+      </parents>
+    </annotation>
+  </annotations>
+</diagram>

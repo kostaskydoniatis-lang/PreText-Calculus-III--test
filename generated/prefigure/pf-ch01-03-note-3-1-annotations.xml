@@ -1,0 +1,88 @@
+<diagram>
+  <annotations language="en">
+    <annotation id="pf-ch01-03-note-3-1-figure" speech2="Two vectors u and v from the origin, and the two angles they make: the angle between them, which is less than pi, and the other angle, which is not the angle between them.">
+      <grouped>pf-ch01-03-note-3-1-figure</grouped>
+      <position>1</position>
+      <children>
+        <active>pf-ch01-03-note-3-1-grid-axes</active>
+        <active>pf-ch01-03-note-3-1-grid-axes</active>
+        <active>pf-ch01-03-note-3-1-vector-u</active>
+        <active>pf-ch01-03-note-3-1-vector-v</active>
+        <active>pf-ch01-03-note-3-1-angle-between</active>
+        <active>pf-ch01-03-note-3-1-angle-other</active>
+      </children>
+      <components>
+        <active>pf-ch01-03-note-3-1-grid-axes</active>
+        <active>pf-ch01-03-note-3-1-grid-axes</active>
+        <active>pf-ch01-03-note-3-1-vector-u</active>
+        <active>pf-ch01-03-note-3-1-vector-v</active>
+        <active>pf-ch01-03-note-3-1-angle-between</active>
+        <active>pf-ch01-03-note-3-1-angle-other</active>
+      </components>
+    </annotation>
+    <annotation id="pf-ch01-03-note-3-1-grid-axes" speech2="The coordinate grid and axes">
+      <grouped>pf-ch01-03-note-3-1-grid-axes</grouped>
+      <position>1</position>
+      <children>
+        <active>pf-ch01-03-note-3-1-grid</active>
+        <active>pf-ch01-03-note-3-1-axes</active>
+      </children>
+      <components>
+        <active>pf-ch01-03-note-3-1-grid</active>
+        <active>pf-ch01-03-note-3-1-axes</active>
+      </components>
+      <parents>
+        <grouped>pf-ch01-03-note-3-1-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-03-note-3-1-grid" speech2="The coordinate grid">
+      <active>pf-ch01-03-note-3-1-grid</active>
+      <position>1</position>
+      <parents>
+        <grouped>pf-ch01-03-note-3-1-grid-axes</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-03-note-3-1-axes" speech2="The coordinate axes">
+      <active>pf-ch01-03-note-3-1-axes</active>
+      <position>2</position>
+      <parents>
+        <grouped>pf-ch01-03-note-3-1-grid-axes</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-03-note-3-1-grid-axes" speech2="The coordinate grid and axes.">
+      <active>pf-ch01-03-note-3-1-grid-axes</active>
+      <position>2</position>
+      <parents>
+        <grouped>pf-ch01-03-note-3-1-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-03-note-3-1-vector-u" speech2="The vector u equals 2 comma 1, pointing up and to the right.">
+      <active>pf-ch01-03-note-3-1-vector-u</active>
+      <position>3</position>
+      <parents>
+        <grouped>pf-ch01-03-note-3-1-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-03-note-3-1-vector-v" speech2="The vector v equals 0 comma negative 4, pointing straight down.">
+      <active>pf-ch01-03-note-3-1-vector-v</active>
+      <position>4</position>
+      <parents>
+        <grouped>pf-ch01-03-note-3-1-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-03-note-3-1-angle-between" speech2="The angle between u and v, about 117 degrees, measured from v counter-clockwise to u. It is between 0 and pi, so it is the angle between the vectors.">
+      <active>pf-ch01-03-note-3-1-angle-between</active>
+      <position>5</position>
+      <parents>
+        <grouped>pf-ch01-03-note-3-1-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-03-note-3-1-angle-other" speech2="The other angle, about 243 degrees, measured from u counter-clockwise to v. It is more than pi, so it is not the angle between the vectors.">
+      <active>pf-ch01-03-note-3-1-angle-other</active>
+      <position>6</position>
+      <parents>
+        <grouped>pf-ch01-03-note-3-1-figure</grouped>
+      </parents>
+    </annotation>
+  </annotations>
+</diagram>

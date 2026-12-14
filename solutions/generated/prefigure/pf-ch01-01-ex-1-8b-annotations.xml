@@ -1,0 +1,70 @@
+<diagram>
+  <annotations language="en">
+    <annotation id="pf-ch01-01-ex-1-8b-figure" speech2="The vector v equals negative 1 comma 1 and the vector negative one half v equals one half comma negative one half, both in standard position along the same line.">
+      <grouped>pf-ch01-01-ex-1-8b-figure</grouped>
+      <position>1</position>
+      <children>
+        <active>pf-ch01-01-ex-1-8b-grid-axes</active>
+        <active>pf-ch01-01-ex-1-8b-grid-axes</active>
+        <active>pf-ch01-01-ex-1-8b-vector-v</active>
+        <active>pf-ch01-01-ex-1-8b-vector-half</active>
+      </children>
+      <components>
+        <active>pf-ch01-01-ex-1-8b-grid-axes</active>
+        <active>pf-ch01-01-ex-1-8b-grid-axes</active>
+        <active>pf-ch01-01-ex-1-8b-vector-v</active>
+        <active>pf-ch01-01-ex-1-8b-vector-half</active>
+      </components>
+    </annotation>
+    <annotation id="pf-ch01-01-ex-1-8b-grid-axes" speech2="The coordinate grid and axes">
+      <grouped>pf-ch01-01-ex-1-8b-grid-axes</grouped>
+      <position>1</position>
+      <children>
+        <active>pf-ch01-01-ex-1-8b-grid</active>
+        <active>pf-ch01-01-ex-1-8b-axes</active>
+      </children>
+      <components>
+        <active>pf-ch01-01-ex-1-8b-grid</active>
+        <active>pf-ch01-01-ex-1-8b-axes</active>
+      </components>
+      <parents>
+        <grouped>pf-ch01-01-ex-1-8b-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-01-ex-1-8b-grid" speech2="The coordinate grid">
+      <active>pf-ch01-01-ex-1-8b-grid</active>
+      <position>1</position>
+      <parents>
+        <grouped>pf-ch01-01-ex-1-8b-grid-axes</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-01-ex-1-8b-axes" speech2="The coordinate axes">
+      <active>pf-ch01-01-ex-1-8b-axes</active>
+      <position>2</position>
+      <parents>
+        <grouped>pf-ch01-01-ex-1-8b-grid-axes</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-01-ex-1-8b-grid-axes" speech2="The coordinate grid and axes, with x from negative 1.5 to 1 and y from negative 1 to 1.5.">
+      <active>pf-ch01-01-ex-1-8b-grid-axes</active>
+      <position>2</position>
+      <parents>
+        <grouped>pf-ch01-01-ex-1-8b-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-01-ex-1-8b-vector-v" speech2="The vector v, from the origin to negative 1 comma 1.">
+      <active>pf-ch01-01-ex-1-8b-vector-v</active>
+      <position>3</position>
+      <parents>
+        <grouped>pf-ch01-01-ex-1-8b-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-01-ex-1-8b-vector-half" speech2="The vector negative one half v, from the origin to one half comma negative one half. It points the opposite way to v and is half as long.">
+      <active>pf-ch01-01-ex-1-8b-vector-half</active>
+      <position>4</position>
+      <parents>
+        <grouped>pf-ch01-01-ex-1-8b-figure</grouped>
+      </parents>
+    </annotation>
+  </annotations>
+</diagram>

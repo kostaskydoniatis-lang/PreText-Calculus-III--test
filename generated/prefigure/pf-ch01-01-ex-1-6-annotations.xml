@@ -1,0 +1,88 @@
+<diagram>
+  <annotations language="en">
+    <annotation id="pf-ch01-01-ex-1-6-figure" speech2="The Triangle Rule for adding u equals 1 comma 1 and v equals 1 comma negative 2. The sum u plus v is 2 comma negative 1.">
+      <grouped>pf-ch01-01-ex-1-6-figure</grouped>
+      <position>1</position>
+      <children>
+        <active>pf-ch01-01-ex-1-6-grid-axes</active>
+        <active>pf-ch01-01-ex-1-6-grid-axes</active>
+        <active>pf-ch01-01-ex-1-6-vector-u</active>
+        <active>pf-ch01-01-ex-1-6-vector-v</active>
+        <active>pf-ch01-01-ex-1-6-vector-sum</active>
+        <active>pf-ch01-01-ex-1-6-other-order</active>
+      </children>
+      <components>
+        <active>pf-ch01-01-ex-1-6-grid-axes</active>
+        <active>pf-ch01-01-ex-1-6-grid-axes</active>
+        <active>pf-ch01-01-ex-1-6-vector-u</active>
+        <active>pf-ch01-01-ex-1-6-vector-v</active>
+        <active>pf-ch01-01-ex-1-6-vector-sum</active>
+        <active>pf-ch01-01-ex-1-6-other-order</active>
+      </components>
+    </annotation>
+    <annotation id="pf-ch01-01-ex-1-6-grid-axes" speech2="The coordinate grid and axes">
+      <grouped>pf-ch01-01-ex-1-6-grid-axes</grouped>
+      <position>1</position>
+      <children>
+        <active>pf-ch01-01-ex-1-6-grid</active>
+        <active>pf-ch01-01-ex-1-6-axes</active>
+      </children>
+      <components>
+        <active>pf-ch01-01-ex-1-6-grid</active>
+        <active>pf-ch01-01-ex-1-6-axes</active>
+      </components>
+      <parents>
+        <grouped>pf-ch01-01-ex-1-6-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-01-ex-1-6-grid" speech2="The coordinate grid">
+      <active>pf-ch01-01-ex-1-6-grid</active>
+      <position>1</position>
+      <parents>
+        <grouped>pf-ch01-01-ex-1-6-grid-axes</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-01-ex-1-6-axes" speech2="The coordinate axes">
+      <active>pf-ch01-01-ex-1-6-axes</active>
+      <position>2</position>
+      <parents>
+        <grouped>pf-ch01-01-ex-1-6-grid-axes</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-01-ex-1-6-grid-axes" speech2="The coordinate grid and axes, with x from 0 to 2 and y from negative 2 to 1.">
+      <active>pf-ch01-01-ex-1-6-grid-axes</active>
+      <position>2</position>
+      <parents>
+        <grouped>pf-ch01-01-ex-1-6-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-01-ex-1-6-vector-u" speech2="Step 1: u in standard position, from the origin to 1 comma 1.">
+      <active>pf-ch01-01-ex-1-6-vector-u</active>
+      <position>3</position>
+      <parents>
+        <grouped>pf-ch01-01-ex-1-6-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-01-ex-1-6-vector-v" speech2="Step 2: v drawn from the tip of u, from 1 comma 1 to 2 comma negative 1.">
+      <active>pf-ch01-01-ex-1-6-vector-v</active>
+      <position>4</position>
+      <parents>
+        <grouped>pf-ch01-01-ex-1-6-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-01-ex-1-6-vector-sum" speech2="Step 3: the sum u plus v, from the origin to the tip of v, at 2 comma negative 1.">
+      <active>pf-ch01-01-ex-1-6-vector-sum</active>
+      <position>5</position>
+      <parents>
+        <grouped>pf-ch01-01-ex-1-6-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-01-ex-1-6-other-order" speech2="Dashed: adding in the other order, v first and then u, ends at the same point, 2 comma negative 1.">
+      <active>pf-ch01-01-ex-1-6-other-order</active>
+      <position>6</position>
+      <parents>
+        <grouped>pf-ch01-01-ex-1-6-figure</grouped>
+      </parents>
+    </annotation>
+  </annotations>
+</diagram>

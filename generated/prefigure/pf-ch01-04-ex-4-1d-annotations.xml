@@ -1,0 +1,79 @@
+<diagram>
+  <annotations language="en">
+    <annotation id="pf-ch01-04-ex-4-1d-figure" speech2="Case d: two vectors u and v in the x y plane, with the angle from u to v measured counter-clockwise equal to 5 pi over 12.">
+      <grouped>pf-ch01-04-ex-4-1d-figure</grouped>
+      <position>1</position>
+      <children>
+        <active>pf-ch01-04-ex-4-1d-grid-axes</active>
+        <active>pf-ch01-04-ex-4-1d-grid-axes</active>
+        <active>pf-ch01-04-ex-4-1d-vector-u</active>
+        <active>pf-ch01-04-ex-4-1d-vector-v</active>
+        <active>pf-ch01-04-ex-4-1d-angle</active>
+      </children>
+      <components>
+        <active>pf-ch01-04-ex-4-1d-grid-axes</active>
+        <active>pf-ch01-04-ex-4-1d-grid-axes</active>
+        <active>pf-ch01-04-ex-4-1d-vector-u</active>
+        <active>pf-ch01-04-ex-4-1d-vector-v</active>
+        <active>pf-ch01-04-ex-4-1d-angle</active>
+      </components>
+    </annotation>
+    <annotation id="pf-ch01-04-ex-4-1d-grid-axes" speech2="The coordinate grid and axes">
+      <grouped>pf-ch01-04-ex-4-1d-grid-axes</grouped>
+      <position>1</position>
+      <children>
+        <active>pf-ch01-04-ex-4-1d-grid</active>
+        <active>pf-ch01-04-ex-4-1d-axes</active>
+      </children>
+      <components>
+        <active>pf-ch01-04-ex-4-1d-grid</active>
+        <active>pf-ch01-04-ex-4-1d-axes</active>
+      </components>
+      <parents>
+        <grouped>pf-ch01-04-ex-4-1d-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-04-ex-4-1d-grid" speech2="The coordinate grid">
+      <active>pf-ch01-04-ex-4-1d-grid</active>
+      <position>1</position>
+      <parents>
+        <grouped>pf-ch01-04-ex-4-1d-grid-axes</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-04-ex-4-1d-axes" speech2="The coordinate axes">
+      <active>pf-ch01-04-ex-4-1d-axes</active>
+      <position>2</position>
+      <parents>
+        <grouped>pf-ch01-04-ex-4-1d-grid-axes</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-04-ex-4-1d-grid-axes" speech2="The coordinate grid and axes, with x and y from negative 2 to 2.">
+      <active>pf-ch01-04-ex-4-1d-grid-axes</active>
+      <position>2</position>
+      <parents>
+        <grouped>pf-ch01-04-ex-4-1d-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-04-ex-4-1d-vector-u" speech2="The vector u, of length 2, at angle 4 pi over 3 from the positive x axis.">
+      <active>pf-ch01-04-ex-4-1d-vector-u</active>
+      <position>3</position>
+      <parents>
+        <grouped>pf-ch01-04-ex-4-1d-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-04-ex-4-1d-vector-v" speech2="The vector v, of length 2, at angle 7 pi over 4 from the positive x axis.">
+      <active>pf-ch01-04-ex-4-1d-vector-v</active>
+      <position>4</position>
+      <parents>
+        <grouped>pf-ch01-04-ex-4-1d-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-04-ex-4-1d-angle" speech2="The angle from u to v, measured counter-clockwise: 5 pi over 12.">
+      <active>pf-ch01-04-ex-4-1d-angle</active>
+      <position>5</position>
+      <parents>
+        <grouped>pf-ch01-04-ex-4-1d-figure</grouped>
+      </parents>
+    </annotation>
+  </annotations>
+</diagram>

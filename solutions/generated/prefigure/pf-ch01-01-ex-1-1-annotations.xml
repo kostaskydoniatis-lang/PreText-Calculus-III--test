@@ -1,0 +1,114 @@
+<diagram>
+  <annotations language="en">
+    <annotation id="pf-ch01-01-ex-1-1-figure" speech2="Two vectors in the x y plane, P Q and R S, that have the same length and the same direction but start at different points.">
+      <grouped>pf-ch01-01-ex-1-1-figure</grouped>
+      <position>1</position>
+      <children>
+        <active>pf-ch01-01-ex-1-1-grid-axes</active>
+        <active>pf-ch01-01-ex-1-1-grid-axes</active>
+        <active>pf-ch01-01-ex-1-1-vector-PQ</active>
+        <active>pf-ch01-01-ex-1-1-vector-RS</active>
+      </children>
+      <components>
+        <active>pf-ch01-01-ex-1-1-grid-axes</active>
+        <active>pf-ch01-01-ex-1-1-grid-axes</active>
+        <active>pf-ch01-01-ex-1-1-vector-PQ</active>
+        <active>pf-ch01-01-ex-1-1-vector-RS</active>
+      </components>
+    </annotation>
+    <annotation id="pf-ch01-01-ex-1-1-grid-axes" speech2="The coordinate grid and axes">
+      <grouped>pf-ch01-01-ex-1-1-grid-axes</grouped>
+      <position>1</position>
+      <children>
+        <active>pf-ch01-01-ex-1-1-grid</active>
+        <active>pf-ch01-01-ex-1-1-axes</active>
+      </children>
+      <components>
+        <active>pf-ch01-01-ex-1-1-grid</active>
+        <active>pf-ch01-01-ex-1-1-axes</active>
+      </components>
+      <parents>
+        <grouped>pf-ch01-01-ex-1-1-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-01-ex-1-1-grid" speech2="The coordinate grid">
+      <active>pf-ch01-01-ex-1-1-grid</active>
+      <position>1</position>
+      <parents>
+        <grouped>pf-ch01-01-ex-1-1-grid-axes</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-01-ex-1-1-axes" speech2="The coordinate axes">
+      <active>pf-ch01-01-ex-1-1-axes</active>
+      <position>2</position>
+      <parents>
+        <grouped>pf-ch01-01-ex-1-1-grid-axes</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-01-ex-1-1-grid-axes" speech2="The coordinate grid and axes, with x and y from 0 to 4.">
+      <active>pf-ch01-01-ex-1-1-grid-axes</active>
+      <position>2</position>
+      <parents>
+        <grouped>pf-ch01-01-ex-1-1-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-01-ex-1-1-vector-PQ" speech2="The vector P Q, from P at the origin to Q at 3 comma 2.">
+      <grouped>pf-ch01-01-ex-1-1-vector-PQ</grouped>
+      <position>3</position>
+      <children>
+        <active>pf-ch01-01-ex-1-1-point-P</active>
+        <active>pf-ch01-01-ex-1-1-point-Q</active>
+      </children>
+      <components>
+        <active>pf-ch01-01-ex-1-1-point-P</active>
+        <active>pf-ch01-01-ex-1-1-point-Q</active>
+      </components>
+      <parents>
+        <grouped>pf-ch01-01-ex-1-1-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-01-ex-1-1-point-P" speech2="The point P at 0 comma 0, the tail of the vector.">
+      <active>pf-ch01-01-ex-1-1-point-P</active>
+      <position>1</position>
+      <parents>
+        <grouped>pf-ch01-01-ex-1-1-vector-PQ</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-01-ex-1-1-point-Q" speech2="The point Q at 3 comma 2, the head of the vector.">
+      <active>pf-ch01-01-ex-1-1-point-Q</active>
+      <position>2</position>
+      <parents>
+        <grouped>pf-ch01-01-ex-1-1-vector-PQ</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-01-ex-1-1-vector-RS" speech2="The vector R S, from R at 0.5 comma 2 to S at 3.5 comma 4. It is P Q moved half a unit right and 2 units up.">
+      <grouped>pf-ch01-01-ex-1-1-vector-RS</grouped>
+      <position>4</position>
+      <children>
+        <active>pf-ch01-01-ex-1-1-point-R</active>
+        <active>pf-ch01-01-ex-1-1-point-S</active>
+      </children>
+      <components>
+        <active>pf-ch01-01-ex-1-1-point-R</active>
+        <active>pf-ch01-01-ex-1-1-point-S</active>
+      </components>
+      <parents>
+        <grouped>pf-ch01-01-ex-1-1-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-01-ex-1-1-point-R" speech2="The point R at 0.5 comma 2, the tail of the vector.">
+      <active>pf-ch01-01-ex-1-1-point-R</active>
+      <position>1</position>
+      <parents>
+        <grouped>pf-ch01-01-ex-1-1-vector-RS</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-01-ex-1-1-point-S" speech2="The point S at 3.5 comma 4, the head of the vector.">
+      <active>pf-ch01-01-ex-1-1-point-S</active>
+      <position>2</position>
+      <parents>
+        <grouped>pf-ch01-01-ex-1-1-vector-RS</grouped>
+      </parents>
+    </annotation>
+  </annotations>
+</diagram>

@@ -1,0 +1,79 @@
+<diagram>
+  <annotations language="en">
+    <annotation id="pf-ch01-01-ex-1-4-figure" speech2="The vector v equals negative 2 comma negative 4 in standard position, in the third quadrant, with its direction angle theta, and the angle phi between v and the negative x axis.">
+      <grouped>pf-ch01-01-ex-1-4-figure</grouped>
+      <position>1</position>
+      <children>
+        <active>pf-ch01-01-ex-1-4-grid-axes</active>
+        <active>pf-ch01-01-ex-1-4-grid-axes</active>
+        <active>pf-ch01-01-ex-1-4-vector-v</active>
+        <active>pf-ch01-01-ex-1-4-angle-theta</active>
+        <active>pf-ch01-01-ex-1-4-angle-phi</active>
+      </children>
+      <components>
+        <active>pf-ch01-01-ex-1-4-grid-axes</active>
+        <active>pf-ch01-01-ex-1-4-grid-axes</active>
+        <active>pf-ch01-01-ex-1-4-vector-v</active>
+        <active>pf-ch01-01-ex-1-4-angle-theta</active>
+        <active>pf-ch01-01-ex-1-4-angle-phi</active>
+      </components>
+    </annotation>
+    <annotation id="pf-ch01-01-ex-1-4-grid-axes" speech2="The coordinate grid and axes">
+      <grouped>pf-ch01-01-ex-1-4-grid-axes</grouped>
+      <position>1</position>
+      <children>
+        <active>pf-ch01-01-ex-1-4-grid</active>
+        <active>pf-ch01-01-ex-1-4-axes</active>
+      </children>
+      <components>
+        <active>pf-ch01-01-ex-1-4-grid</active>
+        <active>pf-ch01-01-ex-1-4-axes</active>
+      </components>
+      <parents>
+        <grouped>pf-ch01-01-ex-1-4-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-01-ex-1-4-grid" speech2="The coordinate grid">
+      <active>pf-ch01-01-ex-1-4-grid</active>
+      <position>1</position>
+      <parents>
+        <grouped>pf-ch01-01-ex-1-4-grid-axes</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-01-ex-1-4-axes" speech2="The coordinate axes">
+      <active>pf-ch01-01-ex-1-4-axes</active>
+      <position>2</position>
+      <parents>
+        <grouped>pf-ch01-01-ex-1-4-grid-axes</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-01-ex-1-4-grid-axes" speech2="The coordinate grid and axes, with x from negative 3 to 2 and y from negative 4 to 1.">
+      <active>pf-ch01-01-ex-1-4-grid-axes</active>
+      <position>2</position>
+      <parents>
+        <grouped>pf-ch01-01-ex-1-4-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-01-ex-1-4-vector-v" speech2="The vector v, from the origin to negative 2 comma negative 4, in the third quadrant.">
+      <active>pf-ch01-01-ex-1-4-vector-v</active>
+      <position>3</position>
+      <parents>
+        <grouped>pf-ch01-01-ex-1-4-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-01-ex-1-4-angle-theta" speech2="The direction angle theta, measured counter-clockwise from the positive x axis to v. It is pi plus the arctangent of 2, about 243 degrees.">
+      <active>pf-ch01-01-ex-1-4-angle-theta</active>
+      <position>4</position>
+      <parents>
+        <grouped>pf-ch01-01-ex-1-4-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-01-ex-1-4-angle-phi" speech2="The angle phi, from the negative x axis to v. It is the part of theta past pi, and tangent of phi equals 4 over 2, so phi is the arctangent of 2.">
+      <active>pf-ch01-01-ex-1-4-angle-phi</active>
+      <position>5</position>
+      <parents>
+        <grouped>pf-ch01-01-ex-1-4-figure</grouped>
+      </parents>
+    </annotation>
+  </annotations>
+</diagram>

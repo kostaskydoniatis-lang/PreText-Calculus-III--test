@@ -1,0 +1,92 @@
+<diagram>
+  <annotations language="en">
+    <annotation id="pf-ch01-01-ex-1-2-figure" speech2="A vector from P at 2 comma 1 to Q at negative 1 comma 0, and the same vector moved to standard position, v equals negative 3 comma negative 1.">
+      <grouped>pf-ch01-01-ex-1-2-figure</grouped>
+      <position>1</position>
+      <children>
+        <active>pf-ch01-01-ex-1-2-grid-axes</active>
+        <active>pf-ch01-01-ex-1-2-grid-axes</active>
+        <active>pf-ch01-01-ex-1-2-vector-PQ</active>
+        <active>pf-ch01-01-ex-1-2-vector-v</active>
+      </children>
+      <components>
+        <active>pf-ch01-01-ex-1-2-grid-axes</active>
+        <active>pf-ch01-01-ex-1-2-grid-axes</active>
+        <active>pf-ch01-01-ex-1-2-vector-PQ</active>
+        <active>pf-ch01-01-ex-1-2-vector-v</active>
+      </components>
+    </annotation>
+    <annotation id="pf-ch01-01-ex-1-2-grid-axes" speech2="The coordinate grid and axes">
+      <grouped>pf-ch01-01-ex-1-2-grid-axes</grouped>
+      <position>1</position>
+      <children>
+        <active>pf-ch01-01-ex-1-2-grid</active>
+        <active>pf-ch01-01-ex-1-2-axes</active>
+      </children>
+      <components>
+        <active>pf-ch01-01-ex-1-2-grid</active>
+        <active>pf-ch01-01-ex-1-2-axes</active>
+      </components>
+      <parents>
+        <grouped>pf-ch01-01-ex-1-2-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-01-ex-1-2-grid" speech2="The coordinate grid">
+      <active>pf-ch01-01-ex-1-2-grid</active>
+      <position>1</position>
+      <parents>
+        <grouped>pf-ch01-01-ex-1-2-grid-axes</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-01-ex-1-2-axes" speech2="The coordinate axes">
+      <active>pf-ch01-01-ex-1-2-axes</active>
+      <position>2</position>
+      <parents>
+        <grouped>pf-ch01-01-ex-1-2-grid-axes</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-01-ex-1-2-grid-axes" speech2="The coordinate grid and axes, with x from negative 3 to 2 and y from negative 1 to 1.">
+      <active>pf-ch01-01-ex-1-2-grid-axes</active>
+      <position>2</position>
+      <parents>
+        <grouped>pf-ch01-01-ex-1-2-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-01-ex-1-2-vector-PQ" speech2="The vector P Q, from P at 2 comma 1 to Q at negative 1 comma 0. It moves 3 units left and 1 unit down.">
+      <grouped>pf-ch01-01-ex-1-2-vector-PQ</grouped>
+      <position>3</position>
+      <children>
+        <active>pf-ch01-01-ex-1-2-point-P</active>
+        <active>pf-ch01-01-ex-1-2-point-Q</active>
+      </children>
+      <components>
+        <active>pf-ch01-01-ex-1-2-point-P</active>
+        <active>pf-ch01-01-ex-1-2-point-Q</active>
+      </components>
+      <parents>
+        <grouped>pf-ch01-01-ex-1-2-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-01-ex-1-2-point-P" speech2="The point P at 2 comma 1, the tail of the vector.">
+      <active>pf-ch01-01-ex-1-2-point-P</active>
+      <position>1</position>
+      <parents>
+        <grouped>pf-ch01-01-ex-1-2-vector-PQ</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-01-ex-1-2-point-Q" speech2="The point Q at negative 1 comma 0, the head of the vector.">
+      <active>pf-ch01-01-ex-1-2-point-Q</active>
+      <position>2</position>
+      <parents>
+        <grouped>pf-ch01-01-ex-1-2-vector-PQ</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-01-ex-1-2-vector-v" speech2="The same vector in standard position: from the origin to negative 3 comma negative 1. It is parallel to P Q and has the same length.">
+      <active>pf-ch01-01-ex-1-2-vector-v</active>
+      <position>4</position>
+      <parents>
+        <grouped>pf-ch01-01-ex-1-2-figure</grouped>
+      </parents>
+    </annotation>
+  </annotations>
+</diagram>

@@ -1,0 +1,132 @@
+<diagram>
+  <annotations language="en">
+    <annotation id="pf-ch01-01-ex-1-3-figure" speech2="The vector from P at 1 comma negative 2 to Q at 4 comma 2, and the same vector, 3 comma 4, in standard position. In standard position it is the hypotenuse of a right triangle with legs 3 and 4, so its length is 5.">
+      <grouped>pf-ch01-01-ex-1-3-figure</grouped>
+      <position>1</position>
+      <children>
+        <active>pf-ch01-01-ex-1-3-grid-axes</active>
+        <active>pf-ch01-01-ex-1-3-grid-axes</active>
+        <active>pf-ch01-01-ex-1-3-vector-PQ</active>
+        <active>pf-ch01-01-ex-1-3-vector-v</active>
+        <active>pf-ch01-01-ex-1-3-triangle</active>
+      </children>
+      <components>
+        <active>pf-ch01-01-ex-1-3-grid-axes</active>
+        <active>pf-ch01-01-ex-1-3-grid-axes</active>
+        <active>pf-ch01-01-ex-1-3-vector-PQ</active>
+        <active>pf-ch01-01-ex-1-3-vector-v</active>
+        <active>pf-ch01-01-ex-1-3-triangle</active>
+      </components>
+    </annotation>
+    <annotation id="pf-ch01-01-ex-1-3-grid-axes" speech2="The coordinate grid and axes">
+      <grouped>pf-ch01-01-ex-1-3-grid-axes</grouped>
+      <position>1</position>
+      <children>
+        <active>pf-ch01-01-ex-1-3-grid</active>
+        <active>pf-ch01-01-ex-1-3-axes</active>
+      </children>
+      <components>
+        <active>pf-ch01-01-ex-1-3-grid</active>
+        <active>pf-ch01-01-ex-1-3-axes</active>
+      </components>
+      <parents>
+        <grouped>pf-ch01-01-ex-1-3-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-01-ex-1-3-grid" speech2="The coordinate grid">
+      <active>pf-ch01-01-ex-1-3-grid</active>
+      <position>1</position>
+      <parents>
+        <grouped>pf-ch01-01-ex-1-3-grid-axes</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-01-ex-1-3-axes" speech2="The coordinate axes">
+      <active>pf-ch01-01-ex-1-3-axes</active>
+      <position>2</position>
+      <parents>
+        <grouped>pf-ch01-01-ex-1-3-grid-axes</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-01-ex-1-3-grid-axes" speech2="The coordinate grid and axes, with x from negative 1 to 5 and y from negative 2 to 4.">
+      <active>pf-ch01-01-ex-1-3-grid-axes</active>
+      <position>2</position>
+      <parents>
+        <grouped>pf-ch01-01-ex-1-3-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-01-ex-1-3-vector-PQ" speech2="The vector from P at 1 comma negative 2 to Q at 4 comma 2.">
+      <grouped>pf-ch01-01-ex-1-3-vector-PQ</grouped>
+      <position>3</position>
+      <children>
+        <active>pf-ch01-01-ex-1-3-point-P</active>
+        <active>pf-ch01-01-ex-1-3-point-Q</active>
+      </children>
+      <components>
+        <active>pf-ch01-01-ex-1-3-point-P</active>
+        <active>pf-ch01-01-ex-1-3-point-Q</active>
+      </components>
+      <parents>
+        <grouped>pf-ch01-01-ex-1-3-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-01-ex-1-3-point-P" speech2="The point P at 1 comma negative 2.">
+      <active>pf-ch01-01-ex-1-3-point-P</active>
+      <position>1</position>
+      <parents>
+        <grouped>pf-ch01-01-ex-1-3-vector-PQ</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-01-ex-1-3-point-Q" speech2="The point Q at 4 comma 2.">
+      <active>pf-ch01-01-ex-1-3-point-Q</active>
+      <position>2</position>
+      <parents>
+        <grouped>pf-ch01-01-ex-1-3-vector-PQ</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-01-ex-1-3-vector-v" speech2="The vector v equals 3 comma 4 in standard position, from the origin to 3 comma 4. It is the hypotenuse of the triangle and has length 5.">
+      <active>pf-ch01-01-ex-1-3-vector-v</active>
+      <position>4</position>
+      <parents>
+        <grouped>pf-ch01-01-ex-1-3-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-01-ex-1-3-triangle" speech2="A right triangle with the vector as its hypotenuse.">
+      <grouped>pf-ch01-01-ex-1-3-triangle</grouped>
+      <position>5</position>
+      <children>
+        <active>pf-ch01-01-ex-1-3-leg-x</active>
+        <active>pf-ch01-01-ex-1-3-leg-y</active>
+        <active>pf-ch01-01-ex-1-3-right-angle</active>
+      </children>
+      <components>
+        <active>pf-ch01-01-ex-1-3-leg-x</active>
+        <active>pf-ch01-01-ex-1-3-leg-y</active>
+        <active>pf-ch01-01-ex-1-3-right-angle</active>
+      </components>
+      <parents>
+        <grouped>pf-ch01-01-ex-1-3-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-01-ex-1-3-leg-x" speech2="The horizontal leg, along the x axis from 0 to 3. Its length 3 is the x component of v.">
+      <active>pf-ch01-01-ex-1-3-leg-x</active>
+      <position>1</position>
+      <parents>
+        <grouped>pf-ch01-01-ex-1-3-triangle</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-01-ex-1-3-leg-y" speech2="The vertical leg, from 3 comma 0 up to 3 comma 4. Its length 4 is the y component of v.">
+      <active>pf-ch01-01-ex-1-3-leg-y</active>
+      <position>2</position>
+      <parents>
+        <grouped>pf-ch01-01-ex-1-3-triangle</grouped>
+      </parents>
+    </annotation>
+    <annotation id="pf-ch01-01-ex-1-3-right-angle" speech2="The right angle at 3 comma 0.">
+      <active>pf-ch01-01-ex-1-3-right-angle</active>
+      <position>3</position>
+      <parents>
+        <grouped>pf-ch01-01-ex-1-3-triangle</grouped>
+      </parents>
+    </annotation>
+  </annotations>
+</diagram>

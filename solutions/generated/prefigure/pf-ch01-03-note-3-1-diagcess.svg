@@ -1,0 +1,284 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="pf-ch01-03-note-3-1-figure" viewBox="0 0 346 430" style="aspect-ratio: 346 / 430;">
+  <defs>
+    <clipPath id="pf-ch01-03-note-3-1-__clipPath-0">
+      <rect x="5.0" y="5.0" width="336.0" height="420.0"/>
+    </clipPath>
+    <clipPath id="pf-ch01-03-note-3-1-__clipPath-1">
+      <rect x="5.0" y="5.0" width="336.0" height="420.0"/>
+    </clipPath>
+    <marker id="pf-ch01-03-note-3-1-arrow-head-end-3_None_24_60-h0072B2" markerWidth="13.5" markerHeight="12.0" markerUnits="userSpaceOnUse" orient="auto" refX="9.8" refY="6.0">
+      <path d="M 13.5 6.0L 0.0 12.0L 2.6 7.5L 2.6 4.5L 0.0 0.0Z" fill="#0072B2" stroke="none"/>
+    </marker>
+    <marker id="pf-ch01-03-note-3-1-arrow-head-end-3_None_24_60-h0072B2-outline" markerWidth="17.5" markerHeight="16.0" markerUnits="userSpaceOnUse" orient="auto" refX="11.8" refY="8.0">
+      <path d="M 16.3 9.8 L 2.8 15.8 A 2 2 0 0 1 0.0 14.0 L 0.0 2.0 A 2 2 0 0 1 2.8 0.2 L 16.3 6.2 A 2 2 0 0 1 16.3 9.8 Z" fill="white" stroke="none"/>
+    </marker>
+    <marker id="pf-ch01-03-note-3-1-arrow-head-end-3_None_24_60-hD55E00" markerWidth="13.5" markerHeight="12.0" markerUnits="userSpaceOnUse" orient="auto" refX="9.8" refY="6.0">
+      <path d="M 13.5 6.0L 0.0 12.0L 2.6 7.5L 2.6 4.5L 0.0 0.0Z" fill="#D55E00" stroke="none"/>
+    </marker>
+    <marker id="pf-ch01-03-note-3-1-arrow-head-end-3_None_24_60-hD55E00-outline" markerWidth="17.5" markerHeight="16.0" markerUnits="userSpaceOnUse" orient="auto" refX="11.8" refY="8.0">
+      <path d="M 16.3 9.8 L 2.8 15.8 A 2 2 0 0 1 0.0 14.0 L 0.0 2.0 A 2 2 0 0 1 2.8 0.2 L 16.3 6.2 A 2 2 0 0 1 16.3 9.8 Z" fill="white" stroke="none"/>
+    </marker>
+    <marker id="pf-ch01-03-note-3-1-arrow-head-start-3_None_24_60-h0072B2" markerWidth="13.5" markerHeight="12.0" markerUnits="userSpaceOnUse" orient="auto" refX="3.6999999999999993" refY="6.0">
+      <g transform="rotate(180, 6.75, 6.0)">
+        <path d="M 13.5 6.0L 0.0 12.0L 2.6 7.5L 2.6 4.5L 0.0 0.0Z" fill="#0072B2" stroke="none"/>
+      </g>
+    </marker>
+    <marker id="pf-ch01-03-note-3-1-arrow-head-start-3_None_24_60-h0072B2-outline" markerWidth="17.5" markerHeight="16.0" markerUnits="userSpaceOnUse" orient="auto" refX="5.699999999999999" refY="8.0">
+      <g transform="rotate(180, 8.75, 8.0)">
+        <path d="M 16.3 9.8 L 2.8 15.8 A 2 2 0 0 1 0.0 14.0 L 0.0 2.0 A 2 2 0 0 1 2.8 0.2 L 16.3 6.2 A 2 2 0 0 1 16.3 9.8 Z" fill="white" stroke="none"/>
+      </g>
+    </marker>
+    <marker id="pf-ch01-03-note-3-1-arrow-head-start-3_None_24_60-hD55E00" markerWidth="13.5" markerHeight="12.0" markerUnits="userSpaceOnUse" orient="auto" refX="3.6999999999999993" refY="6.0">
+      <g transform="rotate(180, 6.75, 6.0)">
+        <path d="M 13.5 6.0L 0.0 12.0L 2.6 7.5L 2.6 4.5L 0.0 0.0Z" fill="#D55E00" stroke="none"/>
+      </g>
+    </marker>
+    <marker id="pf-ch01-03-note-3-1-arrow-head-start-3_None_24_60-hD55E00-outline" markerWidth="17.5" markerHeight="16.0" markerUnits="userSpaceOnUse" orient="auto" refX="5.699999999999999" refY="8.0">
+      <g transform="rotate(180, 8.75, 8.0)">
+        <path d="M 16.3 9.8 L 2.8 15.8 A 2 2 0 0 1 0.0 14.0 L 0.0 2.0 A 2 2 0 0 1 2.8 0.2 L 16.3 6.2 A 2 2 0 0 1 16.3 9.8 Z" fill="white" stroke="none"/>
+      </g>
+    </marker>
+  </defs>
+  <g id="pf-ch01-03-note-3-1-grid-axes">
+    <g id="pf-ch01-03-note-3-1-grid" stroke="#ccc" stroke-width="1">
+      <line x1="19.0" y1="425.0" x2="19.0" y2="5.0"/>
+      <line x1="54.0" y1="425.0" x2="54.0" y2="5.0"/>
+      <line x1="89.0" y1="425.0" x2="89.0" y2="5.0"/>
+      <line x1="124.0" y1="425.0" x2="124.0" y2="5.0"/>
+      <line x1="159.0" y1="425.0" x2="159.0" y2="5.0"/>
+      <line x1="194.0" y1="425.0" x2="194.0" y2="5.0"/>
+      <line x1="229.0" y1="425.0" x2="229.0" y2="5.0"/>
+      <line x1="264.0" y1="425.0" x2="264.0" y2="5.0"/>
+      <line x1="299.0" y1="425.0" x2="299.0" y2="5.0"/>
+      <line x1="334.0" y1="425.0" x2="334.0" y2="5.0"/>
+      <line x1="5.0" y1="397.0" x2="341.0" y2="397.0"/>
+      <line x1="5.0" y1="327.0" x2="341.0" y2="327.0"/>
+      <line x1="5.0" y1="257.0" x2="341.0" y2="257.0"/>
+      <line x1="5.0" y1="187.0" x2="341.0" y2="187.0"/>
+      <line x1="5.0" y1="117.0" x2="341.0" y2="117.0"/>
+      <line x1="5.0" y1="47.0" x2="341.0" y2="47.0"/>
+    </g>
+    <g id="pf-ch01-03-note-3-1-axes" stroke="black" stroke-width="2">
+      <line id="pf-ch01-03-note-3-1-__line-16" x1="5.0" y1="117.0" x2="341.0" y2="117.0" stroke="black" stroke-width="2"/>
+      <g>
+        <line id="pf-ch01-03-note-3-1-__line-17" x1="19.0" y1="120.0" x2="19.0" y2="114.0"/>
+        <line id="pf-ch01-03-note-3-1-__line-18" x1="89.0" y1="120.0" x2="89.0" y2="114.0"/>
+        <line id="pf-ch01-03-note-3-1-__line-19" x1="229.0" y1="120.0" x2="229.0" y2="114.0"/>
+        <line id="pf-ch01-03-note-3-1-__line-20" x1="299.0" y1="120.0" x2="299.0" y2="114.0"/>
+      </g>
+      <line id="pf-ch01-03-note-3-1-__line-21" x1="159.0" y1="425.0" x2="159.0" y2="5.0" stroke="black" stroke-width="2"/>
+      <g>
+        <line id="pf-ch01-03-note-3-1-__line-22" x1="156.0" y1="397.0" x2="162.0" y2="397.0"/>
+        <line id="pf-ch01-03-note-3-1-__line-23" x1="156.0" y1="257.0" x2="162.0" y2="257.0"/>
+      </g>
+    </g>
+    <g id="pf-ch01-03-note-3-1-__label-0" transform="translate(337.0,113.0) translate(-10.4,-8.2)">
+      <g id="pf-ch01-03-note-3-1-__g-0">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.200px" width="10.352px" height="8.200px" role="img" focusable="false" viewBox="0 -442 572 453" x="0.0" y="0.0">
+          <defs>
+            <path id="pf-ch01-03-note-3-1-MJX-2-NCM-I-1D465" d="M527 373C527 419 482 442 432 442C389 442 355 419 329 373C308 419 273 442 222 442C173 442 133 419 101 374C74 335 60 306 60 287C60 278 65 273 75 273C84 273 90 278 92 287C111 345 153 413 220 413C253 413 269 392 269 351C269 330 251 252 216 118C199 51 169 18 126 18C112 18 99 21 88 26C114 36 127 54 127 80C127 106 114 119 87 119C54 119 29 91 29 58C29 12 76-11 125-11C167-11 201 12 228 58C247 12 283-11 335-11C383-11 423 12 455 57C482 96 496 125 496 144C496 153 491 158 481 158C472 158 467 153 464 144C447 87 402 18 337 18C304 18 287 38 287 79C287 92 292 120 303 165L337 300C356 375 387 413 431 413C445 413 458 410 469 405C442 396 429 378 429 351C429 325 443 312 470 312C502 312 527 341 527 373Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math">
+              <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:x" data-semantic-speech="x">
+                <use data-c="1D465" xlink:href="#pf-ch01-03-note-3-1-MJX-2-NCM-I-1D465"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+    <g id="pf-ch01-03-note-3-1-__label-1" transform="translate(163.0,9.0) translate(0.0,-0.0)">
+      <g id="pf-ch01-03-note-3-1-__g-1">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -3.712px" width="8.872px" height="11.712px" role="img" focusable="false" viewBox="0 -442 490 647" x="0.0" y="0.0">
+          <defs>
+            <path id="pf-ch01-03-note-3-1-MJX-3-NCM-I-1D466" d="M163 442C118 442 83 417 58 367C39 328 29 301 29 286C29 277 34 272 45 272C59 272 60 278 64 293C87 372 119 412 160 412C173 412 180 403 180 385C180 369 175 346 164 317C126 214 107 145 107 108C107 32 154-13 231-13C264-13 295-1 323 23C288-109 233-175 158-175C124-175 101-164 89-142C129-140 149-121 149-85C149-60 136-47 109-47C72-47 50-78 50-115C50-170 100-205 158-205C273-205 367-99 392-1L486 377C489 388 490 396 490 401C490 421 479 431 458 431C442 431 429 423 420 408C414 387 409 369 406 354L342 97C332 61 279 16 234 16C196 16 177 41 177 92C177 134 194 198 227 284C240 319 247 343 247 357C247 406 212 442 163 442Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math">
+              <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:y" data-semantic-speech="y">
+                <use data-c="1D466" xlink:href="#pf-ch01-03-note-3-1-MJX-3-NCM-I-1D466"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+    <g id="pf-ch01-03-note-3-1-__label-2" transform="translate(19.0,128.0) translate(-7.5,-0.0)">
+      <g id="pf-ch01-03-note-3-1-__g-2">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="15.080px" height="12.056px" role="img" focusable="false" viewBox="0 -666 833 666" x="0.0" y="0.0">
+          <defs>
+            <path id="pf-ch01-03-note-3-1-MJX-4-NCM-N-2D" d="M11 187L276 187L276 245L11 245Z"/>
+            <path id="pf-ch01-03-note-3-1-MJX-4-NCM-N-32" d="M237 666C186 666 143 648 106 612C69 576 50 534 50 483C50 449 75 424 106 424C136 424 161 450 161 480C161 513 137 536 105 536C102 536 100 536 98 535C117 584 161 627 224 627C306 627 352 556 352 470C352 403 318 331 250 255L62 43C49 28 50 29 50 0L421 0L450 180L417 180C409 129 402 100 396 91C391 86 361 84 306 84L139 84L236 179C304 243 390 312 419 365C439 400 449 435 449 470C449 588 357 666 237 666Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math">
+              <g data-mml-node="mtext" data-semantic-type="text" data-semantic-role="unknown" data-semantic-font="normal" data-semantic-annotation="clearspeak:unit;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{-2}" data-semantic-speech="minus 2">
+                <use data-c="2D" xlink:href="#pf-ch01-03-note-3-1-MJX-4-NCM-N-2D"/>
+                <use data-c="32" xlink:href="#pf-ch01-03-note-3-1-MJX-4-NCM-N-32" transform="translate(333,0)"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+    <g id="pf-ch01-03-note-3-1-__label-3" transform="translate(89.0,128.0) translate(-7.5,-0.0)">
+      <g id="pf-ch01-03-note-3-1-__g-3">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="15.080px" height="12.056px" role="img" focusable="false" viewBox="0 -666 833 666" x="0.0" y="0.0">
+          <defs>
+            <path id="pf-ch01-03-note-3-1-MJX-5-NCM-N-2D" d="M11 187L276 187L276 245L11 245Z"/>
+            <path id="pf-ch01-03-note-3-1-MJX-5-NCM-N-31" d="M269 666C228 624 168 603 89 603L89 564C141 564 184 572 217 588L217 82C217 64 213 52 204 47C195 42 170 39 130 39L95 39L95 0C120 2 174 3 257 3C340 3 394 2 419 0L419 39L384 39C343 39 318 42 310 47C302 52 297 64 297 82L297 636C297 660 295 666 269 666Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math">
+              <g data-mml-node="mtext" data-semantic-type="text" data-semantic-role="unknown" data-semantic-font="normal" data-semantic-annotation="clearspeak:unit;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{-1}" data-semantic-speech="minus 1">
+                <use data-c="2D" xlink:href="#pf-ch01-03-note-3-1-MJX-5-NCM-N-2D"/>
+                <use data-c="31" xlink:href="#pf-ch01-03-note-3-1-MJX-5-NCM-N-31" transform="translate(333,0)"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+    <g id="pf-ch01-03-note-3-1-__label-4" transform="translate(229.0,128.0) translate(-4.5,-0.0)">
+      <g id="pf-ch01-03-note-3-1-__g-4">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="9.048px" height="12.056px" role="img" focusable="false" viewBox="0 -666 500 666" x="0.0" y="0.0">
+          <defs>
+            <path id="pf-ch01-03-note-3-1-MJX-6-NCM-N-31" d="M269 666C228 624 168 603 89 603L89 564C141 564 184 572 217 588L217 82C217 64 213 52 204 47C195 42 170 39 130 39L95 39L95 0C120 2 174 3 257 3C340 3 394 2 419 0L419 39L384 39C343 39 318 42 310 47C302 52 297 64 297 82L297 636C297 660 295 666 269 666Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math">
+              <g data-mml-node="mtext" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="general:text;clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{1}" data-semantic-speech="1">
+                <use data-c="31" xlink:href="#pf-ch01-03-note-3-1-MJX-6-NCM-N-31"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+    <g id="pf-ch01-03-note-3-1-__label-5" transform="translate(299.0,128.0) translate(-4.5,-0.0)">
+      <g id="pf-ch01-03-note-3-1-__g-5">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="9.048px" height="12.056px" role="img" focusable="false" viewBox="0 -666 500 666" x="0.0" y="0.0">
+          <defs>
+            <path id="pf-ch01-03-note-3-1-MJX-7-NCM-N-32" d="M237 666C186 666 143 648 106 612C69 576 50 534 50 483C50 449 75 424 106 424C136 424 161 450 161 480C161 513 137 536 105 536C102 536 100 536 98 535C117 584 161 627 224 627C306 627 352 556 352 470C352 403 318 331 250 255L62 43C49 28 50 29 50 0L421 0L450 180L417 180C409 129 402 100 396 91C391 86 361 84 306 84L139 84L236 179C304 243 390 312 419 365C439 400 449 435 449 470C449 588 357 666 237 666Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math">
+              <g data-mml-node="mtext" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="general:text;clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{2}" data-semantic-speech="2">
+                <use data-c="32" xlink:href="#pf-ch01-03-note-3-1-MJX-7-NCM-N-32"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+    <g id="pf-ch01-03-note-3-1-__label-6" transform="translate(148.0,397.0) translate(-15.1,-6.1)">
+      <g id="pf-ch01-03-note-3-1-__g-6">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="15.080px" height="12.256px" role="img" focusable="false" viewBox="0 -677 833 677" x="0.0" y="0.0">
+          <defs>
+            <path id="pf-ch01-03-note-3-1-MJX-8-NCM-N-2D" d="M11 187L276 187L276 245L11 245Z"/>
+            <path id="pf-ch01-03-note-3-1-MJX-8-NCM-N-34" d="M353 677C344 677 336 672 330 663L28 199L28 163L289 163L289 81C289 63 285 51 278 46C271 41 252 39 219 39L194 39L194 0C223 2 269 3 331 3C393 3 439 2 468 0L468 39L443 39C410 39 391 41 384 46C377 51 373 63 373 81L373 163L471 163L471 202L373 202L373 660C373 670 366 677 353 677M295 553L295 202L67 202Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math">
+              <g data-mml-node="mtext" data-semantic-type="text" data-semantic-role="unknown" data-semantic-font="normal" data-semantic-annotation="clearspeak:unit;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{-4}" data-semantic-speech="minus 4">
+                <use data-c="2D" xlink:href="#pf-ch01-03-note-3-1-MJX-8-NCM-N-2D"/>
+                <use data-c="34" xlink:href="#pf-ch01-03-note-3-1-MJX-8-NCM-N-34" transform="translate(333,0)"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+    <g id="pf-ch01-03-note-3-1-__label-7" transform="translate(148.0,257.0) translate(-15.1,-6.0)">
+      <g id="pf-ch01-03-note-3-1-__g-7">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="15.080px" height="12.056px" role="img" focusable="false" viewBox="0 -666 833 666" x="0.0" y="0.0">
+          <defs>
+            <path id="pf-ch01-03-note-3-1-MJX-9-NCM-N-2D" d="M11 187L276 187L276 245L11 245Z"/>
+            <path id="pf-ch01-03-note-3-1-MJX-9-NCM-N-32" d="M237 666C186 666 143 648 106 612C69 576 50 534 50 483C50 449 75 424 106 424C136 424 161 450 161 480C161 513 137 536 105 536C102 536 100 536 98 535C117 584 161 627 224 627C306 627 352 556 352 470C352 403 318 331 250 255L62 43C49 28 50 29 50 0L421 0L450 180L417 180C409 129 402 100 396 91C391 86 361 84 306 84L139 84L236 179C304 243 390 312 419 365C439 400 449 435 449 470C449 588 357 666 237 666Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math">
+              <g data-mml-node="mtext" data-semantic-type="text" data-semantic-role="unknown" data-semantic-font="normal" data-semantic-annotation="clearspeak:unit;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{-2}" data-semantic-speech="minus 2">
+                <use data-c="2D" xlink:href="#pf-ch01-03-note-3-1-MJX-9-NCM-N-2D"/>
+                <use data-c="32" xlink:href="#pf-ch01-03-note-3-1-MJX-9-NCM-N-32" transform="translate(333,0)"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+  </g>
+  <g id="pf-ch01-03-note-3-1-angle-other">
+    <path id="pf-ch01-03-note-3-1-__path-0" d="M 259.2 66.9 L 257.0 62.7 L 254.6 58.6 L 252.0 54.6 L 249.3 50.7 L 246.4 46.9 L 243.3 43.3 L 240.1 39.8 L 236.7 36.4 L 233.3 33.2 L 229.6 30.1 L 225.9 27.2 L 222.0 24.4 L 218.0 21.8 L 213.9 19.4 L 209.7 17.1 L 205.4 15.1 L 201.0 13.2 L 196.6 11.5 L 192.1 10.0 L 187.5 8.7 L 182.9 7.6 L 178.2 6.7 L 173.5 5.9 L 168.8 5.4 L 164.0 5.1 L 159.3 5.0 L 154.5 5.1 L 149.8 5.4 L 145.0 5.9 L 140.3 6.6 L 135.7 7.5 L 131.0 8.5 L 126.4 9.8 L 121.9 11.3 L 117.5 13.0 L 113.1 14.8 L 108.8 16.9 L 104.6 19.1 L 100.5 21.5 L 96.5 24.1 L 92.6 26.8 L 88.8 29.7 L 85.2 32.8 L 81.7 36.0 L 78.3 39.4 L 75.1 42.9 L 72.0 46.5 L 69.1 50.2 L 66.3 54.1 L 63.7 58.1 L 61.3 62.2 L 59.1 66.4 L 57.0 70.7 L 55.1 75.1 L 53.5 79.5 L 52.0 84.0 L 50.7 88.6 L 49.5 93.3 L 48.6 97.9 L 47.9 102.6 L 47.4 107.4 L 47.1 112.1 L 47.0 116.9 L 47.1 121.6 L 47.4 126.4 L 47.9 131.1 L 48.6 135.8 L 49.5 140.5 L 50.6 145.1 L 51.9 149.7 L 53.4 154.2 L 55.0 158.7 L 56.9 163.0 L 58.9 167.3 L 61.2 171.5 L 63.6 175.6 L 66.2 179.6 L 68.9 183.5 L 71.8 187.3 L 74.9 190.9 L 78.1 194.4 L 81.5 197.8 L 85.0 201.0 L 88.6 204.1 L 92.4 207.0 L 96.2 209.8 L 100.2 212.3 L 104.3 214.8 L 108.5 217.0 L 112.8 219.0 L 117.2 220.9 L 121.7 222.6 L 126.2 224.1 L 130.8 225.4 L 135.4 226.5 L 140.1 227.4 L 144.8 228.1 L 149.5 228.6 L 154.2 228.9 L 159.0 229.0 L 159.0 117.0 Z" stroke="#AA3377" stroke-width="2" stroke-dasharray="6 4" fill="#AA3377" fill-opacity="0.15"/>
+    <g id="pf-ch01-03-note-3-1-__label-8" transform="translate(99.5,85.5) translate(-37.4,-11.1)">
+      <g id="pf-ch01-03-note-3-1-__g-8">
+        <text font-family="sans-serif" font-size="11" fill="black" x="0.0" y="8.4">Not the angle</text>
+        <text font-family="sans-serif" font-size="11" fill="black" x="6.9" y="22.0">in between</text>
+      </g>
+    </g>
+  </g>
+  <g id="pf-ch01-03-note-3-1-angle-between">
+    <path id="pf-ch01-03-note-3-1-__path-1" d="M 159.0 229.0 L 161.3 229.0 L 163.6 228.9 L 165.8 228.8 L 168.1 228.6 L 170.4 228.4 L 172.6 228.2 L 174.9 227.9 L 177.1 227.5 L 179.4 227.1 L 181.6 226.7 L 183.9 226.2 L 186.1 225.7 L 188.3 225.1 L 190.5 224.5 L 192.7 223.8 L 194.8 223.1 L 197.0 222.4 L 199.1 221.6 L 201.2 220.7 L 203.3 219.9 L 205.4 218.9 L 207.5 218.0 L 209.5 217.0 L 211.5 215.9 L 213.5 214.8 L 215.5 213.7 L 217.5 212.5 L 219.4 211.3 L 221.3 210.1 L 223.2 208.8 L 225.0 207.5 L 226.9 206.1 L 228.7 204.7 L 230.4 203.3 L 232.2 201.8 L 233.9 200.3 L 235.6 198.7 L 237.2 197.2 L 238.8 195.6 L 240.4 193.9 L 242.0 192.2 L 243.5 190.5 L 245.0 188.8 L 246.4 187.0 L 247.8 185.3 L 249.2 183.4 L 250.5 181.6 L 251.8 179.7 L 253.1 177.8 L 254.3 175.9 L 255.5 173.9 L 256.6 172.0 L 257.7 170.0 L 258.7 167.9 L 259.8 165.9 L 260.7 163.8 L 261.7 161.8 L 262.6 159.7 L 263.4 157.6 L 264.2 155.4 L 265.0 153.3 L 265.7 151.1 L 266.4 148.9 L 267.0 146.7 L 267.6 144.5 L 268.1 142.3 L 268.6 140.1 L 269.0 137.9 L 269.4 135.6 L 269.8 133.4 L 270.1 131.1 L 270.4 128.8 L 270.6 126.6 L 270.8 124.3 L 270.9 122.0 L 271.0 119.8 L 271.0 117.5 L 271.0 115.2 L 270.9 112.9 L 270.8 110.6 L 270.7 108.4 L 270.5 106.1 L 270.2 103.8 L 269.9 101.6 L 269.6 99.3 L 269.2 97.1 L 268.8 94.8 L 268.3 92.6 L 267.8 90.4 L 267.2 88.2 L 266.6 86.0 L 266.0 83.8 L 265.3 81.6 L 264.5 79.5 L 263.7 77.3 L 262.9 75.2 L 262.0 73.1 L 261.1 71.0 L 260.2 69.0 L 259.2 66.9 L 159.0 117.0 Z" stroke="#009E73" stroke-width="2" fill="#009E73" fill-opacity="0.25"/>
+    <g id="pf-ch01-03-note-3-1-__label-9" transform="translate(215.0,169.5) translate(-30.5,-11.1)">
+      <g id="pf-ch01-03-note-3-1-__g-9">
+        <text font-family="sans-serif" font-size="11" fill="black" x="3.3" y="8.4">The angle</text>
+        <text font-family="sans-serif" font-size="11" fill="black" x="0.0" y="22.0">in between</text>
+      </g>
+    </g>
+  </g>
+  <g id="pf-ch01-03-note-3-1-vector-u">
+    <path stroke="#0072B2" stroke-width="3" fill="none" marker-end="url(#pf-ch01-03-note-3-1-arrow-head-end-3_None_24_60-h0072B2)" d="M 159.0 117.0 L 295.7 48.6" id="pf-ch01-03-note-3-1-__path-2"/>
+    <g id="pf-ch01-03-note-3-1-__label-10" transform="translate(299.0,53.0) translate(0.0,-0.0)">
+      <g id="pf-ch01-03-note-3-1-__g-10">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.200px; color:#0072B2" width="10.352px" height="15.352px" role="img" focusable="false" viewBox="0 -837 572 848" x="0.0" y="0.0">
+          <defs>
+            <path id="pf-ch01-03-note-3-1-MJX-10-NCM-I-1D462" d="M543 144C543 153 538 158 527 158C518 158 513 151 510 137C505 118 500 99 493 80C480 39 462 18 440 18C422 18 413 32 413 60C413 77 420 111 433 161L460 267C469 303 477 328 483 359L489 386C491 393 492 398 492 401C492 421 481 431 459 431C437 431 423 419 417 394L343 98C342 95 338 88 330 76C314 50 275 18 235 18C197 18 178 44 178 95C178 136 196 202 231 294C242 324 248 345 248 357C248 407 213 442 163 442C118 442 83 417 58 367C39 328 29 301 29 287C29 278 34 273 45 273C58 273 60 279 64 293C87 373 119 413 160 413C174 413 181 403 181 384C181 369 175 348 164 319C126 218 107 148 107 111C107 34 155-11 232-11C275-11 314 9 347 50C361 9 391-11 437-11C506-11 527 70 543 144Z"/>
+            <path id="pf-ch01-03-note-3-1-MJX-10-NCM-N-20D7" d="M-69 599C-60 602-56 607-56 616C-56 625-60 630-69 633C-105 645-131 667-147 700C-150 707-156 711-163 711C-176 711-182 705-182 693C-182 678-169 658-143 634L-453 634C-466 634-472 628-472 616C-472 604-466 598-453 598L-143 598C-169 574-182 554-182 539C-182 527-176 521-163 521C-156 521-150 525-147 532C-131 565-105 587-69 599Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math">
+              <g data-mml-node="TeXAtom" data-mjx-texclass="ORD">
+                <g data-mml-node="mover" data-semantic-type="overscore" data-semantic-role="latinletter" data-semantic-annotation="depth:1" data-semantic-id="2" data-semantic-children="0,1" data-semantic-attributes="latex:\vec{u};texclass:ORD" data-semantic-speech="ModifyingAbove u With right arrow">
+                  <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:2" data-semantic-id="0" data-semantic-parent="2" data-semantic-attributes="latex:u" data-semantic-speech="u" data-semantic-prefix="Base">
+                    <use data-c="1D462" xlink:href="#pf-ch01-03-note-3-1-MJX-10-NCM-I-1D462"/>
+                  </g>
+                  <g data-mml-node="mo" data-semantic-type="relation" data-semantic-role="overaccent" data-semantic-annotation="accent:arrow;depth:2" data-semantic-id="1" data-semantic-parent="2" data-semantic-speech="right arrow" data-semantic-prefix="Overscript" transform="translate(569,26)">
+                    <use data-c="20D7" xlink:href="#pf-ch01-03-note-3-1-MJX-10-NCM-N-20D7"/>
+                  </g>
+                </g>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+  </g>
+  <g id="pf-ch01-03-note-3-1-vector-v">
+    <path stroke="#D55E00" stroke-width="3" fill="none" marker-end="url(#pf-ch01-03-note-3-1-arrow-head-end-3_None_24_60-hD55E00)" d="M 159.0 117.0 L 159.0 393.3" id="pf-ch01-03-note-3-1-__path-3"/>
+    <g id="pf-ch01-03-note-3-1-__label-11" transform="translate(167.0,327.0) translate(0.0,-7.7)">
+      <g id="pf-ch01-03-note-3-1-__g-11">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.200px; color:#B34700" width="10.088px" height="15.352px" role="img" focusable="false" viewBox="0 -837 557.5 848" x="0.0" y="0.0">
+          <defs>
+            <path id="pf-ch01-03-note-3-1-MJX-11-NCM-I-1D463" d="M369 391C369 383 378 370 394 350C410 330 418 307 418 281C418 252 404 203 375 134C354 86 306 18 247 18C201 18 178 45 178 100C178 139 197 208 235 307C243 328 247 345 247 357C247 407 213 442 163 442C119 442 84 417 59 367C39 326 29 300 29 287C29 278 34 273 45 273C58 273 60 279 64 293C87 373 119 413 160 413C173 413 180 404 180 385C180 369 175 347 164 318C127 219 108 152 108 115C108 64 125 29 159 10C186-4 214-11 243-11C332-11 394 85 420 162C452 256 468 325 468 369C468 418 452 442 421 442C396 442 369 416 369 391Z"/>
+            <path id="pf-ch01-03-note-3-1-MJX-11-NCM-N-20D7" d="M-69 599C-60 602-56 607-56 616C-56 625-60 630-69 633C-105 645-131 667-147 700C-150 707-156 711-163 711C-176 711-182 705-182 693C-182 678-169 658-143 634L-453 634C-466 634-472 628-472 616C-472 604-466 598-453 598L-143 598C-169 574-182 554-182 539C-182 527-176 521-163 521C-156 521-150 525-147 532C-131 565-105 587-69 599Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math">
+              <g data-mml-node="TeXAtom" data-mjx-texclass="ORD">
+                <g data-mml-node="mover" data-semantic-type="overscore" data-semantic-role="latinletter" data-semantic-annotation="depth:1" data-semantic-id="2" data-semantic-children="0,1" data-semantic-attributes="latex:\vec{v};texclass:ORD" data-semantic-speech="ModifyingAbove v With right arrow">
+                  <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:2" data-semantic-id="0" data-semantic-parent="2" data-semantic-attributes="latex:v" data-semantic-speech="v" data-semantic-prefix="Base">
+                    <use data-c="1D463" xlink:href="#pf-ch01-03-note-3-1-MJX-11-NCM-I-1D463"/>
+                  </g>
+                  <g data-mml-node="mo" data-semantic-type="relation" data-semantic-role="overaccent" data-semantic-annotation="accent:arrow;depth:2" data-semantic-id="1" data-semantic-parent="2" data-semantic-speech="right arrow" data-semantic-prefix="Overscript" transform="translate(557.5,26)">
+                    <use data-c="20D7" xlink:href="#pf-ch01-03-note-3-1-MJX-11-NCM-N-20D7"/>
+                  </g>
+                </g>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+  </g>
+</svg>
